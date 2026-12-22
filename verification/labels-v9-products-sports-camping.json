@@ -1,0 +1,129 @@
+{
+ "key": "products-sports-camping",
+ "dictionary_version": "v9",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "weight"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'백패킹' 안의 '패킹'",
+   "auto_n": 9
+  },
+  {
+   "idx": 1,
+   "fp": [
+    "weight"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "상품명 '백패킹 경량스틸'",
+   "auto_n": 6
+  },
+  {
+   "idx": 2,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "stability"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'산악인들의 절대적인 지지'",
+   "auto_n": 9
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "capacity"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'발볼이 넓거나'",
+   "auto_n": 5
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [
+    "value"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'가격과 선택 폭을 우선' 놓침",
+   "auto_n": 5
+  },
+  {
+   "idx": 6,
+   "fp": [],
+   "fn": [
+    "fit"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'힙벨트 착용감' 놓침",
+   "auto_n": 5
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [
+    "fit"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'체어 착석감' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 8,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 9,
+   "fp": [
+    "weight"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "상품명 속 '백패킹'",
+   "auto_n": 5
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "capacity"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "신발 '내부 공간'",
+   "auto_n": 8
+  },
+  {
+   "idx": 11,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 6
+  }
+ ]
+}

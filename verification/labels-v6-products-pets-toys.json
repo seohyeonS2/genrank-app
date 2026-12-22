@@ -1,0 +1,128 @@
+{
+ "key": "products-pets-toys",
+ "dictionary_version": "v6",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "engagement"
+   ],
+   "fn": [
+    "durability"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'치아 자극'. '소재가 약하면 금방 찢어지므로' 놓침",
+   "auto_n": 6
+  },
+  {
+   "idx": 1,
+   "fp": [],
+   "fn": [
+    "reviews"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'구매평 상위권' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 2,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 3,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 8
+  },
+  {
+   "idx": 4,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [
+    "dental"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'이가 깨질 위험' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "reviews"
+   ],
+   "fn": [
+    "durability"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'후기에서 자주 언급'은 출처. '고내구', '마모가 적은' 놓침",
+   "auto_n": 7
+  },
+  {
+   "idx": 7,
+   "fp": [
+    "reviews",
+    "engagement"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'블로그 후기에서 언급된', '잇몸 자극'",
+   "auto_n": 7
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "engagement"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'멍심사냥'은 상품명",
+   "auto_n": 8
+  },
+  {
+   "idx": 9,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "sound"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "교체 시점의 '삑삑이가 드러나거나'",
+   "auto_n": 8
+  },
+  {
+   "idx": 11,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 4
+  }
+ ]
+}

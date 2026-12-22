@@ -1,0 +1,267 @@
+{
+ "key": "products-home-cookware",
+ "dictionary_version": "v1",
+ "note": "사전 v1(수정 전)으로 뽑은 결과를 사람이 읽고 표시. fp=자동이 잘못 붙인 기준, fn=답변에 있는데 놓친 사전 기준. reason=추천 이유·고르는 기준이 실제로 있는가, price_ok=가격 표시 판정이 맞는가.",
+ "items": [
+  {
+   "idx": 0,
+   "auto": [
+    "value",
+    "durability",
+    "design",
+    "reviews",
+    "coating",
+    "set_config"
+   ],
+   "fp": [
+    "design"
+   ],
+   "fn": [
+    "safe_material"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "design은 '프로 스타일'에 걸림. '비독성 소재' 놓침",
+   "auto_n": 6
+  },
+  {
+   "idx": 1,
+   "auto": [
+    "value",
+    "weight",
+    "care",
+    "service",
+    "coating",
+    "heat_source",
+    "heat",
+    "sharpness"
+   ],
+   "fp": [
+    "coating",
+    "sharpness"
+   ],
+   "fn": [
+    "durability"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'무코팅', '연마제'에 걸림. '평생 쓸 거면' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 2,
+   "auto": [
+    "value",
+    "durability",
+    "design",
+    "care",
+    "reviews",
+    "coating",
+    "heat_source",
+    "heat",
+    "sharpness",
+    "set_config"
+   ],
+   "fp": [
+    "sharpness"
+   ],
+   "fn": [
+    "safe_material"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'연마제'. '안심하고 사용' 놓침",
+   "auto_n": 10
+  },
+  {
+   "idx": 3,
+   "auto": [
+    "value",
+    "durability",
+    "care",
+    "coating",
+    "heat_source",
+    "heat",
+    "set_config"
+   ],
+   "fp": [
+    "care",
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "set_config가 '내구성' 안의 '구성'에 걸리는 버그. care는 사용 팁",
+   "auto_n": 7
+  },
+  {
+   "idx": 4,
+   "auto": [
+    "durability",
+    "weight",
+    "design",
+    "care",
+    "coating"
+   ],
+   "fp": [
+    "design"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'색상에 따라 가격'",
+   "auto_n": 5
+  },
+  {
+   "idx": 5,
+   "auto": [
+    "care",
+    "coating"
+   ],
+   "fp": [],
+   "fn": [
+    "heat",
+    "durability"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'열을 잘 전달', '휨을 줄이도록' 놓침",
+   "auto_n": 2
+  },
+  {
+   "idx": 6,
+   "auto": [
+    "value",
+    "durability",
+    "weight",
+    "design",
+    "care",
+    "reviews",
+    "coating",
+    "heat_source",
+    "grip",
+    "set_config"
+   ],
+   "fp": [
+    "design",
+    "care",
+    "grip",
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'조리 스타일', 설거지 팁, '손목 부담'(무게), '내구성'",
+   "auto_n": 10
+  },
+  {
+   "idx": 7,
+   "auto": [
+    "value",
+    "durability",
+    "care",
+    "coating",
+    "heat_source",
+    "heat_resist",
+    "set_config"
+   ],
+   "fp": [
+    "care"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'세척 내구성'",
+   "auto_n": 7
+  },
+  {
+   "idx": 8,
+   "auto": [
+    "value",
+    "durability",
+    "design",
+    "care",
+    "coating",
+    "heat_source",
+    "set_config"
+   ],
+   "fp": [
+    "design"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "색상 이름",
+   "auto_n": 7
+  },
+  {
+   "idx": 9,
+   "auto": [
+    "durability",
+    "weight",
+    "care",
+    "service",
+    "reviews",
+    "coating",
+    "heat_source",
+    "heat",
+    "set_config"
+   ],
+   "fp": [
+    "weight",
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'가벼운'은 상품명 안. '내구성'",
+   "auto_n": 9
+  },
+  {
+   "idx": 10,
+   "auto": [
+    "value",
+    "durability",
+    "weight",
+    "design",
+    "coating",
+    "grip",
+    "heat_resist",
+    "one_piece",
+    "set_config"
+   ],
+   "fp": [
+    "design",
+    "one_piece"
+   ],
+   "fn": [
+    "care"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "색상은 착색 회피 목적, '위생적으로 관리'는 사용 팁",
+   "auto_n": 9
+  },
+  {
+   "idx": 11,
+   "auto": [
+    "durability",
+    "care",
+    "coating",
+    "safe_material",
+    "set_config"
+   ],
+   "fp": [
+    "safe_material",
+    "set_config"
+   ],
+   "fn": [
+    "heat"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'PTFE 코팅은 300분', '내구성'. '열을 빠르고 고르게 전달' 놓침",
+   "auto_n": 5
+  }
+ ]
+}

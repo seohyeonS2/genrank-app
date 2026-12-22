@@ -1,0 +1,137 @@
+{
+ "key": "products-home-storage",
+ "dictionary_version": "v3",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "access"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'서랍형'은 제품 유형",
+   "auto_n": 5
+  },
+  {
+   "idx": 1,
+   "fp": [
+    "design"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'투명한 디자인', '튼튼한 디자인'",
+   "auto_n": 8
+  },
+  {
+   "idx": 2,
+   "fp": [
+    "design",
+    "install"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'인테리어 수납' 제목, 보관물 '공구'",
+   "auto_n": 10
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "install",
+    "stack"
+   ],
+   "fn": [
+    "design"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'조립식 파티션' 상품, '규격과 비교'. '고급스럽게' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "install"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'설치할 벽면 폭'은 치수",
+   "auto_n": 4
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 4
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "stack",
+    "install"
+   ],
+   "fn": [
+    "moisture"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'물기에 강해 습한 공간' 놓침",
+   "auto_n": 10
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "space"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'틈새'는 상품명",
+   "auto_n": 2
+  },
+  {
+   "idx": 9,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "reviews",
+    "access",
+    "value"
+   ],
+   "fn": [
+    "install"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'만족도가 높으며', '커튼을 여닫을', '저가형은 처짐'. '벽에 직접 고정' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 11,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  }
+ ]
+}

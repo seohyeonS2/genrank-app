@@ -1,0 +1,139 @@
+{
+ "key": "products-fashion-luggage",
+ "dictionary_version": "v2",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "expand"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'확장형'은 상품명에만",
+   "auto_n": 13
+  },
+  {
+   "idx": 1,
+   "fp": [],
+   "fn": [
+    "design"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'럭셔리한 분위기와 마감' 놓침",
+   "auto_n": 9
+  },
+  {
+   "idx": 2,
+   "fp": [
+    "frame"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'확장 지퍼'가 프레임·지퍼 방식에 걸림",
+   "auto_n": 14
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "weight"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'가볍게 한두 번'",
+   "auto_n": 13
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "design"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'모서리 보호 디자인'은 기능",
+   "auto_n": 12
+  },
+  {
+   "idx": 5,
+   "fp": [
+    "weight"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'짐 무게에 따라 소리'",
+   "auto_n": 5
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "reviews"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'후기에서 자주 거론'은 출처 설명",
+   "auto_n": 16
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 13
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "frame"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'확장형 지퍼'",
+   "auto_n": 11
+  },
+  {
+   "idx": 9,
+   "fp": [],
+   "fn": [
+    "value"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'가격 부담을 낮추면서' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "handle"
+   ],
+   "fn": [
+    "lock",
+    "expand"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'보안성', '과수납 불가' 놓침. 손잡이는 치수 설명",
+   "auto_n": 10
+  },
+  {
+   "idx": 11,
+   "fp": [
+    "design",
+    "reviews"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'모던하우스' 상호, '만족도가 높을 수'",
+   "auto_n": 11
+  }
+ ]
+}
