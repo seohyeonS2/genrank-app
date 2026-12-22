@@ -1,0 +1,98 @@
+# 주간 데이터 갱신. GenRank 한국어 측정은 일요일 00:10 KST에 시작해 01:30 KST 무렵 끝난다(/runs의 started_at·completed_at).
+# 한도가 줄어드는 일요일(KST)을 피해 월요일 04:00 KST(일요일 19:00 UTC)에 돈다.
+#
+# 순서: 새 측정 주 확인(/runs 1회) → 같으면 끝 → 수집 → 화면용 JSON 생성 → check:data
+#       → public/data가 바뀌었을 때만 커밋 → Pages 빌드·배포(pages.yml 호출)
+# 수집이나 검사가 실패하면 커밋·배포하지 않으므로 지난 데이터가 그대로 남는다.
+# 한 번에 쓰는 호출(새 주가 있을 때): /runs 2, 질문 목록 3, 최근 주 결과 1요청(24단위), 지난주 결과 24 → 30요청, 약 54단위.
+# 요청 간격 2.6초(분당 23회 이하), 실행당 예산 60요청(GENRANK_BUDGET)이라 분당 30·하루 1,000 한도 안이다.
+name: Weekly data refresh
+
+on:
+  schedule:
+    - cron: '0 19 * * 0'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 측정 주가 같아도 다시 받아 생성해 본다(바뀐 것이 없으면 커밋하지 않음)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    outputs:
+      committed: ${{ steps.commit.outputs.committed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 새 측정 주 확인
+        id: week
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          FORCE: ${{ inputs.force && '1' || '0' }}
+        run: node scripts/check-week.mjs
+
+      - name: 변경 없음
+        if: steps.week.outputs.changed != 'true'
+        run: echo "측정 주가 그대로라 아무것도 하지 않습니다 (${{ steps.week.outputs.latest }})."
+
+      - name: 수집
+        if: steps.week.outputs.changed == 'true'
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          GENRANK_TASK: refresh
+          GENRANK_BUDGET: '60'
+        run: node scripts/collect.mjs --refresh
+
+      - name: 화면용 JSON 생성과 검사
+        if: steps.week.outputs.changed == 'true'
+        run: |
+          node scripts/build.mjs
+          npm run check:data
+
+      - name: 호출 수
+        if: always() && steps.week.outputs.changed == 'true'
+        run: node -e "const l=require('./data/raw/calls.json');console.log('requests', l.requests, 'quota units', l.quota_units, 'non-200', l.log.filter(e=>e.status!==200).length)" || true
+
+      - name: 바뀐 데이터만 커밋
+        id: commit
+        if: steps.week.outputs.changed == 'true'
+        run: |
+          git status --short
+          if git diff --quiet -- public/data; then
+            echo "public/data 변경 없음"
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          week=$(node -p "require('./public/data/index.json').week_start")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data
+          git commit -m "데이터 갱신 ${week}"
+          git push origin HEAD:main
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.committed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: ${{ needs.refresh.outputs.sha }}

@@ -130,8 +130,19 @@ npm run serve                   # out/ 을 http://localhost:4173 에서 본다
 ## 배포
 
 - `main`에 push하면 `.github/workflows/pages.yml`이 `npm ci` → `npm run check:data` → `npm run build`(`BASE_PATH=/genrank-app`, `SITE_URL=https://seohyeons2.github.io/genrank-app`)를 돌리고 `out/`을 GitHub Pages에 올립니다.
-- 빌드는 저장소에 커밋된 `public/data/` JSON만 씁니다. 워크플로에는 API 키, 시크릿, 데이터 수집 단계가 없습니다. 데이터를 갱신하려면 로컬에서 `npm run data`와 `npm run check:data`를 돌리고 `public/data/`를 커밋합니다.
+- `pages.yml` 빌드는 저장소에 커밋된 `public/data/` JSON만 씁니다(API 키를 쓰지 않음). 데이터 갱신은 아래 주간 자동 갱신이 하고, 로컬에서는 `npm run data`와 `npm run check:data` 뒤 `public/data/`를 커밋해도 됩니다.
 - `BASE_PATH`를 주지 않으면(로컬 `npm run dev`, `npm run build`) 사이트는 루트(`/`)에서 돕니다.
+
+## 주간 자동 갱신
+
+`.github/workflows/refresh.yml`이 매주 데이터를 새로 받아 다시 배포합니다.
+
+- **일정**: 월요일 04:00 KST(cron `0 19 * * 0`, UTC 일요일 19:00)와 수동 실행(`workflow_dispatch`). GenRank 한국어 측정은 일요일 00:10 KST에 시작해 01:30 KST 무렵 끝납니다(`/runs`의 `started_at`·`completed_at`, 최근 4주 확인). 일요일(KST)은 참가자 한도가 분당 10·하루 100으로 줄어 피했습니다.
+- **순서**: `scripts/check-week.mjs`가 `/runs`를 한 번 불러 새 측정 주가 나왔는지 봅니다. 저장된 주(`public/data/index.json`의 `week_start`)와 같으면 여기서 끝나고 아무것도 커밋하지 않습니다. 새 주가 있으면 수집(`collect.mjs --refresh`) → JSON 생성(`build.mjs`) → `npm run check:data` → `public/data`가 바뀌었을 때만 `github-actions[bot]` 이름으로 "데이터 갱신 YYYY-MM-DD" 커밋 → `pages.yml`을 불러 빌드·배포합니다.
+- **호출 수**: 측정 주가 그대로면 1요청. 새 주가 있으면 약 30요청(약 54단위): `/runs` 2, 질문 목록 3, 최근 주 결과 1요청(질문 24개, 24단위), 지난주 결과 24. 요청 간격 2.6초(분당 23회 이하)이고 실행당 예산은 60요청(`GENRANK_BUDGET`)이라 분당 30·하루 1,000 한도 안입니다. 실행 로그 끝에 실제 요청 수를 찍습니다.
+- **실패할 때**: 수집, 생성, 검사 중 하나라도 실패하면 커밋과 배포를 하지 않습니다. 사이트는 지난 데이터 그대로 남고, 실패는 Actions 기록에 남습니다.
+- **키**: 저장소 비밀값 `GENRANK_API_KEY`로만 넘기고, 스크립트는 키나 `Authorization` 헤더를 출력하지 않습니다. 원자료(`data/raw/`)는 실행 중에만 쓰고 커밋하지 않습니다.
+- 수동으로 전체 과정을 점검하려면 Actions에서 `force`를 켜고 실행합니다. 측정 주가 같아도 다시 받아 생성하고, 결과가 같으면 커밋하지 않습니다.
 
 ## 폴더 구조
 
@@ -143,7 +154,7 @@ scripts/        수집·추출·생성·검사 (아래 표)
 public/data/    화면용 JSON (커밋함)
 fixtures/       계약과 같은 모양의 가짜 데이터 (화면 개발용)
 e2e/            정적 서버와 브라우저 흐름 점검
-.github/        GitHub Pages 배포 워크플로
+.github/        Pages 배포(pages.yml)와 주간 갱신(refresh.yml) 워크플로
 docs/           데이터 계약
 reports/        업종 후보 10개 비교 보고서와 수치
 verification/   사람이 읽듯 표시한 정답 라벨과 묶임 판정 표본
@@ -157,6 +168,7 @@ data/raw/       API 원자료 (커밋하지 않음)
 | `scripts/criteria.mjs` | 업종별 기준 사전(이름, 설명, 표현, 초안 문장) |
 | `scripts/analyze.mjs` | 문장 나누기, 기준 찾기, 묶임 판정(v1은 전후 비교용) |
 | `scripts/load.mjs` | 저장된 원자료 읽기(주별) |
+| `scripts/check-week.mjs` | 주간 갱신에서 새 측정 주가 나왔는지 확인(`/runs` 1회) |
 | `scripts/collect.mjs` | API 수집(필요할 때만) |
 | `scripts/build.mjs` | 화면용 JSON 생성 |
 | `scripts/check-data.mjs` | JSON 검사 |
