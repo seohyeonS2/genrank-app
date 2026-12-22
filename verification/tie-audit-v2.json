@@ -1,0 +1,46 @@
+{
+  "what": "브랜드 묶임 판정 v2 재점검. 측정 주 2026-12-20, 업종 3개(반려동물 장난감, 수납·정리, 캐리어). 문장마다 원문 앞 세 줄을 함께 읽고 판정했다. 판정은 이 작업을 한 AI 코딩 도우미(Claude Code)가 했고 사람이 다시 보지는 않았다.",
+  "baseline": {
+    "rule": "v1 (업종 비교 보고서 3절)",
+    "sample": "업종 10개의 빈 기준 20개에서 '안 묶임' 문장 86개",
+    "misclassified": 24,
+    "rate": 0.28,
+    "note": "제품 설명인데 안 묶임으로 잡힌 문장. 원인은 제목 줄에만 있는 브랜드, 엔티티 목록에 없는 제품."
+  },
+  "rounds": [
+    {
+      "rule": "v2-a: 같은 블록의 제목 줄(#, 굵은 글씨 줄) 브랜드를 물려받음 + 제목 아래가 상품 링크 목록이면 제품 제목으로 봄 + 상품 링크 줄은 기준 찾기에서 제외",
+      "sample": "v1에서 빈 기준 후보였거나 그 근처였던 12개 기준의 '안 묶임' 문장을 2개 중 1개씩 뽑은 71문장",
+      "misclassified": 16,
+      "rate": 0.225,
+      "causes": ["쌤소나이트/샘소나이트 표기 차이", "Google AI Overviews 원문에서 브랜드 링크 글자가 빠진 줄('- : 설명', ', , 등')", "엔티티 목록에 없는 제품명이 목록 항목 제목인 경우", "GPT 답변에서 브랜드를 말한 문단 뒤의 '- 가격: …' 같은 사양 불릿"]
+    },
+    {
+      "rule": "v2 최종: 위 네 원인에 대한 규칙 추가, 들여 쓴 이어지는 줄은 위 항목을 물려받음",
+      "sample": "node scripts/tie-audit.mjs untied 60 777 — 모든 기준의 '안 묶임' 문장 796개 중 무작위 60개",
+      "misclassified": 3,
+      "rate": 0.05,
+      "examples": [
+        "home-storage-best-living-box | Google AI Overviews | '(쿠기스 / 삼라): 규격화된 디자인과…' — 브랜드 이름이 빠지고 괄호만 남은 줄",
+        "home-storage-best-shelving-hanger-2 | Google AI Overviews | '…부담 없이 쓰기 좋은 모델입니다.' — 이름이 빠진 제품 설명 문단",
+        "fashion-luggage-best-size-capacity | GPT-6 Luna | '확장해서 부치면 기준을 넘을 수 있으니…' — 특정 제품 사양 뒤에 붙은 문장(경계 사례로 오분류에 셈)"
+      ]
+    }
+  ],
+  "over_tie_check": {
+    "what": "반대 방향 오류: v1에서는 안 묶였는데 v2에서 묶인 문장이 실제로는 일반 조언인지",
+    "sample": "node scripts/tie-audit.mjs newly-tied 40 778 — 329문장 중 무작위 40개",
+    "wrongly_tied_before_fix": 5,
+    "fix": "'조사 없는 명사 5개 이상이면 제품명' 규칙이 '거실 매트 유무 및 층간소음 민감도' 같은 조언 항목을 제품으로 봐서, 조언에 흔한 말(유무, 여부, 확인, 선택, 팁 등)이 있으면 제외",
+    "wrongly_tied_after_fix": 2,
+    "rate_after_fix": 0.05,
+    "remaining": ["'### 그 외 추천 틈새 수납장' 제목 줄 자체", "'(본인, 가족, 친구) 사용하시는 분의 연령대와…' 되묻는 마무리 문장"]
+  },
+  "effect_on_gap": {
+    "week": "2026-12-20",
+    "thresholds": "share >= 0.2 and tied_share <= 0.5",
+    "products-pets-toys": { "criteria": 13, "gap_v1": ["swallow", "sound"], "gap_v2": ["swallow"] },
+    "products-home-storage": { "criteria": 14, "gap_v1": ["load", "moisture", "mobility", "access"], "gap_v2": ["moisture"] },
+    "products-fashion-luggage": { "criteria": 16, "gap_v1": ["organize", "airline", "noise", "handle"], "gap_v2": ["airline"] }
+  }
+}

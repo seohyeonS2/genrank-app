@@ -1,0 +1,1782 @@
+{
+  "key": "products-home-storage",
+  "name": "수납·정리",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-storage",
+  "week_start": "2026-12-20",
+  "previous_week": "2026-12-13",
+  "methodology_version": "7.2",
+  "answers_total": 48,
+  "models": [
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "answers": 8
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "answers": 8
+    },
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "answers": 8
+    }
+  ],
+  "thresholds": {
+    "min_share": 0.2,
+    "max_tied_share": 0.5,
+    "note": "답변의 20% 이상에서 나오고, 그 기준을 말한 답변 가운데 특정 브랜드·제품 설명과 함께 나온 답변이 절반 이하인 기준을 빈 기준 후보로 표시합니다. 잘 팔린다는 뜻은 아닙니다."
+  },
+  "criteria": [
+    {
+      "id": "size-fit",
+      "name": "치수 맞춤",
+      "summary": "폭·깊이·높이를 재서 공간에 맞추라는 언급입니다.",
+      "answers": 41,
+      "share": 0.854,
+      "previous_answers": 38,
+      "tied_share": 0.732,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "라이피스트",
+          "name": "라이피스트",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%9D%BC%EC%9D%B4%ED%94%BC%EC%8A%A4%ED%8A%B8"
+        },
+        {
+          "slug": "스피드랙",
+          "name": "스피드랙",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%94%BC%EB%93%9C%EB%9E%99"
+        },
+        {
+          "slug": "2fac-길이조절-모듈형-수저정리함",
+          "name": "2FAC 길이조절 모듈형 수저정리함",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/2fac-%EA%B8%B8%EC%9D%B4%EC%A1%B0%EC%A0%88-%EB%AA%A8%EB%93%88%ED%98%95-%EC%88%98%EC%A0%80%EC%A0%95%EB%A6%AC%ED%95%A8"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "공구 없이 조립할 수 있고, 크기와 단 수를 골라 쓸 수 있어서요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "question_text": "서랍 정리 트레이 추천해 줘",
+          "sentence": "서랍 정리 트레이는 정리하려는 물건의 종류(주방, 화장대, 옷장 등)와 서랍의 크기에 맞춰 선택하는 것이 가장 중요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "틈새 수납장은 어디에 둘지와 틈의 실제 폭에 따라 추천이 달라요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "에어라벨 초슬림 높이조절 슈즈렉은 초슬림형 디자인과 높낮이 조절 기능을 갖췄고 가격은 12,600원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "text": "1,000원~2,000원 대의 부담 없는 가격으로, 다양한 사이즈로 나옵니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "오늘의집 상품 페이지에 57,600원으로 표시돼 있어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        }
+      ],
+      "draft_sentence": "{상품명}의 바깥 치수(가로×세로×높이)는 {사양}입니다."
+    },
+    {
+      "id": "value",
+      "name": "가성비·가격 부담",
+      "summary": "가격 대비 품질, 저렴한 대안, 가격 부담을 언급한 경우입니다.",
+      "answers": 33,
+      "share": 0.688,
+      "previous_answers": 31,
+      "tied_share": 0.848,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 5,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 9,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 5,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "아이리스",
+          "name": "아이리스",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EB%A6%AC%EC%8A%A4"
+        },
+        {
+          "slug": "코멧",
+          "name": "코멧",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%A7"
+        },
+        {
+          "slug": "코멧-홈",
+          "name": "코멧 홈",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%A7-%ED%99%88"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "closet-organizer-brands-maximizing-space",
+          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
+          "sentence": "옷장 정리용품은 가성비형, 투명 서랍형, 옷 보관·패브릭형으로 나눠 보면 고르기 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "강력 접착식 / 흡착식 선반 (가장 대중적이고 가성비 좋은 제품)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "용도별로 몇 개만 고르면 이 조합이 가성비 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "냉장고 옆 좁은 틈새를 완벽 활용하는 슬라이딩 수납장이라는 설명이 붙어 있고, 최저가는 61,900원으로 확인됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "text": "1,000원~2,000원 대의 부담 없는 가격으로, 다양한 사이즈로 나옵니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "text": "가벼운 선반을 저렴하게 찾는다면: 한샘몰의 스파이더락 알루미늄 코너 선반 2개입(약 9,900원).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
+        }
+      ],
+      "draft_sentence": "{상품명}의 판매가와 구성은 {사양}입니다."
+    },
+    {
+      "id": "space",
+      "name": "공간 활용",
+      "summary": "틈새, 자투리 공간, 좁은 곳을 효율적으로 쓰는지를 언급한 경우입니다.",
+      "answers": 28,
+      "share": 0.583,
+      "previous_answers": 29,
+      "tied_share": 0.821,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 5,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "공간애-틈새수납장-슬림서랍장",
+          "name": "공간애 틈새수납장 슬림서랍장",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B3%B5%EA%B0%84%EC%95%A0-%ED%8B%88%EC%83%88%EC%88%98%EB%82%A9%EC%9E%A5-%EC%8A%AC%EB%A6%BC%EC%84%9C%EB%9E%8D%EC%9E%A5"
+        },
+        {
+          "slug": "까사마루",
+          "name": "까사마루",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B9%8C%EC%82%AC%EB%A7%88%EB%A3%A8"
+        },
+        {
+          "slug": "네이프-이동식-미니-행거-스탠드-옷걸이-행거-원룸-nm500우드",
+          "name": "네이프 이동식 미니 행거 스탠드 옷걸이 행거 원룸 NM500우드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%EC%9D%B4%ED%94%84-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%AF%B8%EB%8B%88-%ED%96%89%EA%B1%B0-%EC%8A%A4%ED%83%A0%EB%93%9C-%EC%98%B7%EA%B1%B8%EC%9D%B4-%ED%96%89%EA%B1%B0-%EC%9B%90%EB%A3%B8-nm500%EC%9A%B0%EB%93%9C"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "샤워 부스 구석의 남는 틈새 공간을 효율적으로 활용하고 싶다면 코너형이 적합하며, 세면대 앞이나 넓은 벽면에 넉넉한 가로 수납이 필요하다면 일자형 선반을 추천합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "틈새 수납장은 어디에 둘지와 틈의 실제 폭에 따라 추천이 달라요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "냉장고 옆 좁은 틈새를 완벽 활용하는 슬라이딩 수납장이라는 설명이 붙어 있고, 최저가는 61,900원으로 확인됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "text": "1,000원~2,000원 대의 부담 없는 가격으로, 다양한 사이즈로 나옵니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "가구처럼 깔끔하게 보이는 수납장: 인터데코 20cm 틈새 수납장 — 검색된 판매 페이지 기준 약 8만 원대예요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        }
+      ],
+      "draft_sentence": "{상품명}은 {사양} 크기라 좁은 틈이나 자투리 공간에 맞춰 고를 수 있습니다."
+    },
+    {
+      "id": "durability",
+      "name": "내구성·튼튼함",
+      "summary": "오래 쓰는지, 쉽게 망가지거나 닳지 않는지를 언급한 경우입니다.",
+      "answers": 26,
+      "share": 0.542,
+      "previous_answers": 28,
+      "tied_share": 0.846,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "아이리스",
+          "name": "아이리스",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EB%A6%AC%EC%8A%A4"
+        },
+        {
+          "slug": "코멕스",
+          "name": "코멕스",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%95%EC%8A%A4"
+        },
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "창신리빙",
+          "name": "창신리빙",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B0%BD%EC%8B%A0%EB%A6%AC%EB%B9%99"
+        },
+        {
+          "slug": "올지-무타공-sus304-스테인리스-욕실선반",
+          "name": "올지 무타공 SUS304 스테인리스 욕실선반",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%AC%EC%A7%80-%EB%AC%B4%ED%83%80%EA%B3%B5-sus304-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%9A%95%EC%8B%A4%EC%84%A0%EB%B0%98"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "리뷰는 별점보다 \"무게를 넣었을 때 변형됐는지\" 같은 후기를 중심으로 보시는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
+          "sentence": "원룸에서 행거를 고를 때 가장 중요한 점은 ‘겨울철 무거운 코트나 패딩을 가득 걸어도 무너지지 않는 튼튼함’과 ‘제한된 공간을 효율적으로 쓰는 수납력’입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "튼튼함을 최우선으로 보면 코멕스 네오박스를 먼저 추천해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "text": "1만원대 가성비 STS304 고강도 프레임 로켓배송 제품으로, 부식에 강한 STS304 프레임이 장점입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "5단 구성, 현재 표시가 134,900원.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "코멧 튼튼한 무볼트 간편조립 철재 선반 : 3만 원대의 합리적인 가격대로 입문용 베란다·다용도실 선반으로 많이 선택됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        }
+      ],
+      "draft_sentence": "{상품명}의 소재와 두께는 {사양}입니다."
+    },
+    {
+      "id": "visible",
+      "name": "투명·내용물 확인",
+      "summary": "투명한 몸체나 라벨로 안에 든 물건을 확인할 수 있는지를 언급한 경우입니다.",
+      "answers": 24,
+      "share": 0.5,
+      "previous_answers": 18,
+      "tied_share": 0.708,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "무인양품",
+          "name": "무인양품",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%9D%B8%EC%96%91%ED%92%88"
+        },
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "아이리스",
+          "name": "아이리스",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EB%A6%AC%EC%8A%A4"
+        },
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "코멕스",
+          "name": "코멕스",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%95%EC%8A%A4"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "투명 제품은 내용물 확인이 쉽고, 흰색 불투명 제품은 인테리어 효과가 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "컬러 맞추기 (화이트/투명 추천): 알록달록한 색상의 수납함보다 화이트 계열이나 투명한 제품으로 통일해야 집이 훨씬 넓고 깔끔해 보입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "오래 쓸 기본형: 코멕스 네오박스 — 반투명이라 내용물이 보이고, 잠금 방식이라 이동할 때도 편리해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "에어라벨 초슬림 높이조절 슈즈렉은 초슬림형 디자인과 높낮이 조절 기능을 갖췄고 가격은 12,600원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "text": "1,000원~2,000원 대의 부담 없는 가격으로, 다양한 사이즈로 나옵니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "창고·베란다: 이케아 SAMLA 투명 수납함+뚜껑 — 45L 기준 9,900원.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        }
+      ],
+      "draft_sentence": "{상품명}의 본체 소재와 투명도는 {사양}입니다."
+    },
+    {
+      "id": "stack",
+      "name": "쌓기·모듈 조합",
+      "summary": "여러 개를 쌓거나 모듈로 이어 쓰는지를 언급한 경우입니다.",
+      "answers": 23,
+      "share": 0.479,
+      "previous_answers": 24,
+      "tied_share": 0.609,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "무인양품",
+          "name": "무인양품",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%9D%B8%EC%96%91%ED%92%88"
+        },
+        {
+          "slug": "창신리빙",
+          "name": "창신리빙",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B0%BD%EC%8B%A0%EB%A6%AC%EB%B9%99"
+        },
+        {
+          "slug": "코멕스",
+          "name": "코멕스",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%95%EC%8A%A4"
+        },
+        {
+          "slug": "2fac-길이조절-모듈형-수저정리함",
+          "name": "2FAC 길이조절 모듈형 수저정리함",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/2fac-%EA%B8%B8%EC%9D%B4%EC%A1%B0%EC%A0%88-%EB%AA%A8%EB%93%88%ED%98%95-%EC%88%98%EC%A0%80%EC%A0%95%EB%A6%AC%ED%95%A8"
+        },
+        {
+          "slug": "가규",
+          "name": "가규",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%80%EA%B7%9C"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "원룸에서는 위로 쌓아도 물건을 꺼내기 편한 슬림 서랍형이나 투명창 제품이 적합하고, 틈새 공간을 입체적으로 활용할 수 있다는 평가가 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "안 쓸 때는 접어서 틈새에 보관할 수 있고, 쌓아서 쓸 수 있어 장난감, 캠핑 용품, 잡동사니 정리용으로 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "question_text": "서랍 정리 트레이 추천해 줘",
+          "sentence": "하나만 고르라면: 용도가 아직 정해지지 않았을 때는 작은 모듈형 트레이부터요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "검색된 가격은 15,000원이었어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "(18x26x15 cm) (IKEA 7,900원): 뚜껑이 있어 케이블·문구·소형 기기를 먼지 없이 쌓아 두기 좋고, 수납/정리 생활용품 페이지(IKEA) _C60ma6fcONrJ0PEP5oLOkAU_37 에서…",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "홈던트하우스 모듈 선반 · 56,700원 · 4.90 · 3,487개",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        }
+      ],
+      "draft_sentence": "{상품명}은 {사양} 방식으로 쌓거나 이어 쓸 수 있습니다."
+    },
+    {
+      "id": "adjust",
+      "name": "높이·칸 조절",
+      "summary": "선반 높이나 칸을 바꿀 수 있는지를 언급한 경우입니다.",
+      "answers": 22,
+      "share": 0.458,
+      "previous_answers": 19,
+      "tied_share": 0.773,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "구공가게-철제-5단-수납장",
+          "name": "구공가게 철제 5단 수납장",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B5%AC%EA%B3%B5%EA%B0%80%EA%B2%8C-%EC%B2%A0%EC%A0%9C-5%EB%8B%A8-%EC%88%98%EB%82%A9%EC%9E%A5"
+        },
+        {
+          "slug": "네이프-이동식-미니-행거-스탠드-옷걸이-행거-원룸-nm500우드",
+          "name": "네이프 이동식 미니 행거 스탠드 옷걸이 행거 원룸 NM500우드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%EC%9D%B4%ED%94%84-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%AF%B8%EB%8B%88-%ED%96%89%EA%B1%B0-%EC%8A%A4%ED%83%A0%EB%93%9C-%EC%98%B7%EA%B1%B8%EC%9D%B4-%ED%96%89%EA%B1%B0-%EC%9B%90%EB%A3%B8-nm500%EC%9A%B0%EB%93%9C"
+        },
+        {
+          "slug": "다이소-칸막이-보드-중형-2개입",
+          "name": "다이소 칸막이 보드 중형 2개입",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%B9%B8%EB%A7%89%EC%9D%B4-%EB%B3%B4%EB%93%9C-%EC%A4%91%ED%98%95-2%EA%B0%9C%EC%9E%85"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "question_text": "서랍 정리 트레이 추천해 줘",
+          "sentence": "화장대·욕실: 작은 화장품을 구분하기 좋은 서랍형이나 칸막이형이 유용하고, 물기에 강한 소재를 고르는 것이 좋다고 합니다(화장대나 욕실에는 작은 화장품이나 용품을 구분할 수 있는 서랍형 또는 칸막이형).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "closet-organizer-brands-maximizing-space",
+          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
+          "sentence": "용도(리빙박스, 행거 수납, 서랍장 칸막이 등)와 선호하는 인테리어 스타일에 맞춰 선택해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "박스와 청소용품을 나눠 놓기 좋고, 선반 높이 조절이 되는 제품이 실용적입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "에어라벨 초슬림 높이조절 슈즈렉은 초슬림형 디자인과 높낮이 조절 기능을 갖췄고 가격은 12,600원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "다이소 칸막이 보드 중형 2개입 | 1,000원 | 다이소몰 | 초저가 서랍 구획 분리",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "다이소에서는 1,000원\\~3,000원대의 칸막이, 투명 정리함, 냉장고 정리 트레이 등 저렴한 가격으로 다양한 공간 정리가 가능합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        }
+      ],
+      "draft_sentence": "{상품명}의 높이·칸 조절 범위는 {사양}입니다."
+    },
+    {
+      "id": "design",
+      "name": "디자인·분위기",
+      "summary": "색상, 생김새, 인테리어와 어울리는지를 언급한 경우입니다.",
+      "answers": 22,
+      "share": 0.458,
+      "previous_answers": 18,
+      "tied_share": 0.727,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "무인양품",
+          "name": "무인양품",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%9D%B8%EC%96%91%ED%92%88"
+        },
+        {
+          "slug": "아이리스",
+          "name": "아이리스",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EB%A6%AC%EC%8A%A4"
+        },
+        {
+          "slug": "이케아",
+          "name": "이케아",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%BC%80%EC%95%84"
+        },
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "대원샵",
+          "name": "대원샵",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8C%80%EC%9B%90%EC%83%B5"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "투명 제품은 내용물 확인이 쉽고, 흰색 불투명 제품은 인테리어 효과가 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "closet-organizer-brands-maximizing-space",
+          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
+          "sentence": "용도(리빙박스, 행거 수납, 서랍장 칸막이 등)와 선호하는 인테리어 스타일에 맞춰 선택해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "디자인과 적층도 중요: 리빙숲 스퀘어 리빙박스 — PP 소재, 홈이 맞물리는 적층 구조이며 판매처 안내 기준 권장 적재하중은 50~60kg입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "에어라벨 초슬림 높이조절 슈즈렉은 초슬림형 디자인과 높낮이 조절 기능을 갖췄고 가격은 12,600원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "다이소 정리대 · 라탄 서랍장, 다용도 적층 정리대 등 인테리어 효과와 실용성을 겸비한 제품이 있음 · 3,000원 \\~ 5,000원",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "text": "1만원대 가성비 STS304 고강도 프레임 로켓배송 제품으로, 부식에 강한 STS304 프레임이 장점입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
+        }
+      ],
+      "draft_sentence": "{상품명}의 색상과 마감은 {사양}입니다."
+    },
+    {
+      "id": "install",
+      "name": "설치·조립 방식",
+      "summary": "무타공, 접착, 조립 방식처럼 설치하는 방법을 언급한 경우입니다.",
+      "answers": 22,
+      "share": 0.458,
+      "previous_answers": 25,
+      "tied_share": 0.818,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "스피드랙",
+          "name": "스피드랙",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%94%BC%EB%93%9C%EB%9E%99"
+        },
+        {
+          "slug": "올지-무타공-sus304-스테인리스-욕실선반",
+          "name": "올지 무타공 SUS304 스테인리스 욕실선반",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%AC%EC%A7%80-%EB%AC%B4%ED%83%80%EA%B3%B5-sus304-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%9A%95%EC%8B%A4%EC%84%A0%EB%B0%98"
+        },
+        {
+          "slug": "울트라랙",
+          "name": "울트라랙",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%9E%99"
+        },
+        {
+          "slug": "코멧-무볼트-철재-선반",
+          "name": "코멧 무볼트 철재 선반",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A9%A7-%EB%AC%B4%EB%B3%BC%ED%8A%B8-%EC%B2%A0%EC%9E%AC-%EC%84%A0%EB%B0%98"
+        },
+        {
+          "slug": "까사마루-멀티-2단-행거-2p-블랙-2060-x-380-x-1850-mm",
+          "name": "까사마루 멀티 2단 행거 2p 블랙 2060 x 380 x 1850 mm",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B9%8C%EC%82%AC%EB%A7%88%EB%A3%A8-%EB%A9%80%ED%8B%B0-2%EB%8B%A8-%ED%96%89%EA%B1%B0-2p-%EB%B8%94%EB%9E%99-2060-x-380-x-1850-mm"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "무타공 욕실 선반은 설치 방식(접착·흡착)과 형태(일자형·코너형)를 먼저 정하면 고르기 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
+          "sentence": "나사나 볼트를 조일 필요 없이 망치로 톡톡 끼워 맞추는 조립식 철제 선반/행거 형태입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "물 빠짐 구멍이 있고, 접착 패드를 따로 교체할 수 있는 제품이면 관리가 편해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "가격이 1만 원대~3만 원대로 매우 저렴하고, 조립이 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "5단 구성, 현재 표시가 134,900원.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "text": "가성비와 실용성으로 입소문이 난 까사마루의 2단 스탠드 행거로, 5만 원 미만의 합리적인 가격에 넉넉한 걸이 공간을 제공합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
+        }
+      ],
+      "draft_sentence": "{상품명}의 설치·조립 방식은 {사양}입니다."
+    },
+    {
+      "id": "load",
+      "name": "하중·처짐",
+      "summary": "선반·행거가 버티는 무게, 처지거나 휘는지를 언급한 경우입니다.",
+      "answers": 19,
+      "share": 0.396,
+      "previous_answers": 20,
+      "tied_share": 0.632,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "창신리빙",
+          "name": "창신리빙",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%B0%BD%EC%8B%A0%EB%A6%AC%EB%B9%99"
+        },
+        {
+          "slug": "가쯔",
+          "name": "가쯔",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%80%EC%AF%94"
+        },
+        {
+          "slug": "까사마루-멀티-2단-행거-2p-블랙-2060-x-380-x-1850-mm",
+          "name": "까사마루 멀티 2단 행거 2p 블랙 2060 x 380 x 1850 mm",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B9%8C%EC%82%AC%EB%A7%88%EB%A3%A8-%EB%A9%80%ED%8B%B0-2%EB%8B%A8-%ED%96%89%EA%B1%B0-2p-%EB%B8%94%EB%9E%99-2060-x-380-x-1850-mm"
+        },
+        {
+          "slug": "도디스",
+          "name": "도디스",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8F%84%EB%94%94%EC%8A%A4"
+        },
+        {
+          "slug": "리벤스-product",
+          "name": "리벤스 (제품)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%B2%A4%EC%8A%A4-product"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "다만 무거운 물건을 올리면 떨어질 수 있으니 가벼운 샴푸·비누 정도에 적합합니다(일반적인 주의사항이며, 제품별 하중은 상세페이지에서 확인하세요).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "단단한 플라스틱 & 밀폐·적층형 (무거운 물건, 장난감, 다용도실 수납)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
+          "sentence": "옷을 가려 깔끔하게 두고 싶을 때: 같은 브랜드 커튼형도 공식 표기 최대 하중 80kg",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "text": "5단 구성, 현재 표시가 134,900원.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "text": "가성비와 실용성으로 입소문이 난 까사마루의 2단 스탠드 행거로, 5만 원 미만의 합리적인 가격에 넉넉한 걸이 공간을 제공합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "text": "내구성 확인: 저가형 행거는 파이프가 얇아 무거운 코트 무게를 버티지 못하고 처질 수 있으므로, 최소 2만 원대 이상의 튼튼한 제품을 고려하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
+        }
+      ],
+      "draft_sentence": "{상품명}의 단당 허용 하중은 {사양}입니다."
+    },
+    {
+      "id": "mobility",
+      "name": "바퀴·이동",
+      "summary": "바퀴나 이동식 구조로 옮기기 쉬운지를 언급한 경우입니다.",
+      "answers": 17,
+      "share": 0.354,
+      "previous_answers": 18,
+      "tied_share": 0.706,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fodoss-접이식-행거",
+          "name": "FODOSS 접이식 행거",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fodoss-%EC%A0%91%EC%9D%B4%EC%8B%9D-%ED%96%89%EA%B1%B0"
+        },
+        {
+          "slug": "네이프-이동식-미니-행거-스탠드-옷걸이-행거-원룸-nm500우드",
+          "name": "네이프 이동식 미니 행거 스탠드 옷걸이 행거 원룸 NM500우드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%EC%9D%B4%ED%94%84-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%AF%B8%EB%8B%88-%ED%96%89%EA%B1%B0-%EC%8A%A4%ED%83%A0%EB%93%9C-%EC%98%B7%EA%B1%B8%EC%9D%B4-%ED%96%89%EA%B1%B0-%EC%9B%90%EB%A3%B8-nm500%EC%9A%B0%EB%93%9C"
+        },
+        {
+          "slug": "리빙스타-공식몰",
+          "name": "리빙스타 공식몰",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%B9%99%EC%8A%A4%ED%83%80-%EA%B3%B5%EC%8B%9D%EB%AA%B0"
+        },
+        {
+          "slug": "리빙스타-기본형-행거",
+          "name": "리빙스타 기본형 행거",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%B9%99%EC%8A%A4%ED%83%80-%EA%B8%B0%EB%B3%B8%ED%98%95-%ED%96%89%EA%B1%B0"
+        },
+        {
+          "slug": "리빙스타-이동식형-행거",
+          "name": "리빙스타 이동식형 행거",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%B9%99%EC%8A%A4%ED%83%80-%EC%9D%B4%EB%8F%99%EC%8B%9D%ED%98%95-%ED%96%89%EA%B1%B0"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "바퀴 여부: 자주 옮기거나 청소를 해야 하면 이동식 바퀴형도 고려해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "냉장고 옆, 세탁기 옆 등 애매하게 남는 10~15cm의 좁은 틈새에 바퀴 달린 선반을 넣으면 공간 활용도가 극대화됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
+          "sentence": "청소할 때 자주 옮겨야 할 때: 이동식형.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "text": "2만원대 초반의 압도적인 가성비를 자랑하는 이동식 행거로, 좁은 원룸이나 자취방에 제격이라는 평가가 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "가격이 1만 원대~3만 원대로 매우 저렴하고, 조립이 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "GS SHOP 검색 기준 13,900원, 리뷰 4.4점(6건)이지만 리뷰 수는 적은 편이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        }
+      ],
+      "draft_sentence": "{상품명}의 바퀴 구성은 {사양}입니다."
+    },
+    {
+      "id": "moisture",
+      "name": "습기·녹 방지",
+      "summary": "욕실·베란다의 습기, 녹, 물 빠짐, 곰팡이를 언급한 경우입니다.",
+      "answers": 17,
+      "share": 0.354,
+      "previous_answers": 13,
+      "tied_share": 0.471,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 0,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "올지-무타공-sus304-스테인리스-욕실선반",
+          "name": "올지 무타공 SUS304 스테인리스 욕실선반",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%AC%EC%A7%80-%EB%AC%B4%ED%83%80%EA%B3%B5-sus304-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%9A%95%EC%8B%A4%EC%84%A0%EB%B0%98"
+        },
+        {
+          "slug": "로렌드-초강력-흡착식-무타공-욕실선반",
+          "name": "로렌드 초강력 흡착식 무타공 욕실선반",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EB%A0%8C%EB%93%9C-%EC%B4%88%EA%B0%95%EB%A0%A5-%ED%9D%A1%EC%B0%A9%EC%8B%9D-%EB%AC%B4%ED%83%80%EA%B3%B5-%EC%9A%95%EC%8B%A4%EC%84%A0%EB%B0%98"
+        },
+        {
+          "slug": "리빙숲",
+          "name": "리빙숲",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%B9%99%EC%88%B2"
+        },
+        {
+          "slug": "보노하우스",
+          "name": "보노하우스",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B3%B4%EB%85%B8%ED%95%98%EC%9A%B0%EC%8A%A4"
+        },
+        {
+          "slug": "스피드랙-무볼트-철제-선반",
+          "name": "스피드랙 무볼트 철제 선반",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%94%BC%EB%93%9C%EB%9E%99-%EB%AC%B4%EB%B3%BC%ED%8A%B8-%EC%B2%A0%EC%A0%9C-%EC%84%A0%EB%B0%98"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "접착식: 접착식과 흡착식 중 설치 목적에 맞춰 선택해야 하며, 습기가 많은 욕실 특성상 STS304 스테인리스나 알루미늄 소재와 물빠짐 구조를 확인하는 것이 중요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "베란다는 결로와 습기가 생기기 쉬우므로, 선반 판자가 생나무나 일반 합판인 경우 쉽게 불어나거나 곰팡이가 습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "물 빠짐 구멍이 있고, 접착 패드를 따로 교체할 수 있는 제품이면 관리가 편해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "계절 침구는 IKEA SKUBB 스쿠브 수납박스 (8,900원, 43x53x19 cm)나 대용량 지퍼형 수납백이 공간 효율이 좋고, 욕실·주방 소품은 스테인리스·물빠짐 구조 위주로 고르면 관리가 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        }
+      ],
+      "draft_sentence": "{상품명}의 소재와 표면 처리는 {사양}입니다."
+    },
+    {
+      "id": "reviews",
+      "name": "후기·평점",
+      "summary": "구매 후기, 평점, 재구매를 판단 근거로 언급한 경우입니다.",
+      "answers": 16,
+      "share": 0.333,
+      "previous_answers": 16,
+      "tied_share": 0.625,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 0,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "가규",
+          "name": "가규",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B0%80%EA%B7%9C"
+        },
+        {
+          "slug": "까사마루-멀티-2단-행거-2p-블랙-2060-x-380-x-1850-mm",
+          "name": "까사마루 멀티 2단 행거 2p 블랙 2060 x 380 x 1850 mm",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B9%8C%EC%82%AC%EB%A7%88%EB%A3%A8-%EB%A9%80%ED%8B%B0-2%EB%8B%A8-%ED%96%89%EA%B1%B0-2p-%EB%B8%94%EB%9E%99-2060-x-380-x-1850-mm"
+        },
+        {
+          "slug": "라이피스트",
+          "name": "라이피스트",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%9D%BC%EC%9D%B4%ED%94%BC%EC%8A%A4%ED%8A%B8"
+        },
+        {
+          "slug": "로렌드-초강력-흡착식-무타공-욕실선반",
+          "name": "로렌드 초강력 흡착식 무타공 욕실선반",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EB%A0%8C%EB%93%9C-%EC%B4%88%EA%B0%95%EB%A0%A5-%ED%9D%A1%EC%B0%A9%EC%8B%9D-%EB%AC%B4%ED%83%80%EA%B3%B5-%EC%9A%95%EC%8B%A4%EC%84%A0%EB%B0%98"
+        },
+        {
+          "slug": "메드세르-product",
+          "name": "메드세르 (제품)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EB%93%9C%EC%84%B8%EB%A5%B4-product"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "리뷰는 별점보다 \"무게를 넣었을 때 변형됐는지\" 같은 후기를 중심으로 보시는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "가격과 평점만으로 선반의 내구성을 판단하기는 어려워요. 베란다에 놓을 때는 선반의 최대 하중과 물건을 놓을 칸의 높이를 함께 확인하는 편이 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "GS SHOP 검색 기준 13,900원, 리뷰 4.4점(6건)이지만 리뷰 수는 적은 편이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "text": "가성비와 실용성으로 입소문이 난 까사마루의 2단 스탠드 행거로, 5만 원 미만의 합리적인 가격에 넉넉한 걸이 공간을 제공합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "text": "오늘의집 기준 약 1만 5천 원대, 후기 3,700건 이상인 기본형이라 샴푸·바디워시 정리용으로 무난해 보여요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
+        }
+      ],
+      "draft_sentence": "{상품명}의 구매 후기와 평점은 {사양}입니다."
+    },
+    {
+      "id": "access",
+      "name": "꺼내기 편함",
+      "summary": "서랍·슬라이딩·문 방식처럼 물건을 꺼내고 넣는 방법을 언급한 경우입니다.",
+      "answers": 15,
+      "share": 0.313,
+      "previous_answers": 19,
+      "tied_share": 0.533,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "다이소",
+          "name": "다이소",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%9D%B4%EC%86%8C"
+        },
+        {
+          "slug": "랩소디-3단",
+          "name": "랩소디 3단",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%9E%A9%EC%86%8C%EB%94%94-3%EB%8B%A8"
+        },
+        {
+          "slug": "랩소디-핸들리스-슬라이딩-틈새-수납장-가로폭-20cm-좌측형",
+          "name": "랩소디 핸들리스 슬라이딩 틈새 수납장 가로폭 20cm 좌측형",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%9E%A9%EC%86%8C%EB%94%94-%ED%95%B8%EB%93%A4%EB%A6%AC%EC%8A%A4-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%94%A9-%ED%8B%88%EC%83%88-%EC%88%98%EB%82%A9%EC%9E%A5-%EA%B0%80%EB%A1%9C%ED%8F%AD-20cm-%EC%A2%8C%EC%B8%A1%ED%98%95"
+        },
+        {
+          "slug": "무인양품",
+          "name": "무인양품",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%9D%B8%EC%96%91%ED%92%88"
+        },
+        {
+          "slug": "무인양품-메이크-박스",
+          "name": "무인양품 메이크 박스",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%9D%B8%EC%96%91%ED%92%88-%EB%A9%94%EC%9D%B4%ED%81%AC-%EB%B0%95%EC%8A%A4"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "키 큰 슬라이딩 틈새수납장이 냉장고 옆처럼 좁은 틈을 활용하는 제품으로 여러 목록에 올라 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "견고한 폴딩박스 & 오픈도어형 (캠핑, 인테리어 수납, 자주 꺼내는 물건)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "closet-organizer-brands-maximizing-space",
+          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
+          "sentence": "옷장 형태 (붙박이장, 여닫이·슬라이딩 옷장, 드레스룸/행거)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "냉장고 옆 좁은 틈새를 완벽 활용하는 슬라이딩 수납장이라는 설명이 붙어 있고, 최저가는 61,900원으로 확인됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "home-storage-best-gap-storage",
+          "text": "GS SHOP 검색 기준 13,900원, 리뷰 4.4점(6건)이지만 리뷰 수는 적은 편이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "text": "다이소 수납함 · 3천 원대부터 다양하며, 슬라이딩, 적층, 벽면 부착 등 다양한 구조가 있음 · 1,000원 \\~ 3,000원",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
+        }
+      ],
+      "draft_sentence": "{상품명}의 여닫는 방식은 {사양}입니다."
+    }
+  ],
+  "findings": [
+    {
+      "title": "‘습기·녹 방지’ — 답변 35%에 나오지만 특정 브랜드·제품과 함께 나온 답변은 47%",
+      "body": "이번 측정 주 48개 답변 가운데 17개가 이 기준을 말했습니다. 그중 8개만 같은 항목에서 브랜드나 제품을 함께 들었고, 나머지는 일반적인 고르는 법으로만 말했습니다.",
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "접착식: 접착식과 흡착식 중 설치 목적에 맞춰 선택해야 하며, 습기가 많은 욕실 특성상 STS304 스테인리스나 알루미늄 소재와 물빠짐 구조를 확인하는 것이 중요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "베란다는 결로와 습기가 생기기 쉬우므로, 선반 판자가 생나무나 일반 합판인 경우 쉽게 불어나거나 곰팡이가 습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "title": "‘공간 활용’ 언급은 AI마다 크게 다르다 — Gemini 3.5 Flash-Lite 7/8, GPT-6 Luna 1/8",
+      "body": "같은 질문 8개에 대한 답변을 비교했습니다. 어떤 AI에서 상품이 추천되는지에 따라 상세페이지에서 먼저 보여 줄 기준이 달라질 수 있습니다.",
+      "evidence": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "title": "‘투명·내용물 확인’ 언급 답변이 지난주 18개에서 이번 주 24개로 늘었다",
+      "body": "같은 질문 8개를 2026-12-13 주와 2026-12-20 주에 비교한 값입니다(지난주 답변 48개, 이번 주 48개). 한 주 차이라 일시적인 변화일 수 있습니다.",
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "투명 제품은 내용물 확인이 쉽고, 흰색 불투명 제품은 인테리어 효과가 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        }
+      ]
+    }
+  ]
+}

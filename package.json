@@ -1,0 +1,13 @@
+{
+  "name": "genrank-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/collect.mjs && node scripts/build.mjs",
+    "data:refresh": "node scripts/collect.mjs --refresh && node scripts/build.mjs",
+    "check:data": "node scripts/check-data.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
