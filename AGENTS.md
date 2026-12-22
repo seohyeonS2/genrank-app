@@ -17,7 +17,7 @@ npm run e2e           # 설치된 Chrome으로 흐름 점검, 숫자 대조, scr
 
 ## 폴더 역할
 
-- `scripts/`: 새 주 확인(check-week), 수집(collect), 추출(analyze, criteria), 생성(build), 검사(check-data). API 키를 쓰는 곳은 `scripts/check-week.mjs`와 `scripts/collect.mjs`뿐이다.
+- `scripts/`: 새 주 확인(check-week), 수집(collect), 추출(analyze, criteria), 근거 고르기(evidence), 문장 틀(drafts), 생성(build), 검사(check-data), 갱신 상태(mark-refresh). API 키를 쓰는 곳은 `scripts/check-week.mjs`와 `scripts/collect.mjs`뿐이다.
 - `public/data/`: 화면용 JSON. `scripts/build.mjs`가 만든다. 손으로 고치지 않는다.
 - `app/`, `components/`, `lib/`: Next.js 정적 화면. 빌드할 때 `public/data/`만 읽는다.
 - `fixtures/`: 계약과 같은 모양의 가짜 데이터. `public/data/`가 없을 때만 쓰이고 화면에 "가짜 데이터" 배너가 뜬다.

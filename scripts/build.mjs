@@ -1,11 +1,13 @@
 // 저장된 원자료(data/raw/)로 화면용 JSON(public/data/)을 만든다. API는 부르지 않는다.
-// 계약: contract.md v1 (index.json, {key}.json)
+// 계약: docs/contract.md v2 (index.json, {key}.json)
 import fs from 'node:fs';
 import path from 'node:path';
 import { CATEGORIES, OUT, MIN_SHARE, MAX_TIED_SHARE, THRESHOLD_NOTE, categoryUrl, entityUrl, questionUrl, weekBefore } from './config.mjs';
 import { loadCategory, latestStoredWeek, readQuestions } from './load.mjs';
 import { DICTIONARY } from './criteria.mjs';
 import { analyzeAnswer, PRICE_RE } from './analyze.mjs';
+import { garbageReason, normSentence, evidenceRe, blockedReason, fitReason, focusCount } from './evidence.mjs';
+import { DRAFTS } from './drafts.mjs';
 
 const QUOTE_MAX = 120;
 const round = (x, d = 3) => +x.toFixed(d);
@@ -69,7 +71,6 @@ function score(u, re) {
   if (/[A-Za-z]{6,}/.test(t.replace(/[A-Z]{2,}|https?\S+/g, ''))) s -= 1; // 한국어 문장 속 낯선 영단어
   return s;
 }
-const bestUnit = (units, re) => units.map((u, i) => ({ u, i, s: score(u, re) })).sort((x, y) => y.s - x.s || x.i - y.i)[0]?.u;
 
 function evidenceItem(a, u, re) {
   return {
@@ -80,6 +81,12 @@ function evidenceItem(a, u, re) {
     genrank_url: questionUrl(a.slug),
     source_url: cleanUrl(u.sources[0]),
   };
+}
+
+// 같은 답변에서 두 문장을 고르지 않는다
+function onePerAnswer(list) {
+  const seen = new Set();
+  return list.filter((x) => !seen.has(x.a.id) && seen.add(x.a.id));
 }
 
 // 여러 AI에서 고르게 뽑는다(정해진 순서라 다시 돌려도 같다).
@@ -121,12 +128,8 @@ function analyzeWeek(cat) {
         b.answers++;
         p.brands.set(slug, b);
       }
-      const good = h.units.filter(usable);
-      const re = dict[id].re;
-      const untied = bestUnit(good.filter((u) => !u.brands.size && !u.product), re);
-      const tied = bestUnit(good.filter((u) => u.brands.size || u.product), re);
-      if (untied) p.cands.push({ a, u: untied });
-      if (tied) p.tiedCands.push({ a, u: tied });
+      // 근거 후보: 쓸 만한 문장을 모두 둔다(고를 때 찌꺼기·표현·중복을 거른다)
+      for (const u of h.units.filter(usable)) (u.brands.size || u.product ? p.tiedCands : p.cands).push({ a, u });
       // 가격 예시: 기준 문장 자체에 가격이 있거나, 같은 항목(제목)에 있는 가격 문장
       const titles = new Set(h.units.map((u) => u.title).filter(Boolean));
       const price = h.units.find((u) => PRICE_RE.test(u.text) && usable(u)) || r.prices.find((u) => u.title && titles.has(u.title) && usable(u));
@@ -154,9 +157,8 @@ function buildCategory({ key, name }) {
       const share = p.answers / n;
       const tiedShare = p.tied / p.answers;
       const c = dict[id];
-      // 근거: 브랜드 없이 말한 문장을 먼저, 모자라면 브랜드와 묶인 문장
-      const picks = pickSpread(p.cands, 3, modelOrder, c.re);
-      if (picks.length < 3) picks.push(...pickSpread(p.tiedCands.filter((x) => !picks.some((y) => y.a.id === x.a.id)), 3 - picks.length, modelOrder, c.re));
+      const draft = DRAFTS[key]?.[id];
+      if (!draft) throw new Error(`draft missing: ${key}/${id}`);
       return {
         id,
         name: c.name,
@@ -164,16 +166,42 @@ function buildCategory({ key, name }) {
         answers: p.answers,
         share: round(share),
         previous_answers: prevPer ? prevPer[id].answers : null,
+        tied_answers: p.tied,
         tied_share: round(tiedShare),
         gap: share >= MIN_SHARE && tiedShare <= MAX_TIED_SHARE,
         by_model: modelOrder.map((m) => ({ model_id: m, answers: p.byModel[m] || 0, of: modelAnswers[m] || 0 })),
         brands: [...p.brands.values()].sort((x, y) => y.answers - x.answers || x.name.localeCompare(y.name, 'ko')).slice(0, 5).map((b) => ({ ...b, genrank_url: entityUrl(b.slug) })),
-        evidence: picks.map(({ a, u }) => evidenceItem(a, u, c.re)),
+        evidence: [],
         price_examples: pickSpread(p.prices, 3, modelOrder).map(({ a, u }) => ({ model_id: a.model_id, question_slug: a.slug, text: quote(u.text, PRICE_RE), genrank_url: questionUrl(a.slug) })),
-        draft_sentence: c.draft,
+        draft,
       };
     })
     .sort((x, y) => y.share - x.share || x.id.localeCompare(y.id));
+
+  // 근거: 많이 나온 기준부터 고르고, 한 번 쓴 문장은 다른 기준에 쓰지 않는다.
+  const used = new Set();
+  const evOk = (id) => (x) => {
+    const re = evidenceRe(key, id, dict[id].re);
+    const q = quote(x.u.text, re);
+    return !garbageReason(q) && !fitReason(key, id, q, dict) && !blockedReason(key, id, q);
+  };
+  // 다른 기준과 덜 겹치는 문장을 먼저(같은 점수면 원래 순서)
+  const focused = (id, list) => {
+    const re = evidenceRe(key, id, dict[id].re);
+    return list.map((x, i) => ({ x, i, f: focusCount(key, id, quote(x.u.text, re), dict), s: score(x.u, re) })).sort((p, q) => p.f - q.f || q.s - p.s || p.i - q.i).map((y) => y.x);
+  };
+  for (const c of criteria) {
+    const re = evidenceRe(key, c.id, dict[c.id].re);
+    const fresh = (x) => evOk(c.id)(x) && !used.has(normSentence(quote(x.u.text, re)));
+    // 브랜드 없이 말한 문장을 먼저, 모자라면 브랜드와 묶인 문장
+    const picks = onePerAnswer(pickSpread(focused(c.id, per[c.id].cands.filter(fresh)), 6, modelOrder)).slice(0, 3);
+    if (picks.length < 3) {
+      const more = onePerAnswer(pickSpread(focused(c.id, per[c.id].tiedCands.filter((x) => fresh(x) && !picks.some((y) => y.a.id === x.a.id))), 6, modelOrder));
+      picks.push(...more.slice(0, 3 - picks.length));
+    }
+    c.evidence = picks.map(({ a, u }) => evidenceItem(a, u, re));
+    for (const e of c.evidence) used.add(normSentence(e.sentence));
+  }
 
   const modelName = (id) => cur.models.get(id) || id;
   const findings = [];
@@ -181,7 +209,7 @@ function buildCategory({ key, name }) {
   for (const c of criteria.filter((x) => x.gap).slice(0, 2)) {
     findings.push({
       title: `‘${c.name}’ — 답변 ${pct(c.share)}에 나오지만 특정 브랜드·제품과 함께 나온 답변은 ${pct(c.tied_share)}`,
-      body: `이번 측정 주 ${n}개 답변 가운데 ${c.answers}개가 이 기준을 말했습니다. 그중 ${Math.round(c.tied_share * c.answers)}개만 같은 항목에서 브랜드나 제품을 함께 들었고, 나머지는 일반적인 고르는 법으로만 말했습니다.`,
+      body: `이번 측정 주 ${n}개 답변 가운데 ${c.answers}개가 이 기준을 말했습니다. 그중 ${c.tied_answers}개만 같은 항목에서 브랜드나 제품을 함께 들었고, 나머지는 일반적인 고르는 법으로만 말했습니다.`,
       evidence: c.evidence.slice(0, 2),
     });
   }
@@ -197,11 +225,11 @@ function buildCategory({ key, name }) {
     .sort((x, y) => y.diff - x.diff || y.c.share - x.c.share)[0];
   if (spread && spread.diff >= 0.5 && findings.length < 3) {
     const { c, hi, lo } = spread;
-    const ev = pickSpread(per[c.id].cands.concat(per[c.id].tiedCands).filter((x) => x.a.model_id === hi.model_id), 1, modelOrder, dict[c.id].re)[0];
+    const ev = pickSpread(per[c.id].cands.concat(per[c.id].tiedCands).filter((x) => x.a.model_id === hi.model_id).filter(evOk(c.id)), 1, modelOrder, evidenceRe(key, c.id, dict[c.id].re))[0];
     findings.push({
       title: `‘${c.name}’ 언급은 AI마다 크게 다르다 — ${modelName(hi.model_id)} ${hi.answers}/${hi.of}, ${modelName(lo.model_id)} ${lo.answers}/${lo.of}`,
       body: `같은 질문 ${hi.of}개에 대한 답변을 비교했습니다. 어떤 AI에서 상품이 추천되는지에 따라 상세페이지에서 먼저 보여 줄 기준이 달라질 수 있습니다.`,
-      evidence: ev ? [evidenceItem(ev.a, ev.u, dict[c.id].re)] : [],
+      evidence: ev ? [evidenceItem(ev.a, ev.u, evidenceRe(key, c.id, dict[c.id].re))] : [],
     });
   }
   // 3) 지난주와 차이가 큰 기준
@@ -213,11 +241,11 @@ function buildCategory({ key, name }) {
       .sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
     if (moved && Math.abs(moved.d) >= 6) {
       const { c, d } = moved;
-      const ev = pickSpread(per[c.id].cands.concat(per[c.id].tiedCands), 1, modelOrder, dict[c.id].re)[0];
+      const ev = pickSpread(per[c.id].cands.concat(per[c.id].tiedCands).filter(evOk(c.id)), 1, modelOrder, evidenceRe(key, c.id, dict[c.id].re))[0];
       findings.push({
         title: `‘${c.name}’ 언급 답변이 지난주 ${c.previous_answers}개에서 이번 주 ${c.answers}개로 ${d > 0 ? '늘었다' : '줄었다'}`,
         body: `같은 질문 ${cur.questions.length}개를 ${prevWeek} 주와 ${week} 주에 비교한 값입니다(지난주 답변 ${prev.answers.length}개, 이번 주 ${n}개). 한 주 차이라 일시적인 변화일 수 있습니다.`,
-        evidence: ev ? [evidenceItem(ev.a, ev.u, dict[c.id].re)] : [],
+        evidence: ev ? [evidenceItem(ev.a, ev.u, evidenceRe(key, c.id, dict[c.id].re))] : [],
       });
     }
   }
@@ -273,10 +301,17 @@ function main() {
       gap_count: b.criteria.filter((c) => c.gap).length,
       genrank_url: b.genrank_url,
     })),
+    // 주간 갱신이 마지막으로 확인한 결과. 새 주 수집이 실패하면 scripts/mark-refresh.mjs가 stale로 바꾼다.
+    refresh: { measured_week: built[0].week_start, checked_at: now, status: 'ok' },
   };
   if (fs.existsSync(indexFile)) {
+    // 내용이 같으면 시각을 바꾸지 않는다(다시 돌려도 diff가 생기지 않게)
     const old = JSON.parse(fs.readFileSync(indexFile, 'utf8'));
-    if (JSON.stringify({ ...old, generated_at: 0 }) === JSON.stringify({ ...index, generated_at: 0 })) index.generated_at = old.generated_at;
+    const strip = (o) => JSON.stringify({ ...o, generated_at: 0, refresh: { ...o.refresh, checked_at: 0 } });
+    if (strip(old) === strip(index)) {
+      index.generated_at = old.generated_at;
+      index.refresh.checked_at = old.refresh.checked_at;
+    }
   }
   fs.writeFileSync(indexFile, JSON.stringify(index, null, 2) + '\n');
 }

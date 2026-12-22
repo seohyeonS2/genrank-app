@@ -37,7 +37,9 @@ public/data/   ──(next build, 정적 생성)──────────�
 ```
 
 - 기준은 업종별 사전(`scripts/criteria.mjs`, 기준 이름과 표현 정규식)으로 찾습니다. 같은 입력이면 같은 결과가 나오고, 근거 문장을 그대로 보여 줄 수 있습니다. 단위는 답변이며 한 답변에 여러 번 나와도 1로 셉니다.
-- "브랜드와 묶임"은 같은 문장이나 같은 추천 항목에서 그 기준과 함께 브랜드·제품이 나온 경우입니다(`scripts/analyze.mjs`).
+- "브랜드와 묶임"은 같은 문장이나 같은 추천 항목에서 그 기준과 함께 브랜드·제품이 나온 경우입니다(`scripts/analyze.mjs`). 업종 파일에 묶인 답변 수(`tied_answers`)를 함께 싣습니다.
+- 근거 문장은 그 기준을 정확히 말하는 문장만 고릅니다. 한 업종 안에서 같은 문장을 두 기준에 쓰지 않고, 제품 소개·목록 머리말·여러 기준을 늘어놓은 문장·깨진 문자열은 뺍니다. 규칙과 사람이 뺀 문장 목록은 `scripts/evidence.mjs`에 있고 `npm run check:data`가 같은 규칙으로 검사합니다.
+- 상품 설명 초안은 기준마다 사람이 쓴 문장 틀과 빈칸(`scripts/drafts.mjs`)으로 만듭니다. 틀에는 상품명과 근거 없는 효능·인증 주장을 넣지 않습니다.
 - 화면용 JSON을 만드는 동안 생성형 AI를 부르지 않습니다. 화면은 JSON 숫자를 새로 계산하지 않고 그대로 보여 줍니다.
 
 ### 쓰는 GenRank API v2 경로
@@ -97,6 +99,8 @@ Base `https://www.genrank.com/api/v2`, 모두 GET, `Authorization: Bearer <키>`
 
 표본 판정은 이 작업을 한 AI 코딩 도우미가 원문을 읽고 했으며, 사람이 다시 확인하지는 않았다.
 
+업종마다 문턱에 가장 가까운 빈 기준 후보 하나씩(삼킴 위험, 습기·물기, 기내 반입)은 답변 원문을 모두 다시 읽었다. 조언 문장을 제품 제목으로 잘못 읽은 답변이 4개 있었지만 고쳐도 묶임 비율이 더 낮아져 판정은 그대로다(`reports/gap-audit-2026-12-20.md`).
+
 고친 결과 빈 기준 후보가 줄었고 그대로 두었다(측정 주 2026-12-20):
 
 | 업종 | 기준 수 | 빈 기준 v1 | 빈 기준 v2 |
@@ -140,7 +144,7 @@ npm run serve                   # out/ 을 http://localhost:4173 에서 본다
 - **일정**: 월요일 04:00 KST(cron `0 19 * * 0`, UTC 일요일 19:00)와 수동 실행(`workflow_dispatch`). GenRank 한국어 측정은 일요일 00:10 KST에 시작해 01:30 KST 무렵 끝납니다(`/runs`의 `started_at`·`completed_at`, 최근 4주 확인). 일요일(KST)은 참가자 한도가 분당 10·하루 100으로 줄어 피했습니다.
 - **순서**: `scripts/check-week.mjs`가 `/runs`를 한 번 불러 새 측정 주가 나왔는지 봅니다. 저장된 주(`public/data/index.json`의 `week_start`)와 같으면 여기서 끝나고 아무것도 커밋하지 않습니다. 새 주가 있으면 수집(`collect.mjs --refresh`) → JSON 생성(`build.mjs`) → `npm run check:data` → `public/data`가 바뀌었을 때만 `github-actions[bot]` 이름으로 "데이터 갱신 YYYY-MM-DD" 커밋 → `pages.yml`을 불러 빌드·배포합니다.
 - **호출 수**: 측정 주가 그대로면 1요청. 새 주가 있으면 약 30요청(약 54단위): `/runs` 2, 질문 목록 3, 최근 주 결과 1요청(질문 24개, 24단위), 지난주 결과 24. 요청 간격 2.6초(분당 23회 이하)이고 실행당 예산은 60요청(`GENRANK_BUDGET`)이라 분당 30·하루 1,000 한도 안입니다. 실행 로그 끝에 실제 요청 수를 찍습니다.
-- **실패할 때**: 수집, 생성, 검사 중 하나라도 실패하면 커밋과 배포를 하지 않습니다. 사이트는 지난 데이터 그대로 남고, 실패는 Actions 기록에 남습니다.
+- **실패할 때**: 새 측정 주가 나왔는데 수집, 생성, 검사 중 하나가 실패하면 지난 데이터는 그대로 두고 `index.json`의 `refresh.status`만 `stale`로 바꿔(`scripts/mark-refresh.mjs`) "데이터 갱신 실패 표시 YYYY-MM-DD"로 커밋·배포합니다. 화면은 이 값으로 최신 주를 아직 반영하지 못했다고 알립니다. 다음 실행이 성공하면 `ok`로 돌아갑니다. 실패 내용은 Actions 기록에 남습니다.
 - **키**: 저장소 비밀값 `GENRANK_API_KEY`로만 넘기고, 스크립트는 키나 `Authorization` 헤더를 출력하지 않습니다. 원자료(`data/raw/`)는 실행 중에만 쓰고 커밋하지 않습니다.
 - 수동으로 전체 과정을 점검하려면 Actions에서 `force`를 켜고 실행합니다. 측정 주가 같아도 다시 받아 생성하고, 결과가 같으면 커밋하지 않습니다.
 
@@ -165,16 +169,19 @@ data/raw/       API 원자료 (커밋하지 않음)
 | 파일 | 내용 |
 |---|---|
 | `scripts/config.mjs` | 업종, 경로, 문턱값, 링크 형식 |
-| `scripts/criteria.mjs` | 업종별 기준 사전(이름, 설명, 표현, 초안 문장) |
+| `scripts/criteria.mjs` | 업종별 기준 사전(이름, 설명, 세는 표현) |
+| `scripts/drafts.mjs` | 기준별 상품 설명 문장 틀과 빈칸 |
+| `scripts/evidence.mjs` | 근거 문장 고르기 규칙과 사람이 뺀 문장 목록 |
 | `scripts/analyze.mjs` | 문장 나누기, 기준 찾기, 묶임 판정(v1은 전후 비교용) |
 | `scripts/load.mjs` | 저장된 원자료 읽기(주별) |
 | `scripts/check-week.mjs` | 주간 갱신에서 새 측정 주가 나왔는지 확인(`/runs` 1회) |
 | `scripts/collect.mjs` | API 수집(필요할 때만) |
 | `scripts/build.mjs` | 화면용 JSON 생성 |
 | `scripts/check-data.mjs` | JSON 검사 |
+| `scripts/mark-refresh.mjs` | `index.json`의 갱신 상태(`ok`/`stale`) 기록 |
 | `scripts/tie-audit.mjs`, `scripts/show-sample.mjs`, `scripts/sample.mjs` | 사람이 읽고 판정하기 위한 표본 도구 |
 
-데이터 계약(화면용 JSON 형식)은 [`docs/contract.md`](docs/contract.md)에 있습니다. 계약에 더해 업종 파일에 `previous_methodology_version`(지난 측정 주의 방법론 버전, 모르면 null)을 싣습니다.
+데이터 계약 v2(화면용 JSON 형식)는 [`docs/contract.md`](docs/contract.md)에 있습니다.
 
 ## 한계
 

@@ -3,7 +3,7 @@
 #
 # 순서: 새 측정 주 확인(/runs 1회) → 같으면 끝 → 수집 → 화면용 JSON 생성 → check:data
 #       → public/data가 바뀌었을 때만 커밋 → Pages 빌드·배포(pages.yml 호출)
-# 수집이나 검사가 실패하면 커밋·배포하지 않으므로 지난 데이터가 그대로 남는다.
+# 수집이나 검사가 실패하면 public/data를 되돌려 지난 데이터를 그대로 두고, index.json refresh.status만 stale로 적어 커밋·배포한다.
 # 한 번에 쓰는 호출(새 주가 있을 때): /runs 2, 질문 목록 3, 최근 주 결과 1요청(24단위), 지난주 결과 24 → 30요청, 약 54단위.
 # 요청 간격 2.6초(분당 23회 이하), 실행당 예산 60요청(GENRANK_BUDGET)이라 분당 30·하루 1,000 한도 안이다.
 name: Weekly data refresh
@@ -29,8 +29,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     outputs:
-      committed: ${{ steps.commit.outputs.committed }}
-      sha: ${{ steps.commit.outputs.sha }}
+      committed: ${{ steps.commit.outputs.committed || steps.stale.outputs.committed }}
+      sha: ${{ steps.commit.outputs.sha || steps.stale.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -69,7 +69,7 @@ jobs:
 
       - name: 바뀐 데이터만 커밋
         id: commit
-        if: steps.week.outputs.changed == 'true'
+        if: success() && steps.week.outputs.changed == 'true'
         run: |
           git status --short
           if git diff --quiet -- public/data; then
@@ -86,9 +86,27 @@ jobs:
           echo "committed=true" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      # 새 주가 나왔는데 수집·생성·검사 중 하나가 실패했을 때: 데이터는 그대로, 상태만 stale
+      - name: 실패 표시(stale)
+        id: stale
+        if: failure() && steps.week.outputs.changed == 'true' && steps.week.outputs.latest != steps.week.outputs.stored
+        run: |
+          git checkout -- public/data
+          git clean -fdq -- public/data
+          node scripts/mark-refresh.mjs stale
+          npm run check:data
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data/index.json
+          git commit -m "데이터 갱신 실패 표시 ${{ steps.week.outputs.latest }}"
+          git push origin HEAD:main
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
   deploy:
     needs: refresh
-    if: needs.refresh.outputs.committed == 'true'
+    # 실패 표시(stale) 커밋도 배포한다(refresh 작업이 실패로 끝나도)
+    if: always() && needs.refresh.outputs.committed == 'true'
     permissions:
       contents: read
       pages: write

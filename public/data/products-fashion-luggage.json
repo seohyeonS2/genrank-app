@@ -52,6 +52,7 @@
       "answers": 42,
       "share": 0.875,
       "previous_answers": 41,
+      "tied_answers": 37,
       "tied_share": 0.881,
       "gap": false,
       "by_model": [
@@ -121,26 +122,26 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "프레임은 알루미늄인지, 본체가 PC(폴리카보네이트)인지 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-size-capacity",
-          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
-          "sentence": "…무게가 엄청나게 무거워지기 때문에, ① 튼튼한 내구성(소재), ② 부드러운 핸들링과 더블 휠, ③ 확장 기능 및 수납력, ④ 가벼운 자체 무게를 꼼꼼히 따져봐야 합니다.…",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "소재 확인: 순수 PC(폴리카보네이트)이거나 PC+ABS 혼합 소재인지 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-zipper-frame",
-          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "PC 바디에 알루미늄 프레임, 더블 TSA 잠금장치와 더블 휠을 갖췄고 공식몰 보증기간은 10년이에요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "튼튼한 알루미늄 소재와 브랜드 가치를 중시한다면 (RIMOWA)와 (TUMI)가 대표적입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
           "source_url": null
         }
       ],
@@ -164,7 +165,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
         }
       ],
-      "draft_sentence": "{상품명}의 겉감 소재는 {사양}입니다."
+      "draft": {
+        "template": "겉감은 {shell} 소재로 {feature} 특성이 있습니다.",
+        "slots": [
+          {
+            "id": "shell",
+            "label": "쉘 소재",
+            "placeholder": "예: 100% 폴리카보네이트",
+            "required": true
+          },
+          {
+            "id": "feature",
+            "label": "소재 특성",
+            "placeholder": "예: 눌려도 다시 펴지는 탄성",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "wheels",
@@ -173,6 +190,7 @@
       "answers": 39,
       "share": 0.813,
       "previous_answers": 37,
+      "tied_answers": 33,
       "tied_share": 0.846,
       "gap": false,
       "by_model": [
@@ -244,24 +262,24 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "fashion-luggage-best-material-durability",
           "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "sentence": "바퀴: 저소음 우레탄 더블 휠 (8륜) 구성을 확인하세요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-general",
-          "question_text": "캐리어 브랜드 순위 알려줘",
-          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "홑바퀴보다는 360도 회전하는 더블휠(쌍바퀴) 구조가 훨씬 잘 굴러가고 파손 위험이 적습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
           "source_url": null
         },
         {
           "model_id": "openai/gpt-6-luna",
-          "question_slug": "budget-friendly-suitcases-ko",
-          "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+          "sentence": "참고로 바퀴 소리는 보도블록·거친 아스팔트나 짐 무게에 따라 달라져서, 매장에서 살짝 굴려보고 비교하면 가장 확실해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
           "source_url": null
         }
       ],
@@ -285,7 +303,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise"
         }
       ],
-      "draft_sentence": "{상품명}의 바퀴 구성은 {사양}입니다."
+      "draft": {
+        "template": "{wheel} 바퀴를 달아 공항 바닥에서 한 손으로도 부드럽게 끌 수 있습니다.",
+        "slots": [
+          {
+            "id": "wheel",
+            "label": "바퀴",
+            "placeholder": "예: 360도 회전 더블",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "value",
@@ -294,6 +322,7 @@
       "answers": 35,
       "share": 0.729,
       "previous_answers": 32,
+      "tied_answers": 30,
       "tied_share": 0.857,
       "gap": false,
       "by_model": [
@@ -371,10 +400,10 @@
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-general",
-          "question_text": "캐리어 브랜드 순위 알려줘",
-          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "가격이 너무 저렴한 제품 중에는 ABS 소재만 쓰거나 ABS 비율이 높은 경우가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
           "source_url": null
         },
         {
@@ -406,7 +435,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 판매가와 구성은 {사양}입니다."
+      "draft": {
+        "template": "{size_label} 기준 {price}에 판매합니다.",
+        "slots": [
+          {
+            "id": "size_label",
+            "label": "크기",
+            "placeholder": "예: 24인치",
+            "required": true
+          },
+          {
+            "id": "price",
+            "label": "판매가",
+            "placeholder": "예: 159,000원",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "durability",
@@ -415,6 +460,7 @@
       "answers": 34,
       "share": 0.708,
       "previous_answers": 35,
+      "tied_answers": 30,
       "tied_share": 0.882,
       "gap": false,
       "by_model": [
@@ -483,27 +529,27 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
-          "source_url": null
-        },
-        {
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "budget-friendly-suitcases-ko",
           "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "홑바퀴보다는 360도 회전하는 더블휠(쌍바퀴) 구조가 훨씬 잘 굴러가고 파손 위험이 적습니다.",
+          "sentence": "예산이 조금 허락한다면 폴리카보네이트(PC) 소재가 섞이거나 100%인 제품이 훨씬 유연하고 튼튼합니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
+          "model_id": "serpapi/google-ai-overview",
           "question_slug": "fashion-luggage-best-material-durability",
           "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "항공사 취급 중 생긴 파손은 제조사 보증과 별도로 항공사에 문의해야 할 수 있습니다.",
+          "sentence": "내구성이 뛰어난 하드 캐리어를 찾으신다면 충격 흡수력이 좋은 100% 폴리카보네이트(PC) 소재나 찌그러짐과 파손에 강한 알루미늄 프레임 적용 모델 을 선택하는 것이 좋습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "장기 여행용 28인치 캐리어는 넉넉한 수납력과 내구성을 갖춘 제품들이 추천되며, 여행 기간과 짐의 양에 맞춰 선택하는 것이 중요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         }
       ],
@@ -527,7 +573,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 쉘 두께와 마감은 {사양}입니다."
+      "draft": {
+        "template": "{shell} 소재 쉘과 {frame} 구조로 여러 번의 여행에도 쉽게 변형되지 않도록 만들었습니다.",
+        "slots": [
+          {
+            "id": "shell",
+            "label": "쉘 소재",
+            "placeholder": "예: 100% 폴리카보네이트",
+            "required": true
+          },
+          {
+            "id": "frame",
+            "label": "보강 구조",
+            "placeholder": "예: 모서리 보강 가드",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "expand",
@@ -536,6 +598,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 30,
+      "tied_answers": 22,
       "tied_share": 0.71,
       "gap": false,
       "by_model": [
@@ -613,10 +676,10 @@
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-general",
-          "question_text": "캐리어 브랜드 순위 알려줘",
-          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "4박~7박 이상: 24인치 이상 (화물용) — *확장 기능이 있으면 돌아올 때 짐이 늘어나 유용합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
           "source_url": null
         },
         {
@@ -648,7 +711,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
         }
       ],
-      "draft_sentence": "{상품명}의 확장 기능은 {사양}입니다."
+      "draft": {
+        "template": "확장 지퍼를 열면 폭이 {expand_width} 늘어나 돌아올 때 짐이 많아져도 담을 수 있습니다.",
+        "slots": [
+          {
+            "id": "expand_width",
+            "label": "늘어나는 폭",
+            "placeholder": "예: 5cm",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "frame",
@@ -657,6 +730,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 34,
+      "tied_answers": 27,
       "tied_share": 0.871,
       "gap": false,
       "by_model": [
@@ -725,26 +799,26 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-size-capacity",
-          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
-          "sentence": "확장 지퍼: 귀국 때 쇼핑한 짐이 늘어날 수 있다면 확장형을 고르세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
-          "source_url": null
-        },
-        {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성이 좋고 튼튼한 하드 캐리어를 고를 때는 소재(100% 폴리카보네이트 여부), 프레임 타입(지퍼형 vs 프레임/잠금쇠형), 그리고 바퀴와 AS의 안정성을 따져보는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "무게 확인: 프레임형은 지퍼형보다 구조상 무게가 더 나갑니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         },
         {
           "model_id": "openai/gpt-6-luna",
           "question_slug": "fashion-luggage-best-zipper-frame",
           "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "딱 하나만 고른다면 쌤소나이트 트루프레임, 예산을 아끼려면 프레지던트 워크트립부터 비교해 보세요.",
+          "sentence": "참고로 프레임형은 지퍼형보다 조금 무겁고, 열 때 양쪽으로 펼칠 공간이 필요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "용량 확장 불가: 지퍼형과 달리 중간 확장 지퍼가 없어 정해진 용량 이상으로 짐을 늘리기 어렵다는 점을 고려해야 합니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         }
@@ -769,7 +843,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
         }
       ],
-      "draft_sentence": "{상품명}은 {사양} 방식으로 여닫습니다."
+      "draft": {
+        "template": "{closure} 방식으로 여닫습니다.",
+        "slots": [
+          {
+            "id": "closure",
+            "label": "여닫는 방식",
+            "placeholder": "예: 알루미늄 프레임과 잠금쇠 2개",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "lock",
@@ -778,6 +862,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 33,
+      "tied_answers": 24,
       "tied_share": 0.774,
       "gap": false,
       "by_model": [
@@ -849,24 +934,24 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "fashion-luggage-best-material-durability",
           "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "sentence": "잠금장치: TSA 인증 매립형 락이 편합니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "carry-suitcases-frequent-flyers-ko",
-          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
-          "sentence": "보안 검색대나 이동 중 노트북, 태블릿, 여권, 서류를 캐리어를 눕히지 않고 바로 꺼낼 수 있어 압도적으로 편리합니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "TSA 락: 미국 등 해외 여행 시 세관 검사로 인한 자물쇠 파손을 방지하기 위해 TSA 잠금장치가 탑재된 모델이 유리합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-zipper-frame",
-          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "PC 바디에 알루미늄 프레임, 더블 TSA 잠금장치와 더블 휠을 갖췄고 공식몰 보증기간은 10년이에요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "바퀴·잠금: 보도블록 소음과 파손을 줄이려면 바퀴 구름성과 TSA 잠금 구조를 우선 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
           "source_url": null
         }
       ],
@@ -890,7 +975,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 잠금장치는 {사양}입니다."
+      "draft": {
+        "template": "{lock} 잠금장치가 달려 있어 이동 중에 지퍼를 잠가 둘 수 있습니다.",
+        "slots": [
+          {
+            "id": "lock",
+            "label": "잠금장치",
+            "placeholder": "예: TSA 승인 다이얼",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "organize",
@@ -899,6 +994,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 29,
+      "tied_answers": 25,
       "tied_share": 0.806,
       "gap": false,
       "by_model": [
@@ -967,12 +1063,20 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-size-capacity",
-          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
-          "sentence": "소재: 하드 PC/ABS는 가볍고 충격에 강하지만, 천 소재보다 수납 유연성이 떨어집니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "만약 노트북과 서류를 자주 꺼내야 하는 스타일이라면 '전면 오픈형(앞서 열리는 방식) 20인치 하드 캐리어'나 '소프트 파일럿 캐리어'를 강력히 추천합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
           "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "기능적 장점: 전면 오픈형 캐리어는 좁은 실내나 아이 물건 찾기 등에 편리하며, 확장 기능은 짐이 늘어났을 때 유용합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": "https://blog.naver.com/norang_jamong1/224517851725"
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -980,14 +1084,6 @@
           "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
           "sentence": "지퍼형: 가볍고 수납 공간을 조금 더 유연하게 쓸 수 있지만, 날카로운 것에 취약할 수 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
-          "source_url": null
-        },
-        {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-zipper-frame",
-          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "컬러 선택지가 다양하고, 공식 제품 페이지 기준 히노모토 저소음 휠·TSA 잠금장치·숨은 포켓이 특징이에요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         }
       ],
@@ -1011,7 +1107,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 내부 구성과 여는 방식은 {사양}입니다."
+      "draft": {
+        "template": "{opening} 구조에 {pockets} 수납을 갖춰 짐을 나눠 넣고 꺼내기 쉽습니다.",
+        "slots": [
+          {
+            "id": "opening",
+            "label": "여는 구조",
+            "placeholder": "예: 앞면이 열리는",
+            "required": true
+          },
+          {
+            "id": "pockets",
+            "label": "내부 수납",
+            "placeholder": "예: 지퍼 칸막이와 노트북 포켓",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "weight",
@@ -1020,6 +1132,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 33,
+      "tied_answers": 19,
       "tied_share": 0.613,
       "gap": false,
       "by_model": [
@@ -1089,10 +1202,10 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "carry-suitcases-frequent-flyers-ko",
-          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
-          "sentence": "기내 반입 규격은 항공사마다 다르니, 탈 항공사의 가로·세로·높이 제한과 무게 제한을 먼저 확인하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "무게: 28인치는 빈 무게가 가벼울수록 짐을 더 담을 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         },
         {
@@ -1105,10 +1218,10 @@
         },
         {
           "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-wheel-noise",
-          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
-          "sentence": "참고로 바퀴 소리는 보도블록·거친 아스팔트나 짐 무게에 따라 달라져서, 매장에서 살짝 굴려보고 비교하면 가장 확실해요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "캐리어 무게도 위탁수하물 허용 무게에 포함됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         }
       ],
@@ -1132,7 +1245,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 무게는 {사양}입니다."
+      "draft": {
+        "template": "{size_label} 기준 무게 {weight}의 가벼운 구조라 수하물 무게 제한 안에서 짐을 더 담을 수 있습니다.",
+        "slots": [
+          {
+            "id": "size_label",
+            "label": "크기",
+            "placeholder": "예: 24인치",
+            "required": true
+          },
+          {
+            "id": "weight",
+            "label": "무게",
+            "placeholder": "예: 3.4kg",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "impact",
@@ -1141,6 +1270,7 @@
       "answers": 28,
       "share": 0.583,
       "previous_answers": 22,
+      "tied_answers": 19,
       "tied_share": 0.679,
       "gap": false,
       "by_model": [
@@ -1210,26 +1340,26 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "budget-friendly-suitcases-ko",
-          "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "하드 타입은 외부 충격에 강한 편이라 파손이 걱정되면 하드 케이스가 낫고, 소프트 타입은 가볍고 저렴한 경우가 많습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+          "sentence": "소재: 외관은 100% 폴리카보네이트(PC) 제품이 충격에 강하다는 의견이 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-size-capacity",
-          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
-          "sentence": "28인치는 수하물로 부칠 때 거칠게 다뤄지므로 휘어지더라도 충격을 흡수하고 복원되는 100% 폴리카보네이트(PC) 소재나 튼튼한 PP(폴리프로필렌) 소재를 고르는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "유연성과 내충격성이 좋은 폴리카보네이트(PC) 100% 소재나 유명 브랜드의 특수 소재를 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "요약: 가성비와 실용성은 EVOA Z, 가벼움과 충격 복원력은 PROXIS, 프레임과 고급 사양은 RIMOWA Hybrid.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "표면 관리: 스크래치가 신경 쓰이면 무광·패턴 마감을 고려하고, 보호 커버를 병행하면 외관 유지에 유리합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         }
       ],
@@ -1253,7 +1383,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 표면 마감은 {사양}입니다."
+      "draft": {
+        "template": "{surface} 표면이라 부딪히거나 긁혀도 자국이 덜 남습니다.",
+        "slots": [
+          {
+            "id": "surface",
+            "label": "표면",
+            "placeholder": "예: 엠보 패턴 무광",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "service",
@@ -1262,6 +1402,7 @@
       "answers": 28,
       "share": 0.583,
       "previous_answers": 23,
+      "tied_answers": 23,
       "tied_share": 0.821,
       "gap": false,
       "by_model": [
@@ -1347,10 +1488,10 @@
         },
         {
           "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-transactional-size-capacity",
-          "question_text": "10만원대 24인치 캐리어 추천해 줘",
-          "sentence": "한 줄로 고르면: 할인 가격까지 따져 가성비를 원하면 PARA-LITE, 보증기간과 확장성을 더 중시하면 피칼리를 추천해요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "공식몰 판매가가 17만 원대이고, 브랜드가 캐리어 수리와 보증을 강조하는 편이라 부담을 낮추고 싶을 때 볼 만해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         }
       ],
@@ -1374,7 +1515,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 A/S와 보증 조건은 {사양}입니다."
+      "draft": {
+        "template": "바퀴와 손잡이 같은 부품은 {warranty} 동안 무상으로 수리해 드립니다.",
+        "slots": [
+          {
+            "id": "warranty",
+            "label": "보증 기간",
+            "placeholder": "예: 구매 후 2년",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "airline",
@@ -1383,6 +1534,7 @@
       "answers": 27,
       "share": 0.563,
       "previous_answers": 33,
+      "tied_answers": 13,
       "tied_share": 0.481,
       "gap": true,
       "by_model": [
@@ -1459,19 +1611,19 @@
           "source_url": null
         },
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "budget-friendly-suitcases-ko",
-          "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "공항에서 수하물로 부칠 때 막 던져져도 마음이 아프지 않고, 가끔 여행 가는 분들에게 최적화된 제품들입니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "항공사와 노선에 따라 다를 수 있으니 예약한 항공편 규정도 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "위탁수하물로 자주 부친다면 소재뿐 아니라 바퀴·손잡이 수리와 국내 A/S가 가능한지도 확인하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "크기: 단기·기내 반입은 20인치, 4박 이상이나 쇼핑이 많으면 24인치 이상 또는 확장형이 기준입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
           "source_url": null
         }
       ],
@@ -1495,7 +1647,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
         }
       ],
-      "draft_sentence": "{상품명}의 바퀴·손잡이를 포함한 외부 치수는 {사양}입니다. 기내 반입 기준은 항공사마다 다르니 탑승 전에 확인해 주세요."
+      "draft": {
+        "template": "바퀴와 손잡이를 포함한 크기는 {outer_size}, 무게는 {weight}입니다. 기내 반입 기준은 항공사마다 다르니 탑승 전에 확인해 주세요.",
+        "slots": [
+          {
+            "id": "outer_size",
+            "label": "외부 치수",
+            "placeholder": "예: 55×40×23cm",
+            "required": true
+          },
+          {
+            "id": "weight",
+            "label": "무게",
+            "placeholder": "예: 2.6kg",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "design",
@@ -1504,6 +1672,7 @@
       "answers": 26,
       "share": 0.542,
       "previous_answers": 22,
+      "tied_answers": 25,
       "tied_share": 0.962,
       "gap": false,
       "by_model": [
@@ -1572,27 +1741,27 @@
       ],
       "evidence": [
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-general",
-          "question_text": "캐리어 브랜드 순위 알려줘",
-          "sentence": "여행용 캐리어 브랜드는 가격대, 내구성, 디자인, 그리고 소비자의 선호도(가성비 vs 하이엔드)에 따라 순위와 평판이 다르게 형성됩니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
-          "source_url": null
-        },
-        {
-          "model_id": "openai/gpt-6-luna",
+          "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "fashion-luggage-best-zipper-frame",
           "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "로우로우 FRAME — 디자인과 사용 편의성 중시",
+          "sentence": "쌤소나이트: 프리미엄 라인이 있고 럭셔리한 분위기와 완벽한 마감 처리로 평가받습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
           "source_url": null
         },
         {
-          "model_id": "serpapi/google-ai-overview",
-          "question_slug": "fashion-luggage-transactional-size-capacity",
-          "question_text": "10만원대 24인치 캐리어 추천해 줘",
-          "sentence": "중요하게 보는 요소 (유명 브랜드 A/S vs 디자인·가성비)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "특유의 그루브(홈) 디자인과 독보적인 감성으로 많은 연예인과 여행 마니아들이 선호합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "실버 색상의 무지 디자인을 선호한다면 살펴볼 만해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         }
       ],
@@ -1616,7 +1785,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
         }
       ],
-      "draft_sentence": "{상품명}의 색상과 마감은 {사양}입니다."
+      "draft": {
+        "template": "{color} 색상과 {surface} 표면으로 공항에서도 내 캐리어를 쉽게 찾을 수 있습니다.",
+        "slots": [
+          {
+            "id": "color",
+            "label": "색상",
+            "placeholder": "예: 세이지 그린",
+            "required": true
+          },
+          {
+            "id": "surface",
+            "label": "표면",
+            "placeholder": "예: 세로 줄무늬 무광",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "noise",
@@ -1625,6 +1810,7 @@
       "answers": 22,
       "share": 0.458,
       "previous_answers": 19,
+      "tied_answers": 15,
       "tied_share": 0.682,
       "gap": false,
       "by_model": [
@@ -1694,26 +1880,26 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-material-durability",
-          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
-          "source_url": null
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "fashion-luggage-best-wheel-noise",
           "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
-          "sentence": "캐리어를 고를 때 '바퀴의 소음'과 '부드러운 주행감'은 여행의 질을 좌우하는 가장 중요한 요소입니다.",
+          "sentence": "일부 교체용 360도 소음 저감 바퀴 제품은 여러 브랜드 캐리어에 맞는다고 소개되어 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "fashion-luggage-best-zipper-frame",
-          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "컬러 선택지가 다양하고, 공식 제품 페이지 기준 히노모토 저소음 휠·TSA 잠금장치·숨은 포켓이 특징이에요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "바퀴 하나당 2개의 휠이 달려 있는 더블 휠(총 8바퀴) 구조이면서, 굴릴 때 소음이 적고 탄성 있는 우레탄 바퀴가 적용된 것을 골라야 거친 길에서도 파손되지 않고 오래 갑니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "잠금장치와 휠: 해외 출장이 섞이면 TSA 락을 확인하고, 보도블록·역사 이동이 많다면 저소음 더블휠 여부를 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
           "source_url": null
         }
       ],
@@ -1737,7 +1923,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise"
         }
       ],
-      "draft_sentence": "{상품명}의 바퀴 종류는 {사양}입니다. 끌 때 나는 소리는 바닥 재질에 따라 다를 수 있습니다."
+      "draft": {
+        "template": "{wheel} 바퀴라 끌 때 나는 소리를 줄였습니다.",
+        "slots": [
+          {
+            "id": "wheel",
+            "label": "바퀴",
+            "placeholder": "예: 우레탄 저소음",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "handle",
@@ -1746,6 +1942,7 @@
       "answers": 16,
       "share": 0.333,
       "previous_answers": 16,
+      "tied_answers": 11,
       "tied_share": 0.688,
       "gap": false,
       "by_model": [
@@ -1814,27 +2011,27 @@
       ],
       "evidence": [
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-size-capacity",
-          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
-          "sentence": "…무거워지기 때문에, ① 튼튼한 내구성(소재), ② 부드러운 핸들링과 더블 휠, ③ 확장 기능 및 수납력, ④ 가벼운 자체 무게를 꼼꼼히 따져봐야 합니다.…",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
-          "source_url": null
-        },
-        {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "budget-friendly-suitcases-ko",
-          "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
-          "source_url": null
-        },
-        {
           "model_id": "serpapi/google-ai-overview",
           "question_slug": "carry-suitcases-frequent-flyers-ko",
           "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
           "sentence": "A/S 접근성: 출장 중 바퀴·핸들 파손이 생기면 수리망이 갖춰진 브랜드가 부담이 적습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "3단 높이 조절 핸들이나 360도 무소음 더블휠은 이동 시 손목의 편안함과 부드러운 주행감을 제공합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": "https://blog.naver.com/worthwhile11569/224499690395"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "저가형 브랜드와 비교해 바퀴의 주행감이나 핸들(손잡이)의 유격 마감 등이 우수합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
           "source_url": null
         }
       ],
@@ -1852,7 +2049,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
         }
       ],
-      "draft_sentence": "{상품명}의 손잡이 구성은 {사양}입니다."
+      "draft": {
+        "template": "{handle} 트롤리 핸들이라 키에 맞춰 높이를 고를 수 있습니다.",
+        "slots": [
+          {
+            "id": "handle",
+            "label": "핸들",
+            "placeholder": "예: 3단 높이 조절 알루미늄",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "reviews",
@@ -1861,6 +2068,7 @@
       "answers": 16,
       "share": 0.333,
       "previous_answers": 15,
+      "tied_answers": 13,
       "tied_share": 0.813,
       "gap": false,
       "by_model": [
@@ -1930,25 +2138,25 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "fashion-luggage-best-zipper-frame",
-          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
-          "sentence": "위 자료는 블로그와 쇼핑 리뷰 기반이라, 최종 결정 전에 실사용 후기와 현재 가격을 한 번 더 확인하는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "종합 1순위 (소프트사이드): Travelpro Platinum Elite 21인치 스피너가 가장 많은 잦은 탑승객에게 맞는 기내용 가방이라는 평가이며, 여러 리뷰에서 소프트사이드 최고 선택으로 꼽혔습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "fashion-luggage-best-general",
-          "question_text": "캐리어 브랜드 순위 알려줘",
-          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "국내 여행객들 사이에서 가성비와 품질로 가장 입소문이 많이 난 브랜드 중 하나입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
           "source_url": null
         },
         {
-          "model_id": "anthropic/claude-haiku-5.5",
+          "model_id": "serpapi/naver-ai-mode",
           "question_slug": "fashion-luggage-best-wheel-noise",
           "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
-          "sentence": "해외 리뷰 위주이고 한국 정식 판매 여부와 가격은 따로 확인이 필요합니다.",
+          "sentence": "트래블기어는 압축 기능이 있어 짐을 줄이고 싶을 때 살펴볼 만하지만, 후기에서는 모서리 쪽 지퍼가 부드럽게 열리지 않았다는 아쉬움도 언급됐습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
           "source_url": null
         }
@@ -1973,7 +2181,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
         }
       ],
-      "draft_sentence": "{상품명}의 구매 후기와 평점은 {사양}입니다."
+      "draft": {
+        "template": "구매 후기 {review_count}건의 평균 평점은 {rating}입니다.",
+        "slots": [
+          {
+            "id": "review_count",
+            "label": "후기 수",
+            "placeholder": "예: 2,310",
+            "required": true
+          },
+          {
+            "id": "rating",
+            "label": "평균 평점",
+            "placeholder": "예: 4.8점",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": [
@@ -1990,11 +2214,11 @@
           "source_url": null
         },
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "budget-friendly-suitcases-ko",
-          "question_text": "가성비 좋은 캐리어는?",
-          "sentence": "공항에서 수하물로 부칠 때 막 던져져도 마음이 아프지 않고, 가끔 여행 가는 분들에게 최적화된 제품들입니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "항공사와 노선에 따라 다를 수 있으니 예약한 항공편 규정도 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
           "source_url": null
         }
       ]
@@ -2007,7 +2231,7 @@
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "fashion-luggage-best-material-durability",
           "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
-          "sentence": "내구성이 좋고 튼튼한 하드 캐리어를 고를 때는 소재(100% 폴리카보네이트 여부), 프레임 타입(지퍼형 vs 프레임/잠금쇠형), 그리고 바퀴와 AS의 안정성을 따져보는 것이 좋습니다.",
+          "sentence": "독보적인 내구성과 클래식한 디자인, 그리고 월드 와이드 평생 보증(AS) 제도를 제공하여 가격은 비싸지만 한 번 사서 평생 쓰기 좋습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
           "source_url": null
         }

@@ -19,6 +19,7 @@ const current = (() => {
   }
 })();
 console.log(`stored week: ${current}`);
+out('stored', current ?? '');
 
 const sundayKst = new Date(Date.now() + 9 * 3600 * 1000).getUTCDay() === 0;
 if (sundayKst) {

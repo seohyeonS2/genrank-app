@@ -52,6 +52,7 @@
       "answers": 35,
       "share": 0.729,
       "previous_answers": 30,
+      "tied_answers": 14,
       "tied_share": 0.4,
       "gap": true,
       "by_model": [
@@ -123,7 +124,7 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "durable-toys-dogs-chew-lot-ko",
           "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "크기를 넉넉하게 고르세요. 너무 작으면 삼킬 위험이 있고, 입에 맞지 않으면 금방 망가집니다.",
+          "sentence": "봉제 인형은 피하는 것이 좋습니다. 강하게 씹는 강아지에게는 몇 분 만에 찢어지기 쉽고, 속재움을 삼킬 위험도 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         },
@@ -145,7 +146,23 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}의 크기와 구조는 {사양}입니다. 놀이 중 조각이 떨어지거나 닳은 곳이 보이면 바로 치워 주세요."
+      "draft": {
+        "template": "{structure} 구조라 놀이 중 작은 조각이 떨어져 나오지 않도록 만들었고, 크기는 {size}입니다. 닳거나 찢어진 곳이 보이면 바로 새것으로 바꿔 주세요.",
+        "slots": [
+          {
+            "id": "structure",
+            "label": "구조",
+            "placeholder": "예: 솜과 부품 없는 통고무 일체형",
+            "required": true
+          },
+          {
+            "id": "size",
+            "label": "크기",
+            "placeholder": "예: 지름 7cm, 중형견용",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "alone",
@@ -154,6 +171,7 @@
       "answers": 31,
       "share": 0.646,
       "previous_answers": 30,
+      "tied_answers": 19,
       "tied_share": 0.613,
       "gap": false,
       "by_model": [
@@ -225,29 +243,39 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "pets-toys-best-nosework",
           "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "다만 자동 간식 로봇은 흥미 유발에는 좋지만 분리불안을 근본적으로 해결하지는 못한다는 평가가 있으니 메인보다는 보조 도구로 생각하는 것이 좋습니다.",
+          "sentence": "분리불안이 심하거나 물건을 파괴하는 행동이 계속된다면 수의사나 전문 훈련사와 상담하는 것도 권장합니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-rope-dental",
-          "question_text": "이갈이 강아지한테 좋은 밧줄 장난감 추천해 줘",
-          "sentence": "이갈이 시기 스트레스 해소와 사회화 교육에 큰 도움이 됩니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-rope-dental",
+          "question_slug": "pets-toys-best-interactive-electric",
+          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
+          "sentence": "장애물을 만나면 알아서 방향을 바꾸는 기능이 포함된 제품들이 많아, 강아지가 사냥하듯 쫓아다니며 혼자서도 뛰어놀 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
           "model_id": "openai/gpt-6-luna",
-          "question_slug": "pets-toys-best-interactive-electric",
-          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "다만 자동 장난감도 처음부터 집에 혼자 두고 쓰기보다는, 보호자가 지켜보며 몇 차례 시험해 보세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "question_slug": "pets-toys-best-rope-dental",
+          "question_text": "이갈이 강아지한테 좋은 밧줄 장난감 추천해 줘",
+          "sentence": "다만 이갈이 강아지라도 로프 장난감을 혼자 오래 씹게 두는 건 피해주세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-rope-dental",
           "source_url": null
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {사양} 방식으로 보호자 없이도 가지고 놀 수 있게 만든 제품입니다."
+      "draft": {
+        "template": "{solo_play} 방식이라 보호자가 외출한 동안에도 혼자 가지고 놀 수 있습니다.",
+        "slots": [
+          {
+            "id": "solo_play",
+            "label": "혼자 노는 방식",
+            "placeholder": "예: 간식을 넣고 굴리면 조금씩 떨어지는",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "engagement",
@@ -256,6 +284,7 @@
       "answers": 30,
       "share": 0.625,
       "previous_answers": 28,
+      "tied_answers": 22,
       "tied_share": 0.733,
       "gap": false,
       "by_model": [
@@ -325,10 +354,10 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "pets-toys-best-nosework",
-          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "다만 자동 간식 로봇은 흥미 유발에는 좋지만 분리불안을 근본적으로 해결하지는 못한다는 평가가 있으니 메인보다는 보조 도구로 생각하는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
+          "question_slug": "pets-toys-best-interactive-electric",
+          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
+          "sentence": "로테이션: 장난감을 2~3개만 번갈아 주면 흥미가 오래가요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
@@ -340,11 +369,11 @@
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "pets-toys-best-interactive-electric",
-          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "다만 움직임이나 소리에 겁먹는 아이도 있을 수 있으니, 처음엔 보호자가 옆에서 간식으로 천천히 익숙하게 해 주세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "pet-toy-brands-ko",
+          "question_text": "가장 좋은 반려동물 장난감 브랜드는?",
+          "sentence": "놀이 습성 매칭: 회수·공놀이는 사냥 본능이 강한 개체, 로프/터그는 당기기 반응이 좋은 개체, 씹는 장난감은 스트레스 완화용으로 접근하는 편이 무난합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pet-toy-brands-ko",
           "source_url": null
         }
       ],
@@ -368,7 +397,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 놀이 방식은 {사양}입니다."
+      "draft": {
+        "template": "{play_action} 움직임으로 호기심을 끌어 {play_type} 놀이를 하게 합니다.",
+        "slots": [
+          {
+            "id": "play_action",
+            "label": "움직임",
+            "placeholder": "예: 굴리면 방향이 바뀌는 불규칙한",
+            "required": true
+          },
+          {
+            "id": "play_type",
+            "label": "놀이 종류",
+            "placeholder": "예: 쫓고 잡는 사냥",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "durability",
@@ -377,6 +422,7 @@
       "answers": 29,
       "share": 0.604,
       "previous_answers": 32,
+      "tied_answers": 20,
       "tied_share": 0.69,
       "gap": false,
       "by_model": [
@@ -448,24 +494,24 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "pets-toys-best-interactive-electric",
           "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "인형형처럼 속이 채워진 제품은 혼자 두었을 때 뜯어서 삼키는 위험이 있으니, 외출 전에 상태를 확인하고 파손된 부품은 바로 치우는 게 좋아요.",
+          "sentence": "강아지 크기: 소형견용 제품은 대형견이 밀어내면 쉽게 망가질 수 있어요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-squeaky-plush",
-          "question_text": "강아지 삑삑이 인형 튼튼한 거 추천해 줘",
-          "sentence": "일반 솜 인형은 금방 뜯어져서 위험할 수 있기 때문에, 내구성이 강화된 봉제 인형과 말랑하지만 튼튼한 라텍스·고무 소재 제품으로 나누어 추천해 드립니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-squeaky-plush",
+          "question_slug": "durable-toys-dogs-chew-lot-ko",
+          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
+          "sentence": "아무리 튼튼해도 강아지가 오랜 시간 집요하게 물어뜯으면 닳거나 일부가 떨어져 나갈 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         },
         {
           "model_id": "openai/gpt-6-luna",
-          "question_slug": "durable-toys-dogs-chew-lot-ko",
-          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "갈라지거나 조각이 떨어지면 바로 치우고, 아무리 튼튼한 장난감도 완전히 파괴되지 않는다고 보장할 수는 없습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
+          "question_slug": "pets-toys-best-squeaky-plush",
+          "question_text": "강아지 삑삑이 인형 튼튼한 거 추천해 줘",
+          "sentence": "뭐든 하루 만에 뜯는 타입이면 삑삑이 인형은 튼튼한 제품도 오래 버틴다고 장담하기 어려워요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-squeaky-plush",
           "source_url": null
         }
       ],
@@ -477,7 +523,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 소재와 두께는 {사양}입니다. 씹는 힘이 센 아이라면 이 사양을 보고 골라 주세요."
+      "draft": {
+        "template": "{material} 소재에 두께 {thickness} 구조로 만들어 물고 당기는 놀이를 오래 견디도록 했습니다.",
+        "slots": [
+          {
+            "id": "material",
+            "label": "소재",
+            "placeholder": "예: 천연 고무",
+            "required": true
+          },
+          {
+            "id": "thickness",
+            "label": "두께",
+            "placeholder": "예: 1.2cm",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "sound",
@@ -486,6 +548,7 @@
       "answers": 28,
       "share": 0.583,
       "previous_answers": 34,
+      "tied_answers": 17,
       "tied_share": 0.607,
       "gap": false,
       "by_model": [
@@ -555,18 +618,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "durable-toys-dogs-chew-lot-ko",
-          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "솔리드 고무 제품이 오래갑니다. 내부에 속을 채우거나 삑삑이가 들어 있지 않은 고무 제품이 훨씬 오래 갑니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
+          "question_slug": "pets-toys-best-interactive-electric",
+          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
+          "sentence": "바닥 소음: 롤링볼은 층간 소음이 생길 수 있어서 매트를 깔고 사용하는 걸 추천한다는 의견이 많아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-squeaky-plush",
-          "question_text": "강아지 삑삑이 인형 튼튼한 거 추천해 줘",
-          "sentence": "강아지가 물어뜯는 힘(이빨의 세기)이나 성향에 따라 튼튼한 삑삑이 인형의 종류가 달라집니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-squeaky-plush",
+          "question_slug": "pets-toys-best-interactive-electric",
+          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
+          "sentence": "소음 민감도: 기계가 움직일 때 나는 모터 소리나 효과음에 겁이 많은 강아지는 오히려 장난감을 무서워할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
@@ -598,7 +661,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 소리 사양은 {사양}입니다."
+      "draft": {
+        "template": "{sound_type} 소리가 나서 관심을 끌고, 소리 크기는 {loudness} 정도입니다.",
+        "slots": [
+          {
+            "id": "sound_type",
+            "label": "소리 종류",
+            "placeholder": "예: 바스락거리는 비닐",
+            "required": true
+          },
+          {
+            "id": "loudness",
+            "label": "소리 크기",
+            "placeholder": "예: 공동주택에서 써도 부담 없는",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "size",
@@ -607,6 +686,7 @@
       "answers": 27,
       "share": 0.563,
       "previous_answers": 33,
+      "tied_answers": 17,
       "tied_share": 0.63,
       "gap": false,
       "by_model": [
@@ -676,18 +756,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "durable-toys-dogs-chew-lot-ko",
-          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "크기를 넉넉하게 고르세요. 너무 작으면 삼킬 위험이 있고, 입에 맞지 않으면 금방 망가집니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
+          "question_slug": "pets-toys-best-squeaky-plush",
+          "question_text": "강아지 삑삑이 인형 튼튼한 거 추천해 줘",
+          "sentence": "중대형견이라면 크기가 너무 작지 않은 제품을 고르고, 소형견이나 어린 강아지는 너무 딱딱한 고무는 이에 무리가 갈 수 있으니 부드러운 고무 제품을 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-squeaky-plush",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-interactive-electric",
-          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "(단, 씹는 힘이 너무 강한 대형견보다는 소형~중형견에게 적합합니다.)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "question_slug": "durable-toys-dogs-chew-lot-ko",
+          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
+          "sentence": "사이즈 체크: 너무 작은 장난감을 주면 한입에 삼켜 질식 위험이 있으므로, 강아지 입보다 확실히 크고 무게감이 있는 것을 골라주세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         },
         {
@@ -700,7 +780,23 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}의 크기는 {사양}입니다. 반려동물 입 크기에 맞는 사이즈를 골라 주세요."
+      "draft": {
+        "template": "{size_option} 크기로 나와 {fit_for}에게 맞춰 고를 수 있습니다.",
+        "slots": [
+          {
+            "id": "size_option",
+            "label": "크기 구성",
+            "placeholder": "예: S(지름 5cm)·M(7cm)·L(9cm) 세 가지",
+            "required": true
+          },
+          {
+            "id": "fit_for",
+            "label": "맞는 대상",
+            "placeholder": "예: 5kg 이하 소형견부터 대형견까지",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "treat",
@@ -709,6 +805,7 @@
       "answers": 27,
       "share": 0.563,
       "previous_answers": 27,
+      "tied_answers": 20,
       "tied_share": 0.741,
       "gap": false,
       "by_model": [
@@ -778,18 +875,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "pets-toys-best-nosework",
-          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "다만 자동 간식 로봇은 흥미 유발에는 좋지만 분리불안을 근본적으로 해결하지는 못한다는 평가가 있으니 메인보다는 보조 도구로 생각하는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
+          "question_slug": "durable-toys-dogs-chew-lot-ko",
+          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
+          "sentence": "강아지가 지루하거나 불안해서 물어뜯는 경우도 많으므로, 간식을 넣는 퍼즐형 장난감을 함께 주면 씹는 욕구를 건강하게 풀어 줄 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-interactive-electric",
-          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "강아지의 성향(활동적인 타입 vs 차분하고 냄새 맡는 걸 좋아하는 타입)에 맞춰 선택해 보세요!",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "question_slug": "pets-toys-best-nosework",
+          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
+          "sentence": "처음에는 간식이 쉽게 빠지거나 보이는 쉬운 단계부터 시작해 점차 난이도를 높여주세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
           "source_url": null
         },
         {
@@ -821,7 +918,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}에는 {사양} 간식을 넣어 찾게 할 수 있습니다."
+      "draft": {
+        "template": "{treat_spot} 칸에 간식을 넣어 두면 냄새를 맡으며 꺼내 먹는 노즈워크 놀이가 됩니다.",
+        "slots": [
+          {
+            "id": "treat_spot",
+            "label": "간식 넣는 곳",
+            "placeholder": "예: 안쪽 주름 사이 3",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "value",
@@ -830,6 +937,7 @@
       "answers": 18,
       "share": 0.375,
       "previous_answers": 20,
+      "tied_answers": 12,
       "tied_share": 0.667,
       "gap": false,
       "by_model": [
@@ -898,19 +1006,11 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "pets-toys-best-rope-dental",
-          "question_text": "이갈이 강아지한테 좋은 밧줄 장난감 추천해 줘",
-          "sentence": "밧줄장난감 8종 세트: 이빨 청소와 이갈이용으로 묶어 파는 저가 세트입니다(강아지 밧줄장난감 애견 터그놀이 이빨 청소 이갈이 치석제거 8종세트).",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-rope-dental",
-          "source_url": null
-        },
-        {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-interactive-electric",
-          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "자동 롤링볼 & 인터랙티브 토이 (가성비 좋은 움직이는 공)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "question_slug": "pets-toys-transactional-interactive-electric",
+          "question_text": "가성비 좋은 고양이 자동 장난감 뭐 있어?",
+          "sentence": "바스락거리는 천 아래로 깃털이 회전하는데, 가격 대비 고양이들의 반응이 폭발적입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric",
           "source_url": null
         },
         {
@@ -920,6 +1020,14 @@
           "sentence": "한국 기준으로 가성비 있게 많이 찾는 고양이 자동 장난감은 꼬리·낚시형, 물고기·펀치형, 360도 회전형 으로 나뉩니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric",
           "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "pets-toys-transactional-interactive-electric",
+          "question_text": "가성비 좋은 고양이 자동 장난감 뭐 있어?",
+          "sentence": "소음 및 환경: 저렴한 제품은 작동 시 소음이 있을 수 있으며, 소음에 민감한 고양이는 고려해야 합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric",
+          "source_url": "https://www.rscoffee.co.kr/goods/product/23284/%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%9E%90%EB%8F%99%EC%9E%A5%EB%82%9C%EA%B0%90"
         }
       ],
       "price_examples": [
@@ -942,7 +1050,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 판매가와 구성은 {사양}입니다."
+      "draft": {
+        "template": "{set} 구성으로 {price}에 판매합니다.",
+        "slots": [
+          {
+            "id": "set",
+            "label": "구성",
+            "placeholder": "예: 로프 2개와 공 1개",
+            "required": true
+          },
+          {
+            "id": "price",
+            "label": "판매가",
+            "placeholder": "예: 12,900원",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "auto",
@@ -951,6 +1075,7 @@
       "answers": 17,
       "share": 0.354,
       "previous_answers": 18,
+      "tied_answers": 14,
       "tied_share": 0.824,
       "gap": false,
       "by_model": [
@@ -1020,27 +1145,27 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "pets-toys-best-nosework",
-          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "다만 자동 간식 로봇은 흥미 유발에는 좋지만 분리불안을 근본적으로 해결하지는 못한다는 평가가 있으니 메인보다는 보조 도구로 생각하는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
-          "source_url": null
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "pets-toys-best-interactive-electric",
           "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
-          "sentence": "로봇 형태가 너무 부담스럽다면, 가볍게 굴러가는 자동 공 장난감도 좋습니다.",
+          "sentence": "충전 방식: USB 충전식인지 건전지식인지 확인하세요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
+          "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "pets-toys-transactional-interactive-electric",
           "question_text": "가성비 좋은 고양이 자동 장난감 뭐 있어?",
-          "sentence": "자동으로 움직이는 쥐·뱀 장난감 · 약 19,000~25,000원 · 바닥에서 움직이는 걸 쫓아다니는 걸 좋아할 때",
+          "sentence": "건전지형 vs USB 충전형: 건전지를 자주 갈아끼우는 것은 은근히 번거롭고 유지비가 들므로, 가급적 USB 충전식을 고르는 것이 장기적으로 훨씬 이득입니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric",
-          "source_url": "https://m.ohou.se/store/category?category_id=15180030"
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "pets-toys-best-interactive-electric",
+          "question_text": "강아지 혼자 놀기 좋은 자동 장난감 추천해 줘",
+          "sentence": "다만 자동 장난감도 처음부터 집에 혼자 두고 쓰기보다는, 보호자가 지켜보며 몇 차례 시험해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric",
+          "source_url": null
         }
       ],
       "price_examples": [
@@ -1063,7 +1188,29 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 작동 모드와 충전 방식은 {사양}입니다."
+      "draft": {
+        "template": "{mode} 모드로 스스로 움직이고, {charge} 방식으로 충전해 한 번에 {runtime} 놀 수 있습니다.",
+        "slots": [
+          {
+            "id": "mode",
+            "label": "작동 모드",
+            "placeholder": "예: 자동 굴림·간헐 작동 두 가지",
+            "required": true
+          },
+          {
+            "id": "charge",
+            "label": "충전 방식",
+            "placeholder": "예: USB-C",
+            "required": true
+          },
+          {
+            "id": "runtime",
+            "label": "사용 시간",
+            "placeholder": "예: 최대 3시간",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "dental",
@@ -1072,6 +1219,7 @@
       "answers": 17,
       "share": 0.354,
       "previous_answers": 19,
+      "tied_answers": 14,
       "tied_share": 0.824,
       "gap": false,
       "by_model": [
@@ -1165,7 +1313,23 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}의 표면과 단단한 정도는 {사양}입니다. 이갈이 시기에는 보호자가 지켜보는 가운데 쓰게 해 주세요."
+      "draft": {
+        "template": "{texture} 표면이라 이갈이 시기에 씹기 좋게 만들었습니다. 단단한 정도는 {hardness}입니다.",
+        "slots": [
+          {
+            "id": "texture",
+            "label": "표면",
+            "placeholder": "예: 부드러운 돌기",
+            "required": true
+          },
+          {
+            "id": "hardness",
+            "label": "단단한 정도",
+            "placeholder": "예: 손으로 눌러 들어가는 말랑한 고무",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "reviews",
@@ -1174,6 +1338,7 @@
       "answers": 16,
       "share": 0.333,
       "previous_answers": 8,
+      "tied_answers": 14,
       "tied_share": 0.875,
       "gap": false,
       "by_model": [
@@ -1250,19 +1415,19 @@
           "source_url": null
         },
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-catnip-cat-toys",
-          "question_text": "고양이가 좋아하는 낚싯대 장난감 추천해 줘",
-          "sentence": "집사들 사이에서 기호성과 만족도가 높다고 입소문 난 대표적인 낚싯대 장난감들을 유형별로 정리해 드릴게요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-catnip-cat-toys",
-          "source_url": null
-        },
-        {
           "model_id": "serpapi/google-ai-overview",
           "question_slug": "pets-toys-best-nosework",
           "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
           "sentence": "보호자 후기에서는 냄새 탐색으로 주의를 돌리는 방식이 도움이 되지만, 장난감 형태나 간식 선택에 따라 체감이 갈립니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
+          "source_url": null
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "pets-toys-best-catnip-cat-toys",
+          "question_text": "고양이가 좋아하는 낚싯대 장난감 추천해 줘",
+          "sentence": "쇼핑몰 구매평 상위권에 자주 등장합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-catnip-cat-toys",
           "source_url": null
         }
       ],
@@ -1274,7 +1439,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-transactional-interactive-electric"
         }
       ],
-      "draft_sentence": "{상품명}의 구매 후기와 평점은 {사양}입니다."
+      "draft": {
+        "template": "구매 후기 {review_count}건의 평균 평점은 {rating}입니다.",
+        "slots": [
+          {
+            "id": "review_count",
+            "label": "후기 수",
+            "placeholder": "예: 1,240",
+            "required": true
+          },
+          {
+            "id": "rating",
+            "label": "평균 평점",
+            "placeholder": "예: 4.8점",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "safe-material",
@@ -1283,6 +1464,7 @@
       "answers": 13,
       "share": 0.271,
       "previous_answers": 14,
+      "tied_answers": 11,
       "tied_share": 0.846,
       "gap": false,
       "by_model": [
@@ -1368,15 +1550,31 @@
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "pets-toys-best-nosework",
-          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "혼자 남겨두고 나가는 용도인 만큼, 플라스틱 조각을 물어뜯어 삼키거나 천을 찢어 먹지 않는지 아이의 성향에 맞는 단단함과 소재(무독성 여부 등)를 꼭 확인하고 선택하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
+          "question_slug": "durable-toys-dogs-chew-lot-ko",
+          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
+          "sentence": "지나치게 딱딱한 돌/뿔 재질은 주의: 너무 단단한 뿔이나 돌덩이 같은 재질은 강아지의 치아(어금니)가 깨지거나 잇몸을 다치게 할 수 있으므로, 적당히 탄성(쿠션감)이 있는 천연고무나 단단한 목재류를 권장합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}의 소재와 시험·인증 정보는 {사양}입니다."
+      "draft": {
+        "template": "{material} 소재로 만들었고, {test} 결과를 상세 이미지에 함께 실었습니다.",
+        "slots": [
+          {
+            "id": "material",
+            "label": "소재",
+            "placeholder": "예: 천연 고무",
+            "required": true
+          },
+          {
+            "id": "test",
+            "label": "시험·인증 이름",
+            "placeholder": "예: KC 어린이제품 공급자적합성 확인",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "care",
@@ -1385,6 +1583,7 @@
       "answers": 4,
       "share": 0.083,
       "previous_answers": 4,
+      "tied_answers": 2,
       "tied_share": 0.5,
       "gap": false,
       "by_model": [
@@ -1435,14 +1634,6 @@
       ],
       "evidence": [
         {
-          "model_id": "serpapi/google-ai-overview",
-          "question_slug": "pets-toys-best-nosework",
-          "question_text": "분리불안 있는 강아지한테 좋은 노즈워크 장난감 추천해 줘",
-          "sentence": "구매·세탁 확인: 대량·할인 구성은 쿠팡 노즈워크 분리불안 장난감 상품 페이지 _7qEma7CfLJuxw8cP05zV8Qk_32 같은 판매처에서 소재와 세탁 가능 여부를 먼저 확인하세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-nosework",
-          "source_url": null
-        },
-        {
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "pet-toy-brands-ko",
           "question_text": "가장 좋은 반려동물 장난감 브랜드는?",
@@ -1452,7 +1643,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}의 세척·관리 방법은 {사양}입니다."
+      "draft": {
+        "template": "{wash_method} 방식으로 씻을 수 있어 침이 묻어도 바로 관리할 수 있습니다.",
+        "slots": [
+          {
+            "id": "wash_method",
+            "label": "세척 방법",
+            "placeholder": "예: 미온수 손세척, 세탁망 넣어 세탁기",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": [
@@ -1464,7 +1665,7 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "durable-toys-dogs-chew-lot-ko",
           "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "크기를 넉넉하게 고르세요. 너무 작으면 삼킬 위험이 있고, 입에 맞지 않으면 금방 망가집니다.",
+          "sentence": "봉제 인형은 피하는 것이 좋습니다. 강하게 씹는 강아지에게는 몇 분 만에 찢어지기 쉽고, 속재움을 삼킬 위험도 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
           "source_url": null
         },
@@ -1498,10 +1699,10 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "durable-toys-dogs-chew-lot-ko",
-          "question_text": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
-          "sentence": "솔리드 고무 제품이 오래갑니다. 내부에 속을 채우거나 삑삑이가 들어 있지 않은 고무 제품이 훨씬 오래 갑니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/durable-toys-dogs-chew-lot-ko",
+          "question_slug": "pets-toys-best-squeaky-plush",
+          "question_text": "강아지 삑삑이 인형 튼튼한 거 추천해 줘",
+          "sentence": "소리를 내는 부품(삑삑이)은 강아지가 빼내 삼킬 수 있으니, 부품이 빠지거나 찢어진 장난감은 바로 버리고 처음에는 함께 놀아 주세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/pets-toys-best-squeaky-plush",
           "source_url": null
         }
       ]

@@ -52,6 +52,7 @@
       "answers": 41,
       "share": 0.854,
       "previous_answers": 38,
+      "tied_answers": 30,
       "tied_share": 0.732,
       "gap": false,
       "by_model": [
@@ -123,7 +124,7 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "home-storage-best-shelving-hanger",
           "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
-          "sentence": "공구 없이 조립할 수 있고, 크기와 단 수를 골라 쓸 수 있어서요.",
+          "sentence": "크기: 베란다 창고는 폭과 깊이를 줄자로 먼저 재 보세요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         },
@@ -164,7 +165,29 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
         }
       ],
-      "draft_sentence": "{상품명}의 바깥 치수(가로×세로×높이)는 {사양}입니다."
+      "draft": {
+        "template": "바깥 치수는 가로 {width} × 깊이 {depth} × 높이 {height}이니 둘 자리를 재고 비교해 보세요.",
+        "slots": [
+          {
+            "id": "width",
+            "label": "가로",
+            "placeholder": "예: 60cm",
+            "required": true
+          },
+          {
+            "id": "depth",
+            "label": "깊이",
+            "placeholder": "예: 30cm",
+            "required": true
+          },
+          {
+            "id": "height",
+            "label": "높이",
+            "placeholder": "예: 120cm",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "value",
@@ -173,6 +196,7 @@
       "answers": 33,
       "share": 0.688,
       "previous_answers": 31,
+      "tied_answers": 28,
       "tied_share": 0.848,
       "gap": false,
       "by_model": [
@@ -242,18 +266,10 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "closet-organizer-brands-maximizing-space",
-          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
-          "sentence": "옷장 정리용품은 가성비형, 투명 서랍형, 옷 보관·패브릭형으로 나눠 보면 고르기 쉽습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
-          "source_url": null
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-bathroom-storage",
-          "question_text": "무타공 욕실 선반 추천해 줘",
-          "sentence": "강력 접착식 / 흡착식 선반 (가장 대중적이고 가성비 좋은 제품)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "저렴하게 시작하고 싶다면 국내생산 슬림 서랍장이 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         },
         {
@@ -262,6 +278,14 @@
           "question_text": "가성비 좋은 수납 정리용품은?",
           "sentence": "용도별로 몇 개만 고르면 이 조합이 가성비 좋아요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "내구성 및 소재: 저가형 제품은 경화되거나 배부름 현상이 생길 수 있으므로 '신재 PP' 여부를 확인하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
           "source_url": null
         }
       ],
@@ -285,7 +309,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
         }
       ],
-      "draft_sentence": "{상품명}의 판매가와 구성은 {사양}입니다."
+      "draft": {
+        "template": "{set} 구성을 {price}에 판매합니다.",
+        "slots": [
+          {
+            "id": "set",
+            "label": "구성",
+            "placeholder": "예: 3단 선반 1개와 바구니 2개",
+            "required": true
+          },
+          {
+            "id": "price",
+            "label": "판매가",
+            "placeholder": "예: 39,900원",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "space",
@@ -294,6 +334,7 @@
       "answers": 28,
       "share": 0.583,
       "previous_answers": 29,
+      "tied_answers": 23,
       "tied_share": 0.821,
       "gap": false,
       "by_model": [
@@ -373,16 +414,16 @@
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "home-storage-best-gap-storage",
           "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
+          "sentence": "틈새 수납장은 설치하려는 공간(냉장고 옆, 싱크대 사이, 세탁실, 방 틈새 등)과 수납하려는 물건의 용도에 따라 알맞은 제품이 완전히 달라집니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "home-storage-best-gap-storage",
-          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "틈새 수납장은 어디에 둘지와 틈의 실제 폭에 따라 추천이 달라요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "가벼운 생활용품이나 세탁세제 등을 정리하거나 틈새 공간을 알뜰하게 채우고 싶을 때 적합합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         }
       ],
@@ -406,7 +447,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
         }
       ],
-      "draft_sentence": "{상품명}은 {사양} 크기라 좁은 틈이나 자투리 공간에 맞춰 고를 수 있습니다."
+      "draft": {
+        "template": "폭 {width}의 슬림한 구조라 {spot} 같은 좁은 틈에도 들어갑니다.",
+        "slots": [
+          {
+            "id": "width",
+            "label": "폭",
+            "placeholder": "예: 18cm",
+            "required": true
+          },
+          {
+            "id": "spot",
+            "label": "넣을 곳",
+            "placeholder": "예: 냉장고 옆, 세탁기 옆",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "durability",
@@ -415,6 +472,7 @@
       "answers": 26,
       "share": 0.542,
       "previous_answers": 28,
+      "tied_answers": 22,
       "tied_share": 0.846,
       "gap": false,
       "by_model": [
@@ -484,18 +542,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "home-storage-best-living-box",
-          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
-          "sentence": "리뷰는 별점보다 \"무게를 넣었을 때 변형됐는지\" 같은 후기를 중심으로 보시는 것이 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "question_slug": "home-storage-best-shelving-hanger-2",
+          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
+          "sentence": "튼튼하면서도 청소나 가구 배치를 바꿀 때 옮기기 쉽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-shelving-hanger-2",
-          "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
-          "sentence": "원룸에서 행거를 고를 때 가장 중요한 점은 ‘겨울철 무거운 코트나 패딩을 가득 걸어도 무너지지 않는 튼튼함’과 ‘제한된 공간을 효율적으로 쓰는 수납력’입니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
+          "question_slug": "home-storage-best-living-box",
+          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
+          "sentence": "튼튼한 리빙박스는 수납하려는 물건(옷, 장난감, 무거운 책, 캠핑 용품 등)의 종류와 적층(쌓아 올리기) 여부에 따라 선택하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
           "source_url": null
         },
         {
@@ -527,7 +585,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
         }
       ],
-      "draft_sentence": "{상품명}의 소재와 두께는 {사양}입니다."
+      "draft": {
+        "template": "{material} 소재 프레임에 {finish} 마감을 더해 오래 써도 흔들림이 적게 만들었습니다.",
+        "slots": [
+          {
+            "id": "material",
+            "label": "소재",
+            "placeholder": "예: 두께 1.2mm 스틸",
+            "required": true
+          },
+          {
+            "id": "finish",
+            "label": "마감",
+            "placeholder": "예: 분체도장",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "visible",
@@ -536,6 +610,7 @@
       "answers": 24,
       "share": 0.5,
       "previous_answers": 18,
+      "tied_answers": 17,
       "tied_share": 0.708,
       "gap": false,
       "by_model": [
@@ -605,10 +680,10 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "storage-products-offer-value-money-ko",
-          "question_text": "가성비 좋은 수납 정리용품은?",
-          "sentence": "투명 제품은 내용물 확인이 쉽고, 흰색 불투명 제품은 인테리어 효과가 좋습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
+          "question_slug": "home-storage-best-drawer-organizer",
+          "question_text": "서랍 정리 트레이 추천해 줘",
+          "sentence": "투명하게 보고 싶은 서랍: 내용물이 한눈에 보이는 투명 서랍 정리함 유형이 사무실 책상처럼 물건이 어수선한 곳에 맞습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
           "source_url": null
         },
         {
@@ -648,7 +723,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
         }
       ],
-      "draft_sentence": "{상품명}의 본체 소재와 투명도는 {사양}입니다."
+      "draft": {
+        "template": "{body} 본체라 열지 않아도 안에 든 물건을 바로 확인할 수 있습니다.",
+        "slots": [
+          {
+            "id": "body",
+            "label": "본체",
+            "placeholder": "예: 투명 PET",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "stack",
@@ -657,6 +742,7 @@
       "answers": 23,
       "share": 0.479,
       "previous_answers": 24,
+      "tied_answers": 14,
       "tied_share": 0.609,
       "gap": false,
       "by_model": [
@@ -725,14 +811,6 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "home-storage-best-gap-storage",
-          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "원룸에서는 위로 쌓아도 물건을 꺼내기 편한 슬림 서랍형이나 투명창 제품이 적합하고, 틈새 공간을 입체적으로 활용할 수 있다는 평가가 있습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
-          "source_url": null
-        },
-        {
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "storage-products-offer-value-money-ko",
           "question_text": "가성비 좋은 수납 정리용품은?",
@@ -746,6 +824,14 @@
           "question_text": "서랍 정리 트레이 추천해 줘",
           "sentence": "하나만 고르라면: 용도가 아직 정해지지 않았을 때는 작은 모듈형 트레이부터요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "closet-organizer-brands-maximizing-space",
+          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
+          "sentence": "사이즈 우선: 옷장 안쪽 폭·깊이·선반 높이를 먼저 재고, 수납함은 쌓았을 때 문이 닫히는지 확인하는 편이 실패가 적습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
           "source_url": null
         }
       ],
@@ -769,7 +855,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger"
         }
       ],
-      "draft_sentence": "{상품명}은 {사양} 방식으로 쌓거나 이어 쓸 수 있습니다."
+      "draft": {
+        "template": "같은 제품을 {stack_count}까지 쌓거나 옆으로 이어 공간에 맞게 늘릴 수 있습니다.",
+        "slots": [
+          {
+            "id": "stack_count",
+            "label": "쌓는 단수",
+            "placeholder": "예: 4단",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "adjust",
@@ -778,6 +874,7 @@
       "answers": 22,
       "share": 0.458,
       "previous_answers": 19,
+      "tied_answers": 17,
       "tied_share": 0.773,
       "gap": false,
       "by_model": [
@@ -849,7 +946,7 @@
           "model_id": "anthropic/claude-haiku-5.5",
           "question_slug": "home-storage-best-drawer-organizer",
           "question_text": "서랍 정리 트레이 추천해 줘",
-          "sentence": "화장대·욕실: 작은 화장품을 구분하기 좋은 서랍형이나 칸막이형이 유용하고, 물기에 강한 소재를 고르는 것이 좋다고 합니다(화장대나 욕실에는 작은 화장품이나 용품을 구분할 수 있는 서랍형 또는 칸막이형).",
+          "sentence": "길이를 조절할 수 있는 칸막이 트레이도 많이 쓰입니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-drawer-organizer",
           "source_url": null
         },
@@ -857,7 +954,7 @@
           "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "closet-organizer-brands-maximizing-space",
           "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
-          "sentence": "용도(리빙박스, 행거 수납, 서랍장 칸막이 등)와 선호하는 인테리어 스타일에 맞춰 선택해 보세요.",
+          "sentence": "사계절 옷을 섞어 둘 때는 패브릭 리빙박스(프레임 내장형)를 활용해 위·아래 빈 공간에 쌓아두고, 자주 입는 옷은 서랍형 케이스나 칸막이를 이용해 세워서 수납하면 공간을 훨씬 넓게 쓸 수 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
           "source_url": null
         },
@@ -890,7 +987,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
         }
       ],
-      "draft_sentence": "{상품명}의 높이·칸 조절 범위는 {사양}입니다."
+      "draft": {
+        "template": "선반 높이를 {adjust_step} 간격으로 바꿀 수 있어 수납할 물건 크기에 맞출 수 있습니다.",
+        "slots": [
+          {
+            "id": "adjust_step",
+            "label": "조절 간격",
+            "placeholder": "예: 2.5cm",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "design",
@@ -899,6 +1006,7 @@
       "answers": 22,
       "share": 0.458,
       "previous_answers": 18,
+      "tied_answers": 16,
       "tied_share": 0.727,
       "gap": false,
       "by_model": [
@@ -976,18 +1084,18 @@
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "closet-organizer-brands-maximizing-space",
-          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
-          "sentence": "용도(리빙박스, 행거 수납, 서랍장 칸막이 등)와 선호하는 인테리어 스타일에 맞춰 선택해 보세요.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "화이트나 우드 상판을 올리면 협탁처럼 쓸 수도 있어 인테리어 효과도 뛰어납니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
           "source_url": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "question_slug": "home-storage-best-living-box",
-          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
-          "sentence": "디자인과 적층도 중요: 리빙숲 스퀘어 리빙박스 — PP 소재, 홈이 맞물리는 적층 구조이며 판매처 안내 기준 권장 적재하중은 50~60kg입니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "내용물이 밖으로 드러나지 않아 인테리어 정돈 효과가 크고, 기름때나 먼지 유입을 막아줍니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         }
       ],
@@ -1011,7 +1119,29 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
         }
       ],
-      "draft_sentence": "{상품명}의 색상과 마감은 {사양}입니다."
+      "draft": {
+        "template": "{color} 색상과 {finish} 마감이라 {room} 어디에 두어도 잘 어울립니다.",
+        "slots": [
+          {
+            "id": "color",
+            "label": "색상",
+            "placeholder": "예: 화이트·우드",
+            "required": true
+          },
+          {
+            "id": "finish",
+            "label": "마감",
+            "placeholder": "예: 무광 분체도장",
+            "required": true
+          },
+          {
+            "id": "room",
+            "label": "두는 곳",
+            "placeholder": "예: 거실과 침실",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "install",
@@ -1020,6 +1150,7 @@
       "answers": 22,
       "share": 0.458,
       "previous_answers": 25,
+      "tied_answers": 18,
       "tied_share": 0.818,
       "gap": false,
       "by_model": [
@@ -1107,7 +1238,7 @@
           "model_id": "openai/gpt-6-luna",
           "question_slug": "home-storage-best-bathroom-storage",
           "question_text": "무타공 욕실 선반 추천해 줘",
-          "sentence": "물 빠짐 구멍이 있고, 접착 패드를 따로 교체할 수 있는 제품이면 관리가 편해요.",
+          "sentence": "타일이 울퉁불퉁하거나 표면이 거친 욕실이라면 접착식보다 바닥형 선반이 나아요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
           "source_url": null
         }
@@ -1132,7 +1263,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
         }
       ],
-      "draft_sentence": "{상품명}의 설치·조립 방식은 {사양}입니다."
+      "draft": {
+        "template": "{install_method} 방식으로 {install_time} 만에 설치할 수 있습니다.",
+        "slots": [
+          {
+            "id": "install_method",
+            "label": "설치 방식",
+            "placeholder": "예: 공구 없이 끼우는 무볼트 조립",
+            "required": true
+          },
+          {
+            "id": "install_time",
+            "label": "설치 시간",
+            "placeholder": "예: 10분",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "load",
@@ -1141,6 +1288,7 @@
       "answers": 19,
       "share": 0.396,
       "previous_answers": 20,
+      "tied_answers": 12,
       "tied_share": 0.632,
       "gap": false,
       "by_model": [
@@ -1218,17 +1366,17 @@
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-living-box",
-          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
-          "sentence": "단단한 플라스틱 & 밀폐·적층형 (무거운 물건, 장난감, 다용도실 수납)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "무거운 짐을 맨 위에 올리거나 아이가 있는 집이라면 전도 방지 브래킷을 이용해 벽면에 고정하거나, 무거운 짐은 아래쪽 칸에 배치하는 것이 안전합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         },
         {
           "model_id": "openai/gpt-6-luna",
           "question_slug": "home-storage-best-shelving-hanger-2",
           "question_text": "원룸에 쓰기 좋은 튼튼한 행거 추천해 줘",
-          "sentence": "옷을 가려 깔끔하게 두고 싶을 때: 같은 브랜드 커튼형도 공식 표기 최대 하중 80kg",
+          "sentence": "다만 공식 표기 최대 하중이 30kg이라 겨울옷을 많이 걸 목적이면 기본형이 더 나아요.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2",
           "source_url": null
         }
@@ -1253,7 +1401,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger-2"
         }
       ],
-      "draft_sentence": "{상품명}의 단당 허용 하중은 {사양}입니다."
+      "draft": {
+        "template": "선반 한 칸에 {load_per_shelf}까지 올릴 수 있고, 전체 허용 하중은 {load_total}입니다.",
+        "slots": [
+          {
+            "id": "load_per_shelf",
+            "label": "칸당 하중",
+            "placeholder": "예: 30kg",
+            "required": true
+          },
+          {
+            "id": "load_total",
+            "label": "전체 하중",
+            "placeholder": "예: 120kg",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "mobility",
@@ -1262,6 +1426,7 @@
       "answers": 17,
       "share": 0.354,
       "previous_answers": 18,
+      "tied_answers": 12,
       "tied_share": 0.706,
       "gap": false,
       "by_model": [
@@ -1374,7 +1539,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage"
         }
       ],
-      "draft_sentence": "{상품명}의 바퀴 구성은 {사양}입니다."
+      "draft": {
+        "template": "{wheel} 바퀴가 달려 있어 청소할 때 쉽게 옮길 수 있습니다.",
+        "slots": [
+          {
+            "id": "wheel",
+            "label": "바퀴",
+            "placeholder": "예: 잠금 기능이 있는 360도 회전",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "moisture",
@@ -1383,6 +1558,7 @@
       "answers": 17,
       "share": 0.354,
       "previous_answers": 13,
+      "tied_answers": 8,
       "tied_share": 0.471,
       "gap": true,
       "by_model": [
@@ -1452,18 +1628,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "home-storage-best-bathroom-storage",
-          "question_text": "무타공 욕실 선반 추천해 줘",
-          "sentence": "접착식: 접착식과 흡착식 중 설치 목적에 맞춰 선택해야 하며, 습기가 많은 욕실 특성상 STS304 스테인리스나 알루미늄 소재와 물빠짐 구조를 확인하는 것이 중요합니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "재질과 도장: 베란다는 습기와 온도 변화가 있어서 녹에 강한 도금이나 도장 처리가 된 제품이 낫습니다(일반적인 조언입니다).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-shelving-hanger",
-          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
-          "sentence": "베란다는 결로와 습기가 생기기 쉬우므로, 선반 판자가 생나무나 일반 합판인 경우 쉽게 불어나거나 곰팡이가 습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "울퉁불퉁하거나 줄눈(타일 사이 홈)에 걸치는 곳은 바람이나 습기로 인해 떨어지기 쉽기 때문에 평평한 타일 면을 골라 붙여야 합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
           "source_url": null
         },
         {
@@ -1483,7 +1659,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
         }
       ],
-      "draft_sentence": "{상품명}의 소재와 표면 처리는 {사양}입니다."
+      "draft": {
+        "template": "{material} 소재에 {drain} 구조를 더해 욕실이나 베란다처럼 물기 있는 곳에 두기 좋게 만들었습니다.",
+        "slots": [
+          {
+            "id": "material",
+            "label": "소재",
+            "placeholder": "예: STS304 스테인리스",
+            "required": true
+          },
+          {
+            "id": "drain",
+            "label": "물 빠짐 구조",
+            "placeholder": "예: 바닥 타공",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "reviews",
@@ -1492,6 +1684,7 @@
       "answers": 16,
       "share": 0.333,
       "previous_answers": 16,
+      "tied_answers": 10,
       "tied_share": 0.625,
       "gap": false,
       "by_model": [
@@ -1568,18 +1761,18 @@
           "source_url": null
         },
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-gap-storage",
-          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
-          "source_url": null
-        },
-        {
           "model_id": "serpapi/naver-ai-mode",
           "question_slug": "home-storage-best-shelving-hanger",
           "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
           "sentence": "가격과 평점만으로 선반의 내구성을 판단하기는 어려워요. 베란다에 놓을 때는 선반의 최대 하중과 물건을 놓을 칸의 높이를 함께 확인하는 편이 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "source_url": null
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "리뷰의 조립 난이도: 무볼트 제품도 조립 방식에 따라 시간이 걸릴 수 있습니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         }
@@ -1604,7 +1797,23 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage"
         }
       ],
-      "draft_sentence": "{상품명}의 구매 후기와 평점은 {사양}입니다."
+      "draft": {
+        "template": "구매 후기 {review_count}건의 평균 평점은 {rating}입니다.",
+        "slots": [
+          {
+            "id": "review_count",
+            "label": "후기 수",
+            "placeholder": "예: 860",
+            "required": true
+          },
+          {
+            "id": "rating",
+            "label": "평균 평점",
+            "placeholder": "예: 4.7점",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "access",
@@ -1613,6 +1822,7 @@
       "answers": 15,
       "share": 0.313,
       "previous_answers": 19,
+      "tied_answers": 8,
       "tied_share": 0.533,
       "gap": false,
       "by_model": [
@@ -1681,27 +1891,27 @@
       ],
       "evidence": [
         {
-          "model_id": "anthropic/claude-haiku-5.5",
+          "model_id": "google/gemini-3.5-flash-lite",
           "question_slug": "home-storage-best-gap-storage",
           "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "키 큰 슬라이딩 틈새수납장이 냉장고 옆처럼 좁은 틈을 활용하는 제품으로 여러 목록에 올라 있습니다.",
+          "sentence": "방향 확인: 슬라이딩 장이나 문이 달린 제품은 문이 열리는 방향(좌/우)이 내 동선과 맞는지 확인해야 합니다.",
           "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         },
         {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-living-box",
-          "question_text": "튼튼한 리빙박스 브랜드 추천해 줘",
-          "sentence": "견고한 폴딩박스 & 오픈도어형 (캠핑, 인테리어 수납, 자주 꺼내는 물건)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-living-box",
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "틈새 수납장은 설치할 공간(주방·욕실·거실)과 수납할 물건의 무게에 따라 트롤리형, 서랍형, 인출식 목재형 중 선택하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         },
         {
-          "model_id": "serpapi/google-ai-overview",
-          "question_slug": "closet-organizer-brands-maximizing-space",
-          "question_text": "옷장 공간 활용에 좋은 정리용품 브랜드는?",
-          "sentence": "옷장 형태 (붙박이장, 여닫이·슬라이딩 옷장, 드레스룸/행거)",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/closet-organizer-brands-maximizing-space",
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "home-storage-best-gap-storage",
+          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
+          "sentence": "MDF와 PB를 함께 쓴 제품은 슬라이드형이라 좁은 통로에서 꺼내 쓰기 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
           "source_url": null
         }
       ],
@@ -1725,7 +1935,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko"
         }
       ],
-      "draft_sentence": "{상품명}의 여닫는 방식은 {사양}입니다."
+      "draft": {
+        "template": "{open_method} 방식이라 위에 물건을 올려 둔 채로도 안의 물건을 꺼낼 수 있습니다.",
+        "slots": [
+          {
+            "id": "open_method",
+            "label": "여닫는 방식",
+            "placeholder": "예: 앞으로 당기는 서랍",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": [
@@ -1735,18 +1955,18 @@
       "evidence": [
         {
           "model_id": "anthropic/claude-haiku-5.5",
-          "question_slug": "home-storage-best-bathroom-storage",
-          "question_text": "무타공 욕실 선반 추천해 줘",
-          "sentence": "접착식: 접착식과 흡착식 중 설치 목적에 맞춰 선택해야 하며, 습기가 많은 욕실 특성상 STS304 스테인리스나 알루미늄 소재와 물빠짐 구조를 확인하는 것이 중요합니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
+          "question_slug": "home-storage-best-shelving-hanger",
+          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
+          "sentence": "재질과 도장: 베란다는 습기와 온도 변화가 있어서 녹에 강한 도금이나 도장 처리가 된 제품이 낫습니다(일반적인 조언입니다).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
           "source_url": null
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-shelving-hanger",
-          "question_text": "베란다 창고 정리용 조립식 선반 추천해 줘",
-          "sentence": "베란다는 결로와 습기가 생기기 쉬우므로, 선반 판자가 생나무나 일반 합판인 경우 쉽게 불어나거나 곰팡이가 습니다.",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-shelving-hanger",
+          "question_slug": "home-storage-best-bathroom-storage",
+          "question_text": "무타공 욕실 선반 추천해 줘",
+          "sentence": "울퉁불퉁하거나 줄눈(타일 사이 홈)에 걸치는 곳은 바람이나 습기로 인해 떨어지기 쉽기 때문에 평평한 타일 면을 골라 붙여야 합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-bathroom-storage",
           "source_url": null
         }
       ]
@@ -1757,10 +1977,10 @@
       "evidence": [
         {
           "model_id": "google/gemini-3.5-flash-lite",
-          "question_slug": "home-storage-best-gap-storage",
-          "question_text": "틈새 수납장 괜찮은 거 추천해 줘",
-          "sentence": "현재 가장 인기 있고 평이 좋은 틈새 수납장 유형들을 정리해 드릴 테니 참고해 보세요!",
-          "genrank_url": "https://www.genrank.com/ko-kr/q/home-storage-best-gap-storage",
+          "question_slug": "storage-products-offer-value-money-ko",
+          "question_text": "가성비 좋은 수납 정리용품은?",
+          "sentence": "안 쓸 때는 접어서 틈새에 보관할 수 있고, 쌓아서 쓸 수 있어 장난감, 캠핑 용품, 잡동사니 정리용으로 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/storage-products-offer-value-money-ko",
           "source_url": null
         }
       ]
