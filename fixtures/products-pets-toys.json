@@ -51,6 +51,7 @@
       "answers": 34,
       "share": 0.71,
       "previous_answers": 31,
+      "tied_answers": 24,
       "tied_share": 0.71,
       "gap": false,
       "by_model": [
@@ -110,7 +111,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {소재}로 만들어 씹는 힘이 센 아이도 오래 쓸 수 있습니다."
+      "draft": {
+        "template": "{slot1}로 만들어 씹는 힘이 센 아이도 오래 쓸 수 있습니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "소재",
+            "placeholder": "예: (가짜) 소재",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "swallow",
@@ -119,6 +130,7 @@
       "answers": 29,
       "share": 0.6,
       "previous_answers": 22,
+      "tied_answers": 9,
       "tied_share": 0.31,
       "gap": true,
       "by_model": [
@@ -180,7 +192,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 한 덩어리로 만들어 조각이 떨어지지 않도록 했고, 아이 입 크기보다 큰 {크기} 사이즈입니다."
+      "draft": {
+        "template": "한 덩어리로 만들어 조각이 떨어지지 않도록 했고, 아이 입 크기보다 큰 {slot1} 사이즈입니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "크기",
+            "placeholder": "예: (가짜) 크기",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "size",
@@ -189,6 +211,7 @@
       "answers": 22,
       "share": 0.46,
       "previous_answers": 21,
+      "tied_answers": 14,
       "tied_share": 0.64,
       "gap": false,
       "by_model": [
@@ -242,7 +265,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {체급} 아이에게 맞춘 크기로 나옵니다."
+      "draft": {
+        "template": "{slot1} 아이에게 맞춘 크기로 나옵니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "체급",
+            "placeholder": "예: (가짜) 체급",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "alone",
@@ -251,6 +284,7 @@
       "answers": 15,
       "share": 0.31,
       "previous_answers": 16,
+      "tied_answers": 6,
       "tied_share": 0.4,
       "gap": true,
       "by_model": [
@@ -297,7 +331,10 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 간식을 넣어 두면 보호자가 없는 동안 혼자 놀 수 있습니다."
+      "draft": {
+        "template": "간식을 넣어 두면 보호자가 없는 동안 혼자 놀 수 있습니다.",
+        "slots": []
+      }
     },
     {
       "id": "sound",
@@ -306,6 +343,7 @@
       "answers": 11,
       "share": 0.23,
       "previous_answers": null,
+      "tied_answers": 3,
       "tied_share": 0.27,
       "gap": true,
       "by_model": [
@@ -352,7 +390,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {소리 특징}이라 집 안에서 쓰기 편합니다."
+      "draft": {
+        "template": "{slot1}이라 집 안에서 쓰기 편합니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "소리 특징",
+            "placeholder": "예: (가짜) 소리 특징",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": [

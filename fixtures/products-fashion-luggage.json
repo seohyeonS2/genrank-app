@@ -51,6 +51,7 @@
       "answers": 38,
       "share": 0.79,
       "previous_answers": 36,
+      "tied_answers": 30,
       "tied_share": 0.79,
       "gap": false,
       "by_model": [
@@ -110,7 +111,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {바퀴 사양} 바퀴를 달아 공항 바닥에서 부드럽게 굴러갑니다."
+      "draft": {
+        "template": "{slot1} 바퀴를 달아 공항 바닥에서 부드럽게 굴러갑니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "바퀴 사양",
+            "placeholder": "예: (가짜) 바퀴 사양",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "organize",
@@ -119,6 +130,7 @@
       "answers": 21,
       "share": 0.44,
       "previous_answers": 19,
+      "tied_answers": 9,
       "tied_share": 0.43,
       "gap": true,
       "by_model": [
@@ -172,7 +184,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {오픈 방식}이라 짐을 다 펼치지 않고도 꺼낼 수 있습니다."
+      "draft": {
+        "template": "{slot1}이라 짐을 다 펼치지 않고도 꺼낼 수 있습니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "오픈 방식",
+            "placeholder": "예: (가짜) 오픈 방식",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "airline",
@@ -181,6 +203,7 @@
       "answers": 19,
       "share": 0.4,
       "previous_answers": 20,
+      "tied_answers": 7,
       "tied_share": 0.37,
       "gap": true,
       "by_model": [
@@ -234,7 +257,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fake-luggage-carry-on"
         }
       ],
-      "draft_sentence": "{상품명}은 바퀴 포함 {규격}로 주요 항공사의 기내 반입 크기에 맞습니다."
+      "draft": {
+        "template": "바퀴 포함 {slot1}로 주요 항공사의 기내 반입 크기에 맞습니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "규격",
+            "placeholder": "예: (가짜) 규격",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": []

@@ -25,24 +25,24 @@ export function ogImage({ kicker, title, lines, foot }: { kicker: string; title:
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#fbfaf6',
-          color: '#1f1d1a',
+          background: '#ffffff',
+          color: '#16201b',
           padding: '64px 72px',
           fontFamily: 'Pretendard',
         }}
       >
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ fontSize: 30, color: '#9a3412', fontWeight: 700 }}>{kicker}</div>
+          <div style={{ fontSize: 30, color: '#0f5a41', fontWeight: 700 }}>{kicker}</div>
           <div style={{ fontSize: 60, fontWeight: 700, lineHeight: 1.25, marginTop: 18 }}>{title}</div>
           <div style={{ display: 'flex', flexDirection: 'column', marginTop: 28 }}>
             {lines.map((l, i) => (
-              <div key={i} style={{ fontSize: 32, lineHeight: 1.5, color: '#3b372f' }}>
+              <div key={i} style={{ fontSize: 32, lineHeight: 1.5, color: '#33403a' }}>
                 {l}
               </div>
             ))}
           </div>
         </div>
-        <div style={{ fontSize: 26, color: '#6b655c', borderTop: '2px solid #ddd6c8', paddingTop: 20 }}>{foot}</div>
+        <div style={{ fontSize: 26, color: '#56635c', borderTop: '2px solid #a9c9b8', paddingTop: 20 }}>{foot}</div>
       </div>
     ),
     {

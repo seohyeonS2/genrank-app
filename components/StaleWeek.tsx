@@ -12,7 +12,7 @@ export function StaleWeek({ week, buildDate, days }: { week: string; buildDate: 
   const age = daysBetween(week, today);
   if (!(age > days)) return null;
   return (
-    <div className="banner banner-warn" role="alert">
+    <div className="notice" role="alert">
       <strong>측정 주가 오래됐습니다.</strong> 이 화면은 {week} 주 측정 결과이며, 그 뒤 {age}일 동안 새 결과가 들어오지 않았습니다.
       지금 AI 답변과 다를 수 있습니다.
     </div>

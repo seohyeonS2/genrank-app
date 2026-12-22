@@ -51,6 +51,7 @@
       "answers": 30,
       "share": 0.63,
       "previous_answers": 30,
+      "tied_answers": 20,
       "tied_share": 0.66,
       "gap": false,
       "by_model": [
@@ -104,7 +105,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 폭 {폭}cm로 냉장고 옆이나 세탁기 옆 틈에 들어갑니다."
+      "draft": {
+        "template": "폭 {slot1}cm로 냉장고 옆이나 세탁기 옆 틈에 들어갑니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "폭",
+            "placeholder": "예: (가짜) 폭",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "moisture",
@@ -113,6 +124,7 @@
       "answers": 18,
       "share": 0.38,
       "previous_answers": 12,
+      "tied_answers": 6,
       "tied_share": 0.33,
       "gap": true,
       "by_model": [
@@ -159,7 +171,17 @@
         }
       ],
       "price_examples": [],
-      "draft_sentence": "{상품명}은 {소재}로 만들어 욕실처럼 물기 있는 곳에서도 녹이 슬지 않습니다."
+      "draft": {
+        "template": "{slot1}로 만들어 욕실처럼 물기 있는 곳에서도 녹이 슬지 않습니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "소재",
+            "placeholder": "예: (가짜) 소재",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "id": "load",
@@ -168,6 +190,7 @@
       "answers": 14,
       "share": 0.29,
       "previous_answers": 15,
+      "tied_answers": 6,
       "tied_share": 0.43,
       "gap": true,
       "by_model": [
@@ -221,7 +244,17 @@
           "genrank_url": "https://www.genrank.com/ko-kr/q/fake-storage-small-room"
         }
       ],
-      "draft_sentence": "{상품명}은 선반 한 칸에 {하중}kg까지 올릴 수 있습니다."
+      "draft": {
+        "template": "선반 한 칸에 {slot1}kg까지 올릴 수 있습니다.",
+        "slots": [
+          {
+            "id": "slot1",
+            "label": "하중",
+            "placeholder": "예: (가짜) 하중",
+            "required": true
+          }
+        ]
+      }
     }
   ],
   "findings": [

@@ -1,4 +1,4 @@
-// 가짜 데이터 생성기. contract.md(데이터 계약 v1)와 같은 모양의 JSON을 fixtures/ 에 만든다.
+// 가짜 데이터 생성기. contract.md(데이터 계약 v2)와 같은 모양의 JSON을 fixtures/ 에 만든다.
 // 실제 데이터는 데이터 워커가 public/data/ 에 만든다. 이 파일들은 화면 개발용이며 화면에 "가짜 데이터"로 표시된다.
 // 실행: node fixtures/make-fixtures.mjs
 import { writeFileSync } from 'node:fs';
@@ -20,18 +20,28 @@ const q = (slug, text) => ({ slug, text });
 const brand = (slug, name, answers) => ({ slug, name, answers, genrank_url: `${G}/e/${encodeURIComponent(slug)}` });
 const ev = (model_id, qq, sentence) => ({ model_id, question_slug: qq.slug, question_text: qq.text, sentence, genrank_url: `${G}/q/${qq.slug}`, source_url: null });
 
+/** '{상품명}은 {소재}로 …' 를 v2 의 template + slots 로 바꾼다 */
+function draft(sentence) {
+  const slots = [];
+  const template = sentence.replace(/^\{상품명\}은 /, '').replace(/\{([^{}]+)\}/g, (_m, label) => {
+    slots.push({ id: `slot${slots.length + 1}`, label, placeholder: `예: (가짜) ${label}`, required: true });
+    return `{slot${slots.length}}`;
+  });
+  return { template, slots };
+}
+
 function crit(c, qs) {
   const share = Math.round((c.answers / TOTAL) * 100) / 100;
   return {
     id: c.id, name: c.name, summary: c.summary,
     answers: c.answers, share,
     previous_answers: c.prev,
-    tied_share: c.tied, gap: share >= 0.2 && c.tied <= 0.5,
+    tied_answers: Math.round(c.answers * c.tied), tied_share: c.tied, gap: share >= 0.2 && c.tied <= 0.5,
     by_model: models.map(([id], i) => ({ model_id: id, answers: c.by[i], of: PER_MODEL })),
     brands: c.brands,
     evidence: c.ev,
     price_examples: c.price ?? [],
-    draft_sentence: c.draft,
+    draft: draft(c.draft),
   };
 }
 

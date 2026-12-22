@@ -5,7 +5,8 @@ import { join } from 'node:path';
 import type { CategoryData, IndexData, Source } from './types';
 
 const ROOT = process.cwd();
-const REAL_DIR = join(ROOT, 'public', 'data');
+// DATA_DIR 은 화면 상태(갱신 지연, 데이터 없음)를 점검할 때만 쓴다.
+const REAL_DIR = process.env.DATA_DIR ? join(ROOT, process.env.DATA_DIR) : join(ROOT, 'public', 'data');
 const FIXTURE_DIR = join(ROOT, 'fixtures');
 
 function readJson<T>(path: string): T | null {
@@ -56,11 +57,3 @@ export const SITE_URL = (process.env.SITE_URL || 'http://localhost:3000').replac
 export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 /** 측정 주 시작일에서 이 일수가 지나면 "오래된 측정 주"로 알린다 */
 export const STALE_AFTER_DAYS = 14;
-
-export function pct(share: number): string {
-  return `${Math.round(share * 100)}%`;
-}
-
-export function modelName(c: CategoryData, id: string): string {
-  return c.models.find((m) => m.model_id === id)?.name ?? id;
-}
