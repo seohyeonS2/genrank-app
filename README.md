@@ -4,6 +4,8 @@
 
 여는 순간은 "내일 상품을 올릴 셀러가 오늘 밤 첫 문단을 쓸 때"입니다. 출처: [GenRank.com](https://www.genrank.com/ko-kr). 숫자는 AI 답변에 자주 나온 정도이며 품질이나 판매 순위가 아닙니다. 빈 기준이 잘 팔린다는 뜻은 아닙니다.
 
+**배포 주소: https://seohyeons2.github.io/genrank-app/**
+
 ## 화면 흐름
 
 1. **홈 `/`**: 무엇을 하는 서비스인지 한 줄, 업종 3개 고르기, 이번 주 가장 눈에 띄는 발견 하나.
@@ -121,9 +123,15 @@ npm run serve                   # out/ 을 http://localhost:4173 에서 본다
 - `public/data/`가 이미 커밋되어 있으므로 키 없이 `npm install && npm run build`만으로도 화면을 만들 수 있습니다.
 - `npm run dev`: 개발 서버(http://localhost:3000).
 - `npm run data:refresh`: 새 측정 주가 나왔는지 `/runs`로 확인하고, 있으면 받아서 다시 만듭니다.
-- `npm run e2e`: 설치된 Chrome으로 홈 → 업종 3개 → 기준 → 체크 → 복사를 360px·1280px에서 눌러 보고, 화면 숫자를 JSON과 대조하고, `screenshots/`에 저장합니다.
+- `npm run e2e`: 설치된 Chrome으로 (배포본은 `E2E_BASE=https://seohyeons2.github.io/genrank-app npm run e2e`) 홈 → 업종 3개 → 기준 → 체크 → 복사를 360px·1280px에서 눌러 보고, 화면 숫자를 JSON과 대조하고, `screenshots/`에 저장합니다.
 - `SITE_URL`은 sitemap, robots, og:image의 절대 주소에 쓰입니다. 정하지 않으면 `http://localhost:3000`입니다.
 - `public/data/`가 없으면 `fixtures/`의 가짜 데이터를 쓰고 모든 화면 위에 "가짜 데이터로 보는 화면입니다"를 띄웁니다. 둘 다 없어도 빌드는 되고 "데이터 파일이 없습니다"를 보여 줍니다.
+
+## 배포
+
+- `main`에 push하면 `.github/workflows/pages.yml`이 `npm ci` → `npm run check:data` → `npm run build`(`BASE_PATH=/genrank-app`, `SITE_URL=https://seohyeons2.github.io/genrank-app`)를 돌리고 `out/`을 GitHub Pages에 올립니다.
+- 빌드는 저장소에 커밋된 `public/data/` JSON만 씁니다. 워크플로에는 API 키, 시크릿, 데이터 수집 단계가 없습니다. 데이터를 갱신하려면 로컬에서 `npm run data`와 `npm run check:data`를 돌리고 `public/data/`를 커밋합니다.
+- `BASE_PATH`를 주지 않으면(로컬 `npm run dev`, `npm run build`) 사이트는 루트(`/`)에서 돕니다.
 
 ## 폴더 구조
 
@@ -135,6 +143,7 @@ scripts/        수집·추출·생성·검사 (아래 표)
 public/data/    화면용 JSON (커밋함)
 fixtures/       계약과 같은 모양의 가짜 데이터 (화면 개발용)
 e2e/            정적 서버와 브라우저 흐름 점검
+.github/        GitHub Pages 배포 워크플로
 docs/           데이터 계약
 reports/        업종 후보 10개 비교 보고서와 수치
 verification/   사람이 읽듯 표시한 정답 라벨과 묶임 판정 표본

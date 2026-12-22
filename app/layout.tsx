@@ -1,3 +1,4 @@
+import { p } from '@/lib/paths';
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { SITE_URL } from '@/lib/data';
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   description:
     '상세페이지를 쓰기 전, AI 6곳이 이 업종 상품을 추천할 때 대는 이유(구매 기준)를 GenRank.com 측정 답변에서 모아 보고, 우리 상품이 실제로 충족하는 기준만으로 첫 문단 초안을 만듭니다.',
   robots: { index: true, follow: true },
-  openGraph: { images: [{ url: '/og/home.png', width: 1200, height: 630 }], locale: 'ko_KR', siteName: 'AI가 말하는 구매 기준' },
+  openGraph: { url: '/', images: [{ url: '/og/home.png', width: 1200, height: 630 }], locale: 'ko_KR', siteName: 'AI가 말하는 구매 기준', type: 'website' },
   twitter: { card: 'summary_large_image' },
 };
 
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="site-head">
           <div className="wrap">
-            <a href="/" className="site-name">
+            <a href={p("/")} className="site-name">
               AI가 말하는 구매 기준
             </a>
           </div>

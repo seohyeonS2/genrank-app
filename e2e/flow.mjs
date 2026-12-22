@@ -6,13 +6,15 @@ import { chromium } from 'playwright';
 import { serve } from './serve.mjs';
 
 const PORT = 4173;
-const BASE = `http://localhost:${PORT}`;
+// E2E_BASE를 주면 그 주소(배포본)를 점검하고, 없으면 out/을 로컬 서버로 띄운다.
+const REMOTE = process.env.E2E_BASE?.replace(/\/$/, '');
+const BASE = REMOTE || `http://localhost:${PORT}`;
 const DIR = existsSync('public/data/index.json') ? 'public/data' : 'fixtures';
 const index = JSON.parse(readFileSync(`${DIR}/index.json`, 'utf8'));
 const cats = index.categories.map((c) => JSON.parse(readFileSync(`${DIR}/${c.key}.json`, 'utf8')));
-console.log(`데이터: ${DIR}`);
+console.log(`데이터: ${DIR}, 대상: ${BASE}`);
 
-const server = await serve(PORT);
+const server = REMOTE ? null : await serve(PORT);
 const browser = await chromium.launch({ channel: 'chrome' });
 const log = (...a) => console.log('-', ...a);
 const problems = [];
@@ -28,7 +30,7 @@ function expectedWeek(c, cat) {
 
 async function run(name, viewport, isMobile) {
   const ctx = await browser.newContext({ viewport, isMobile, hasTouch: isMobile, deviceScaleFactor: 1, locale: 'ko-KR' });
-  await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE });
+  await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(BASE).origin });
   const page = await ctx.newPage();
   page.on('pageerror', (e) => problems.push(`${name} pageerror: ${e.message}`));
   page.on('response', (r) => r.status() >= 400 && problems.push(`${name} ${r.status()}: ${r.url()}`));
@@ -128,6 +130,6 @@ try {
   await run('mobile', { width: 360, height: 780 }, true);
 } finally {
   await browser.close();
-  server.close();
+  server?.close();
 }
 console.log(problems.length ? `문제 ${problems.length}개:\n${problems.join('\n')}` : '문제 없음');

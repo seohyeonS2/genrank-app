@@ -1,3 +1,4 @@
+import { p } from '@/lib/paths';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { criterionParams, loadCategory, modelName, pct } from '@/lib/data';
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: `/c/${key}/${criterion}/` },
-    openGraph: { title, description, type: 'article', images: [{ url: `/og/${key}--${criterion}.png`, width: 1200, height: 630 }] },
+    openGraph: { title, description, type: 'article', url: `/c/${key}/${criterion}/`, images: [{ url: `/og/${key}--${criterion}.png`, width: 1200, height: 630 }] },
   };
 }
 
@@ -44,7 +45,7 @@ export default async function CriterionPage({ params }: Props) {
     <>
       <FixtureBanner source={source} />
       <nav className="crumbs">
-        <a href="/">홈</a> › <a href={`/c/${cat.key}/`}>{cat.name}</a> › {c.name}
+        <a href={p("/")}>홈</a> › <a href={p(`/c/${cat.key}/`)}>{cat.name}</a> › {c.name}
       </nav>
       <h1>
         {cat.name} 구매 기준: {c.name}
@@ -113,7 +114,7 @@ export default async function CriterionPage({ params }: Props) {
       <h2>상세페이지에 쓸 때</h2>
       <p>우리 상품이 이 기준을 실제로 갖췄다면 이런 문장으로 시작할 수 있습니다. {'{ }'} 자리는 실제 사양으로 채우세요.</p>
       <p className="draft-out draft-text">{c.draft_sentence}</p>
-      <a className="more" href={`/c/${cat.key}/#draft`}>
+      <a className="more" href={p(`/c/${cat.key}/#draft`)}>
         {cat.name} 첫 문단 초안 만들기로 가기 →
       </a>
     </>

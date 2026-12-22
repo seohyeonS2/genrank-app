@@ -1,7 +1,10 @@
+import { p } from '@/lib/paths';
 import { loadCategory, loadIndex } from '@/lib/data';
 import { FixtureBanner, MissingData, WeekNotice, Disclaimer } from '@/components/Notices';
 import { EvidenceList } from '@/components/Evidence';
 import type { CategoryData, Finding } from '@/lib/types';
+
+export const metadata = { alternates: { canonical: '/' } };
 
 export default function Home() {
   const idx = loadIndex();
@@ -40,7 +43,7 @@ export default function Home() {
       <ul className="choose">
         {cats.map((c) => (
           <li key={c.key}>
-            <a href={`/c/${c.key}/`}>
+            <a href={p(`/c/${c.key}/`)}>
               <span className="choose-name">{c.name}</span>
               <span className="choose-meta">
                 질문 {c.questions}개에 대한 AI 답변 {c.answers}개 · 구매 기준 {c.criteria_count}개 · 빈 기준 후보 {c.gap_count}개
@@ -63,7 +66,7 @@ export default function Home() {
                 GenRank 카테고리 페이지
               </a>
             </p>
-            <a className="more" href={`/c/${top.cat.key}/`}>
+            <a className="more" href={p(`/c/${top.cat.key}/`)}>
               {top.cat.name} 기준 전체 보기
             </a>
           </div>

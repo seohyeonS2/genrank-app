@@ -1,3 +1,4 @@
+import { p } from '@/lib/paths';
 import type { Metadata } from 'next';
 import { categoryKeys, loadCategory, loadIndex, pct } from '@/lib/data';
 import { FixtureBanner, MissingData, WeekNotice, Disclaimer } from '@/components/Notices';
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${name}: AI가 추천할 때 대는 구매 기준`,
     description,
     alternates: { canonical: `/c/${key}/` },
-    openGraph: { title: `${name}: AI가 추천할 때 대는 구매 기준`, description, type: 'article', images: [{ url: `/og/${key}.png`, width: 1200, height: 630 }] },
+    openGraph: { title: `${name}: AI가 추천할 때 대는 구매 기준`, description, type: 'article', url: `/c/${key}/`, images: [{ url: `/og/${key}.png`, width: 1200, height: 630 }] },
   };
 }
 
@@ -46,7 +47,7 @@ export default async function CategoryPage({ params }: Props) {
     return (
       <>
         <nav className="crumbs">
-          <a href="/">홈</a> › {name}
+          <a href={p("/")}>홈</a> › {name}
         </nav>
         <h1>{name}: AI가 추천할 때 대는 구매 기준</h1>
         <MissingData what={name} />
@@ -69,7 +70,7 @@ export default async function CategoryPage({ params }: Props) {
     <>
       <FixtureBanner source={source} />
       <nav className="crumbs">
-        <a href="/">홈</a> › {cat.name}
+        <a href={p("/")}>홈</a> › {cat.name}
       </nav>
       <h1>{cat.name}: AI가 추천할 때 대는 구매 기준</h1>
       <p className="meta">
@@ -122,7 +123,7 @@ export default async function CategoryPage({ params }: Props) {
           {cat.criteria.map((c) => (
             <li key={c.id} className="crit" id={`k-${c.id}`}>
               <h3>
-                <a href={`/c/${cat.key}/${c.id}/`}>{c.name}</a>
+                <a href={p(`/c/${cat.key}/${c.id}/`)}>{c.name}</a>
                 {c.gap ? <span className="tag">빈 기준 후보</span> : null}
               </h3>
               <p className="muted small">{c.summary}</p>
@@ -134,7 +135,7 @@ export default async function CategoryPage({ params }: Props) {
                 <ByModelTable c={c} cat={cat} />
               </details>
               <EvidenceList list={c.evidence.slice(0, 1)} cat={cat} />
-              <a className="more" href={`/c/${cat.key}/${c.id}/`}>
+              <a className="more" href={p(`/c/${cat.key}/${c.id}/`)}>
                 {c.name} 근거·브랜드·가격 예시 보기 →
               </a>
             </li>
