@@ -164,9 +164,9 @@ async function run(name, viewport) {
     await page.getByRole('link', { name: '이 기준으로 문단 만들기' }).click();
     await page.waitForURL(`**/c/${cat.key}/`);
     await page.locator(`#k-${c3.id} input[type=checkbox]:checked`).waitFor();
-    await page.waitForTimeout(150);
-    if (!(await page.locator(`#k-${c3.id}`).evaluate((el) => el.getBoundingClientRect().top >= 0 && el.getBoundingClientRect().top < innerHeight)))
-      bad(`${cat.key}/${c3.id}: 체크한 기준이 화면에 안 보임`);
+    await page
+      .waitForFunction((id) => ((r) => r.top >= 0 && r.top < innerHeight)(document.getElementById(id).getBoundingClientRect()), `k-${c3.id}`, { timeout: 2000 })
+      .catch(() => bad(`${cat.key}/${c3.id}: 체크한 기준이 화면에 안 보임`));
     if (ci === 0) {
       await page.goto(`${BASE}/c/${cat.key}/${g.id}/`);
       await ready();

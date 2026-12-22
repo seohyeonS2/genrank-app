@@ -45,6 +45,7 @@ export function Workbench({
   const [opened, setOpened] = useState<string[]>([]);
   const [showRest, setShowRest] = useState(false);
   const [sheet, setSheet] = useState(false);
+  const [jump, setJump] = useState<string | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const focusAfterClose = useRef<string | null>(null);
 
@@ -57,9 +58,24 @@ export function Workbench({
     setLoaded(true);
     if (picked) {
       window.history.replaceState(null, '', window.location.pathname + window.location.search);
-      requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(`k-${picked}`)?.scrollIntoView({ block: 'start' })));
+      setJump(picked);
     }
   }, [categoryKey, rows]);
+
+  // 접혀 있던 줄이 체크되어 화면에 나온 뒤에 그 자리로 간다. 글꼴이 늦게 실려 밀려났으면 한 번 더 맞춘다
+  useEffect(() => {
+    const el = jump && document.getElementById(`k-${jump}`);
+    if (!el) return;
+    let live = true;
+    el.scrollIntoView({ block: 'start' });
+    document.fonts.ready.then(() => {
+      const top = el.getBoundingClientRect().top;
+      if (live && (top < 0 || top > window.innerHeight / 2)) el.scrollIntoView({ block: 'start' });
+    });
+    return () => {
+      live = false;
+    };
+  }, [jump]);
 
   useEffect(() => {
     if (!loaded) return;
