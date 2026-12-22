@@ -3,3 +3,7 @@
 node_modules/
 data/raw/
 .cache/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo

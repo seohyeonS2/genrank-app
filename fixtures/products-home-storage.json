@@ -1,0 +1,234 @@
+{
+  "key": "products-home-storage",
+  "name": "수납·정리",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-home-storage",
+  "week_start": "2026-12-21",
+  "previous_week": "2026-12-14",
+  "methodology_version": "7.2",
+  "answers_total": 48,
+  "models": [
+    {
+      "model_id": "claude",
+      "name": "Claude Haiku 5.5",
+      "answers": 8
+    },
+    {
+      "model_id": "gemini",
+      "name": "Gemini 3.5 Flash-Lite",
+      "answers": 8
+    },
+    {
+      "model_id": "gpt",
+      "name": "GPT-6 Luna",
+      "answers": 8
+    },
+    {
+      "model_id": "google-aio",
+      "name": "Google AI Overviews",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-ai-tab",
+      "name": "Naver AI Tab",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-briefing",
+      "name": "Naver AI Briefing",
+      "answers": 8
+    }
+  ],
+  "thresholds": {
+    "min_share": 0.2,
+    "max_tied_share": 0.5,
+    "note": "답변의 20% 이상에 나오고, 그중 브랜드와 같은 문장·항목에 묶인 답변이 절반 이하인 기준을 빈 기준 후보로 표시합니다."
+  },
+  "criteria": [
+    {
+      "id": "space",
+      "name": "공간 활용",
+      "summary": "좁은 틈과 자투리 공간을 쓰는지",
+      "answers": 30,
+      "share": 0.63,
+      "previous_answers": 30,
+      "tied_share": 0.66,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 5,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-ikea",
+          "name": "가짜브랜드 이캐아",
+          "answers": 12,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-ikea"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "gpt",
+          "question_slug": "fake-storage-small-room",
+          "question_text": "좁은 원룸 수납장 추천",
+          "sentence": "(가짜) 폭이 좁은 슬림형 수납장은 냉장고 옆 틈새에 들어갑니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-storage-small-room",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 폭 {폭}cm로 냉장고 옆이나 세탁기 옆 틈에 들어갑니다."
+    },
+    {
+      "id": "moisture",
+      "name": "습기·녹 방지",
+      "summary": "물기 있는 곳에서도 녹슬지 않는지",
+      "answers": 18,
+      "share": 0.38,
+      "previous_answers": 12,
+      "tied_share": 0.33,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [],
+      "evidence": [
+        {
+          "model_id": "naver-ai-tab",
+          "question_slug": "fake-storage-bathroom",
+          "question_text": "욕실 수납 선반 추천",
+          "sentence": "(가짜) 욕실에서는 녹이 슬지 않는 스테인리스나 플라스틱 소재를 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-storage-bathroom",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {소재}로 만들어 욕실처럼 물기 있는 곳에서도 녹이 슬지 않습니다."
+    },
+    {
+      "id": "load",
+      "name": "하중·처짐",
+      "summary": "무거운 물건을 올려도 휘지 않는지",
+      "answers": 14,
+      "share": 0.29,
+      "previous_answers": 15,
+      "tied_share": 0.43,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [],
+      "evidence": [
+        {
+          "model_id": "claude",
+          "question_slug": "fake-storage-small-room",
+          "question_text": "좁은 원룸 수납장 추천",
+          "sentence": "(가짜) 선반 한 칸이 버티는 하중을 꼭 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-storage-small-room",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "gpt",
+          "question_slug": "fake-storage-small-room",
+          "text": "(가짜) 3단 철제 선반은 3만~6만 원대가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-storage-small-room"
+        }
+      ],
+      "draft_sentence": "{상품명}은 선반 한 칸에 {하중}kg까지 올릴 수 있습니다."
+    }
+  ],
+  "findings": [
+    {
+      "title": "욕실 질문에서 \"녹\"을 말한 답변이 한 주 만에 12개에서 18개로 늘었습니다",
+      "body": "(가짜) 하지만 이 기준과 함께 이름이 나온 브랜드는 없었습니다.",
+      "evidence": []
+    }
+  ]
+}

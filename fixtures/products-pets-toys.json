@@ -1,0 +1,374 @@
+{
+  "key": "products-pets-toys",
+  "name": "반려동물 장난감",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-pets-toys",
+  "week_start": "2026-12-21",
+  "previous_week": "2026-12-14",
+  "methodology_version": "7.2",
+  "answers_total": 48,
+  "models": [
+    {
+      "model_id": "claude",
+      "name": "Claude Haiku 5.5",
+      "answers": 8
+    },
+    {
+      "model_id": "gemini",
+      "name": "Gemini 3.5 Flash-Lite",
+      "answers": 8
+    },
+    {
+      "model_id": "gpt",
+      "name": "GPT-6 Luna",
+      "answers": 8
+    },
+    {
+      "model_id": "google-aio",
+      "name": "Google AI Overviews",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-ai-tab",
+      "name": "Naver AI Tab",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-briefing",
+      "name": "Naver AI Briefing",
+      "answers": 8
+    }
+  ],
+  "thresholds": {
+    "min_share": 0.2,
+    "max_tied_share": 0.5,
+    "note": "답변의 20% 이상에 나오고, 그중 브랜드와 같은 문장·항목에 묶인 답변이 절반 이하인 기준을 빈 기준 후보로 표시합니다."
+  },
+  "criteria": [
+    {
+      "id": "durability",
+      "name": "내구성",
+      "summary": "물어뜯어도 오래 버티는지",
+      "answers": 34,
+      "share": 0.71,
+      "previous_answers": 31,
+      "tied_share": 0.71,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 5,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-kong",
+          "name": "가짜브랜드 콩콩",
+          "answers": 14,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-kong"
+        },
+        {
+          "slug": "fake-nylabone",
+          "name": "가짜브랜드 나일본",
+          "answers": 9,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-nylabone"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "gpt",
+          "question_slug": "fake-pet-toy-chewer",
+          "question_text": "이빨이 센 강아지용 장난감 추천",
+          "sentence": "(가짜) 씹는 힘이 강한 아이라면 천연 고무로 만든 두꺼운 장난감이 오래 버팁니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-chewer",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {소재}로 만들어 씹는 힘이 센 아이도 오래 쓸 수 있습니다."
+    },
+    {
+      "id": "swallow",
+      "name": "삼킴·파손 안전",
+      "summary": "조각이 떨어져 삼킬 위험이 없는지",
+      "answers": 29,
+      "share": 0.6,
+      "previous_answers": 22,
+      "tied_share": 0.31,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 5,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-kong",
+          "name": "가짜브랜드 콩콩",
+          "answers": 5,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-kong"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "claude",
+          "question_slug": "fake-pet-toy-chewer",
+          "question_text": "이빨이 센 강아지용 장난감 추천",
+          "sentence": "(가짜) 작은 부품이나 솜이 빠져나오는 제품은 삼킬 위험이 있어 피하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-chewer",
+          "source_url": null
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "question_slug": "fake-pet-toy-alone",
+          "question_text": "혼자 있는 시간이 긴 강아지 장난감",
+          "sentence": "(가짜) 혼자 노는 동안에는 뜯어져 조각이 나는 장난감을 주지 마세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-alone",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 한 덩어리로 만들어 조각이 떨어지지 않도록 했고, 아이 입 크기보다 큰 {크기} 사이즈입니다."
+    },
+    {
+      "id": "size",
+      "name": "크기·견종 맞춤",
+      "summary": "아이 체급과 입 크기에 맞는지",
+      "answers": 22,
+      "share": 0.46,
+      "previous_answers": 21,
+      "tied_share": 0.64,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-nylabone",
+          "name": "가짜브랜드 나일본",
+          "answers": 7,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-nylabone"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "gemini",
+          "question_slug": "fake-pet-toy-chewer",
+          "question_text": "이빨이 센 강아지용 장난감 추천",
+          "sentence": "(가짜) 반드시 견종과 몸무게에 맞는 사이즈를 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-chewer",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {체급} 아이에게 맞춘 크기로 나옵니다."
+    },
+    {
+      "id": "alone",
+      "name": "혼자 놀기·분리불안",
+      "summary": "보호자 외출 중 혼자 놀 수 있는지",
+      "answers": 15,
+      "share": 0.31,
+      "previous_answers": 16,
+      "tied_share": 0.4,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [],
+      "evidence": [
+        {
+          "model_id": "naver-briefing",
+          "question_slug": "fake-pet-toy-alone",
+          "question_text": "혼자 있는 시간이 긴 강아지 장난감",
+          "sentence": "(가짜) 간식을 넣는 장난감은 혼자 있는 시간의 스트레스를 줄여 줍니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-alone",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 간식을 넣어 두면 보호자가 없는 동안 혼자 놀 수 있습니다."
+    },
+    {
+      "id": "sound",
+      "name": "소리(삑삑이·소음)",
+      "summary": "소리가 나는지, 집 안에서 시끄럽지 않은지",
+      "answers": 11,
+      "share": 0.23,
+      "previous_answers": null,
+      "tied_share": 0.27,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 2,
+          "of": 8
+        }
+      ],
+      "brands": [],
+      "evidence": [
+        {
+          "model_id": "claude",
+          "question_slug": "fake-cat-toy-hunt",
+          "question_text": "실내 고양이 사냥놀이 장난감 추천",
+          "sentence": "(가짜) 아파트라면 소리가 크지 않은 장난감이 편합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-cat-toy-hunt",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {소리 특징}이라 집 안에서 쓰기 편합니다."
+    }
+  ],
+  "findings": [
+    {
+      "title": "\"삼킴·파손 안전\"은 답변 열에 여섯 꼴로 나오지만 이 기준과 함께 이름이 나온 브랜드는 하나뿐입니다",
+      "body": "(가짜) AI 6곳 모두 이 기준을 말했지만 대부분 일반 조언으로 쓰였습니다. 지난주보다 언급 답변이 22개에서 29개로 늘었습니다.",
+      "evidence": [
+        {
+          "model_id": "claude",
+          "question_slug": "fake-pet-toy-chewer",
+          "question_text": "이빨이 센 강아지용 장난감 추천",
+          "sentence": "(가짜) 작은 부품이나 솜이 빠져나오는 제품은 삼킬 위험이 있어 피하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-pet-toy-chewer",
+          "source_url": null
+        }
+      ]
+    }
+  ]
+}

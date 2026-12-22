@@ -1,0 +1,24 @@
+{
+  "name": "genrank-buying-criteria",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node e2e/flow.mjs",
+    "serve": "node e2e/serve.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "playwright": "^1.66.1",
+    "pretendard": "^1.3.9",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "key": "products-fashion-luggage",
+  "name": "캐리어",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-fashion-luggage",
+  "week_start": "2026-12-21",
+  "previous_week": "2026-12-14",
+  "methodology_version": "7.2",
+  "answers_total": 48,
+  "models": [
+    {
+      "model_id": "claude",
+      "name": "Claude Haiku 5.5",
+      "answers": 8
+    },
+    {
+      "model_id": "gemini",
+      "name": "Gemini 3.5 Flash-Lite",
+      "answers": 8
+    },
+    {
+      "model_id": "gpt",
+      "name": "GPT-6 Luna",
+      "answers": 8
+    },
+    {
+      "model_id": "google-aio",
+      "name": "Google AI Overviews",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-ai-tab",
+      "name": "Naver AI Tab",
+      "answers": 8
+    },
+    {
+      "model_id": "naver-briefing",
+      "name": "Naver AI Briefing",
+      "answers": 8
+    }
+  ],
+  "thresholds": {
+    "min_share": 0.2,
+    "max_tied_share": 0.5,
+    "note": "답변의 20% 이상에 나오고, 그중 브랜드와 같은 문장·항목에 묶인 답변이 절반 이하인 기준을 빈 기준 후보로 표시합니다."
+  },
+  "criteria": [
+    {
+      "id": "wheels",
+      "name": "바퀴·주행감",
+      "summary": "바퀴가 부드럽게 굴러가는지",
+      "answers": 38,
+      "share": 0.79,
+      "previous_answers": 36,
+      "tied_share": 0.79,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-samsonite",
+          "name": "가짜브랜드 샘소",
+          "answers": 15,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-samsonite"
+        },
+        {
+          "slug": "fake-rimowa",
+          "name": "가짜브랜드 리모",
+          "answers": 8,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-rimowa"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "gemini",
+          "question_slug": "fake-luggage-carry-on",
+          "question_text": "기내용 캐리어 추천",
+          "sentence": "(가짜) 360도 회전하는 더블 휠이 울퉁불퉁한 길에서도 부드럽습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-luggage-carry-on",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {바퀴 사양} 바퀴를 달아 공항 바닥에서 부드럽게 굴러갑니다."
+    },
+    {
+      "id": "organize",
+      "name": "내부 수납·오픈 방식",
+      "summary": "안쪽 칸 구성과 여는 방식",
+      "answers": 21,
+      "share": 0.44,
+      "previous_answers": 19,
+      "tied_share": 0.43,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "fake-samsonite",
+          "name": "가짜브랜드 샘소",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/fake-samsonite"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "naver-briefing",
+          "question_slug": "fake-luggage-family",
+          "question_text": "가족 여행용 대형 캐리어",
+          "sentence": "(가짜) 앞면이 열리는 캐리어는 짐을 다 펼치지 않아도 꺼낼 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-luggage-family",
+          "source_url": null
+        }
+      ],
+      "price_examples": [],
+      "draft_sentence": "{상품명}은 {오픈 방식}이라 짐을 다 펼치지 않고도 꺼낼 수 있습니다."
+    },
+    {
+      "id": "airline",
+      "name": "기내 반입·수하물 규정",
+      "summary": "항공사 기내 반입 크기에 맞는지",
+      "answers": 19,
+      "share": 0.4,
+      "previous_answers": 20,
+      "tied_share": 0.37,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "claude",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "gemini",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "gpt",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google-aio",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-ai-tab",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "naver-briefing",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [],
+      "evidence": [
+        {
+          "model_id": "claude",
+          "question_slug": "fake-luggage-carry-on",
+          "question_text": "기내용 캐리어 추천",
+          "sentence": "(가짜) 항공사마다 기내 반입 크기가 달라 바퀴를 포함한 총 길이를 확인해야 합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-luggage-carry-on",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "gpt",
+          "question_slug": "fake-luggage-carry-on",
+          "text": "(가짜) 20인치 기내용은 10만~30만 원대가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fake-luggage-carry-on"
+        }
+      ],
+      "draft_sentence": "{상품명}은 바퀴 포함 {규격}로 주요 항공사의 기내 반입 크기에 맞습니다."
+    }
+  ],
+  "findings": []
+}
