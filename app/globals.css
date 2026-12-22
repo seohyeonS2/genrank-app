@@ -104,8 +104,8 @@ p { margin: 0.5rem 0; }
 .field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .checks { border: 0; padding: 0; margin: 0 0 1.2rem; min-width: 0; }
 .checks legend { font-weight: 700; padding: 0; }
-.check { display: flex; gap: 0.7rem; align-items: center; min-height: 48px; padding: 0.4rem 0; border-bottom: 1px solid var(--rule); cursor: pointer; }
-.check input { width: 22px; height: 22px; flex: 0 0 auto; accent-color: var(--accent); margin: 0; }
+.check { display: flex; gap: 0.7rem; align-items: flex-start; min-height: 48px; padding: 0.4rem 0; border-bottom: 1px solid var(--rule); cursor: pointer; }
+.check input { width: 22px; height: 22px; flex: 0 0 auto; accent-color: var(--accent); margin: 0.3rem 0 0; }
 .check-name { font-weight: 600; }
 .check-meta { color: var(--muted); font-size: 0.9rem; }
 .draft-out { background: #fff; border: 1px solid var(--rule); padding: 1rem; }
@@ -132,3 +132,8 @@ mark.slot { background: var(--accent-soft); color: var(--accent); padding: 0 0.1
 details > summary { padding: 0.6rem 0; min-height: 44px; cursor: pointer; color: var(--accent); font-weight: 600; }
 .crit h3 a { display: inline-block; padding: 0.55rem 0; min-height: 44px; }
 .inline-list a { padding: 0.55rem 0; min-height: 44px; }
+.method-note { font-size: 0.82rem; color: var(--muted); }
+.jump-box { display: block; margin: 1rem 0; padding: 0.75rem 1rem; min-height: 48px; border: 1px solid var(--accent); border-radius: 4px; font-weight: 700; text-decoration: none; background: #fff; }
+.jump-box:hover { background: var(--accent-soft); }
+.jump-box small { display: block; font-weight: 400; color: var(--muted); font-size: 0.88rem; }
+.check-summary { display: block; color: var(--muted); font-size: 0.88rem; line-height: 1.5; }

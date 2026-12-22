@@ -3,6 +3,7 @@
 node_modules/
 data/raw/
 .cache/
+.scratch/
 .next/
 out/
 next-env.d.ts

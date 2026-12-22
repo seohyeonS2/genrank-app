@@ -1,0 +1,2031 @@
+{
+  "key": "products-fashion-luggage",
+  "name": "캐리어",
+  "genrank_url": "https://www.genrank.com/ko-kr/c/products-fashion-luggage",
+  "week_start": "2026-12-20",
+  "previous_week": "2026-12-13",
+  "methodology_version": "7.2",
+  "previous_methodology_version": "7.1",
+  "answers_total": 48,
+  "models": [
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "answers": 8
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "answers": 8
+    },
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "answers": 8
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "answers": 8
+    }
+  ],
+  "thresholds": {
+    "min_share": 0.2,
+    "max_tied_share": 0.5,
+    "note": "답변의 20% 이상에서 나오고, 그 기준을 말한 답변 가운데 특정 브랜드·제품 설명과 함께 나온 답변이 절반 이하인 기준을 빈 기준 후보로 표시합니다. 잘 팔린다는 뜻은 아닙니다."
+  },
+  "criteria": [
+    {
+      "id": "material",
+      "name": "쉘 소재(PC·알루미늄 등)",
+      "summary": "폴리카보네이트, 알루미늄, PP 같은 겉감 소재를 언급한 경우입니다.",
+      "answers": 42,
+      "share": 0.875,
+      "previous_answers": 41,
+      "tied_share": 0.881,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 8,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "리모와",
+          "name": "리모와",
+          "answers": 5,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80"
+        },
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "스위스밀리터리",
+          "name": "스위스밀리터리",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EC%9C%84%EC%8A%A4%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC"
+        },
+        {
+          "slug": "진스백",
+          "name": "진스백",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A7%84%EC%8A%A4%EB%B0%B1"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "…무게가 엄청나게 무거워지기 때문에, ① 튼튼한 내구성(소재), ② 부드러운 핸들링과 더블 휠, ③ 확장 기능 및 수납력, ④ 가벼운 자체 무게를 꼼꼼히 따져봐야 합니다.…",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "PC 바디에 알루미늄 프레임, 더블 TSA 잠금장치와 더블 휠을 갖췄고 공식몰 보증기간은 10년이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "10만 원대 이상 (브랜드·소재 중시)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "text": "가격대: 100만 원 ~ 300만 원 이상 (매우 고가)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "공식몰에서 69cm는 조회 당시 할인 가격이 약 48만 원대였어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        }
+      ],
+      "draft_sentence": "{상품명}의 겉감 소재는 {사양}입니다."
+    },
+    {
+      "id": "wheels",
+      "name": "바퀴·주행감",
+      "summary": "바퀴 수와 종류, 잘 굴러가는지를 언급한 경우입니다.",
+      "answers": 39,
+      "share": 0.813,
+      "previous_answers": 37,
+      "tied_share": 0.846,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 7,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "로우로우-r-트렁크",
+          "name": "로우로우 R 트렁크",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0-r-%ED%8A%B8%EB%A0%81%ED%81%AC"
+        },
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        },
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        },
+        {
+          "slug": "프레지던트-워크트립",
+          "name": "프레지던트 워크트립",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A0%88%EC%A7%80%EB%8D%98%ED%8A%B8-%EC%9B%8C%ED%81%AC%ED%8A%B8%EB%A6%BD"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "가성비 좋은 캐리어를 고를 때는 1) 10만 원 이하의 부담 없는 가격대(막 쓰기 좋은 제품)와 2) 15~20만 원대이면서 고급 부품(PC 소재, 저소음 바퀴 등)을 써서 오래 쓰는 제품 두 가지 방향으로 나눌…",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "text": "공식몰 가격은 739,000원이고 PC 바디, TSA 잠금장치, 더블 휠과 커버·슈즈 파우치 등을 갖춘 상위급 모델입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "text": "추천 포인트: 10만 원대 합리적인 가격에 진동 흡수력이 뛰어난 정품 히노모토 저소음 더블휠을 탑재해 가성비가 훌륭합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise"
+        }
+      ],
+      "draft_sentence": "{상품명}의 바퀴 구성은 {사양}입니다."
+    },
+    {
+      "id": "value",
+      "name": "가성비·가격 부담",
+      "summary": "가격 대비 품질, 저렴한 대안, 가격 부담을 언급한 경우입니다.",
+      "answers": 35,
+      "share": 0.729,
+      "previous_answers": 32,
+      "tied_share": 0.857,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 6,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "보튼-cl15",
+          "name": "보튼 (CL15)",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B3%B4%ED%8A%BC-cl15"
+        },
+        {
+          "slug": "브라이튼-셀본",
+          "name": "브라이튼 셀본",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC-%EC%85%80%EB%B3%B8"
+        },
+        {
+          "slug": "스위스밀리터리",
+          "name": "스위스밀리터리",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EC%9C%84%EC%8A%A4%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "하드 타입은 외부 충격에 강한 편이라 파손이 걱정되면 하드 케이스가 낫고, 소프트 타입은 가볍고 저렴한 경우가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "한 줄로 고르면: 할인 가격까지 따져 가성비를 원하면 PARA-LITE, 보증기간과 확장성을 더 중시하면 피칼리를 추천해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "리틀앤트 다기능 하드케이스: 최저가 26,900원이고, 최저가 23,800원인 실속형 모델도 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "메인스트림 & 가성비+내구성 균형형 (예산 20만 ~ 40만 원대)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "아메리칸투어리스터 PARA-LITE 66/24 · 약 7만~11만 원 · TSA 잠금장치, 360도 회전휠, 3.78kg. 브랜드 제품을 가성비 있게 사고 싶을 때 추천.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 판매가와 구성은 {사양}입니다."
+    },
+    {
+      "id": "durability",
+      "name": "내구성·튼튼함",
+      "summary": "오래 쓰는지, 쉽게 망가지거나 닳지 않는지를 언급한 경우입니다.",
+      "answers": 34,
+      "share": 0.708,
+      "previous_answers": 35,
+      "tied_share": 0.882,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 7,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "리모와",
+          "name": "리모와",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "스위스밀리터리",
+          "name": "스위스밀리터리",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EC%9C%84%EC%8A%A4%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC"
+        },
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        },
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "홑바퀴보다는 360도 회전하는 더블휠(쌍바퀴) 구조가 훨씬 잘 굴러가고 파손 위험이 적습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "항공사 취급 중 생긴 파손은 제조사 보증과 별도로 항공사에 문의해야 할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "여행용 PC 알루미늄 프레임 원터치 TSA 하드캐리어: 10만원대 초반의 합리적인 가격에 튼튼한 알루미늄 프레임과 편리한 원터치 TSA 락을 갖춘 것으로 소개됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "text": "가격대: 80만 원 ~ 150만 원대",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "스위스밀리터리 피칼리 24인치 · 약 12만~13만 원 · 폴리카보네이트 소재, 확장 기능. 정품 등록 시 최대 5년 품질보증이라 오래 쓸 제품을 찾을 때 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 쉘 두께와 마감은 {사양}입니다."
+    },
+    {
+      "id": "expand",
+      "name": "확장 기능",
+      "summary": "지퍼 확장으로 용량을 늘리는 기능을 언급한 경우입니다.",
+      "answers": 31,
+      "share": 0.646,
+      "previous_answers": 30,
+      "tied_share": 0.71,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "로든-브라이튼-캐리어-시리즈",
+          "name": "로든 (브라이튼 캐리어 시리즈)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EB%93%A0-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC-%EC%BA%90%EB%A6%AC%EC%96%B4-%EC%8B%9C%EB%A6%AC%EC%A6%88"
+        },
+        {
+          "slug": "로우로우",
+          "name": "로우로우",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0"
+        },
+        {
+          "slug": "롤리키드-20인치-캐리어",
+          "name": "롤리키드 20인치 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%A4%EB%A6%AC%ED%82%A4%EB%93%9C-20%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "리드볼트-몬딱",
+          "name": "리드볼트 몬딱",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%93%9C%EB%B3%BC%ED%8A%B8-%EB%AA%AC%EB%94%B1"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "확장 지퍼: 귀국 때 쇼핑한 짐이 늘어날 수 있다면 확장형을 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "주의할 점: 확장하면 폭이 23cm가 되어 기내 규격을 넘을 수 있으니, 기내 반입할 땐 확장하지 않는 게 좋아요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "브라이튼 브이 확장형: 49,900원에 확장형 설계가 적용되어 짐이 늘어나는 경우에 유용하다고 소개됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산이면 24인치(화물용) 캐리어 시장에서 내구성, 확장 기능, TSA 락, 그리고 A/S까지 만족스럽게 챙긴 준프리미엄급 가성비 모델을 구매하기에 가장 좋은 가격대입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "공식몰 가격은 75,000원이고 확장형입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        }
+      ],
+      "draft_sentence": "{상품명}의 확장 기능은 {사양}입니다."
+    },
+    {
+      "id": "frame",
+      "name": "프레임·지퍼 방식",
+      "summary": "프레임형과 지퍼형 중 어떻게 여닫는지를 언급한 경우입니다.",
+      "answers": 31,
+      "share": 0.646,
+      "previous_answers": 34,
+      "tied_share": 0.871,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "로우로우",
+          "name": "로우로우",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        },
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "리드볼트",
+          "name": "리드볼트",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%93%9C%EB%B3%BC%ED%8A%B8"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "확장 지퍼: 귀국 때 쇼핑한 짐이 늘어날 수 있다면 확장형을 고르세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성이 좋고 튼튼한 하드 캐리어를 고를 때는 소재(100% 폴리카보네이트 여부), 프레임 타입(지퍼형 vs 프레임/잠금쇠형), 그리고 바퀴와 AS의 안정성을 따져보는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "딱 하나만 고른다면 쌤소나이트 트루프레임, 예산을 아끼려면 프레지던트 워크트립부터 비교해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "text": "쌤소나이트 EVOA Z PC: 프레임 구조와 PC 소재, 사이즈 선택을 비교하고 싶은 분께 적합하다고 소개됩니다(가격 138,500원 표기).",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산으로 할인쿠폰이나 오픈마켓 행사를 잘 활용하면 쌤소나이트 계열의 24인치 정품을 안전하게 구매할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "기내용이 175만 원이며 평생 보증이 있지만, 외부 충격이나 항공사 취급 중 파손은 보증 대상이 아닐 수 있어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        }
+      ],
+      "draft_sentence": "{상품명}은 {사양} 방식으로 여닫습니다."
+    },
+    {
+      "id": "lock",
+      "name": "잠금장치·보안",
+      "summary": "TSA 잠금장치나 보안 기능을 언급한 경우입니다.",
+      "answers": 31,
+      "share": 0.646,
+      "previous_answers": 33,
+      "tied_share": 0.774,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 5,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "리드볼트-몬딱",
+          "name": "리드볼트 몬딱",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%93%9C%EB%B3%BC%ED%8A%B8-%EB%AA%AC%EB%94%B1"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        },
+        {
+          "slug": "프레이나",
+          "name": "프레이나",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A0%88%EC%9D%B4%EB%82%98"
+        },
+        {
+          "slug": "내셔널지오그래픽-아테네-캐리어",
+          "name": "내셔널지오그래픽 아테네 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%B4%EC%85%94%EB%84%90%EC%A7%80%EC%98%A4%EA%B7%B8%EB%9E%98%ED%94%BD-%EC%95%84%ED%85%8C%EB%84%A4-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "보안 검색대나 이동 중 노트북, 태블릿, 여권, 서류를 캐리어를 눕히지 않고 바로 꺼낼 수 있어 압도적으로 편리합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "PC 바디에 알루미늄 프레임, 더블 TSA 잠금장치와 더블 휠을 갖췄고 공식몰 보증기간은 10년이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "여행용 PC 알루미늄 프레임 원터치 TSA 하드캐리어: 10만원대 초반의 합리적인 가격에 튼튼한 알루미늄 프레임과 편리한 원터치 TSA 락을 갖춘 것으로 소개됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산이면 24인치(화물용) 캐리어 시장에서 내구성, 확장 기능, TSA 락, 그리고 A/S까지 만족스럽게 챙긴 준프리미엄급 가성비 모델을 구매하기에 가장 좋은 가격대입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "text": "공식몰 가격은 739,000원이고 PC 바디, TSA 잠금장치, 더블 휠과 커버·슈즈 파우치 등을 갖춘 상위급 모델입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 잠금장치는 {사양}입니다."
+    },
+    {
+      "id": "organize",
+      "name": "내부 수납·오픈 방식",
+      "summary": "내부 칸, 포켓, 여는 방향처럼 짐을 넣고 꺼내는 구조를 언급한 경우입니다.",
+      "answers": 31,
+      "share": 0.646,
+      "previous_answers": 29,
+      "tied_share": 0.806,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 8,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        },
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "로우로우",
+          "name": "로우로우",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0"
+        },
+        {
+          "slug": "코르딕스-론",
+          "name": "코르딕스 론",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A5%B4%EB%94%95%EC%8A%A4-%EB%A1%A0"
+        },
+        {
+          "slug": "투미",
+          "name": "투미",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%88%AC%EB%AF%B8"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "소재: 하드 PC/ABS는 가볍고 충격에 강하지만, 천 소재보다 수납 유연성이 떨어집니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "지퍼형: 가볍고 수납 공간을 조금 더 유연하게 쓸 수 있지만, 날카로운 것에 취약할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "컬러 선택지가 다양하고, 공식 제품 페이지 기준 히노모토 저소음 휠·TSA 잠금장치·숨은 포켓이 특징이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "4만~7만 원대의 합리적인 가격에 깔끔한 디자인, 튼튼한 360도 휠을 갖추고 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "text": "공식몰 기준 20인치 스탠다드는 29만 원, 프론트오픈형은 33만 원대예요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "브라이튼 엘론 24인치 · 가성비 중시, 전면 오픈형 선호 · 124,000원 · 전면 오픈형으로 편리함 제공",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 내부 구성과 여는 방식은 {사양}입니다."
+    },
+    {
+      "id": "weight",
+      "name": "무게·가벼움",
+      "summary": "제품 무게나 가벼움을 고르는 기준으로 언급한 경우입니다.",
+      "answers": 31,
+      "share": 0.646,
+      "previous_answers": 33,
+      "tied_share": 0.613,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "로우로우-r-트렁크",
+          "name": "로우로우 R 트렁크",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0-r-%ED%8A%B8%EB%A0%81%ED%81%AC"
+        },
+        {
+          "slug": "스위스밀리터리",
+          "name": "스위스밀리터리",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EC%9C%84%EC%8A%A4%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC"
+        },
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "루니토",
+          "name": "루니토",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EB%8B%88%ED%86%A0"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "기내 반입 규격은 항공사마다 다르니, 탈 항공사의 가로·세로·높이 제한과 무게 제한을 먼저 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "다만, 캐리어 자체의 무게가 너무 무거우면(예: 5kg 이상) 항공사 위탁 수하물 무게 제한(보통 23kg)에 걸리기 쉬우므로 자체 무게가 가벼운 모델을 고르는 것이 유리합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+          "sentence": "참고로 바퀴 소리는 보도블록·거친 아스팔트나 짐 무게에 따라 달라져서, 매장에서 살짝 굴려보고 비교하면 가장 확실해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "text": "가격대: 30만 원 ~ 70만 원대 (할인 적용 시 20만 원대 구매 가능)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "3~4만 원대의 압도적인 저렴한 가격을 자랑하는 초가성비 캐리어입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산으로 할인쿠폰이나 오픈마켓 행사를 잘 활용하면 쌤소나이트 계열의 24인치 정품을 안전하게 구매할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 무게는 {사양}입니다."
+    },
+    {
+      "id": "impact",
+      "name": "충격·스크래치",
+      "summary": "충격, 흠집, 찍힘에 어떻게 견디는지를 언급한 경우입니다.",
+      "answers": 28,
+      "share": 0.583,
+      "previous_answers": 22,
+      "tied_share": 0.679,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "스위스밀리터리",
+          "name": "스위스밀리터리",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%EC%9C%84%EC%8A%A4%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC"
+        },
+        {
+          "slug": "내셔널지오그래픽-아테네-캐리어",
+          "name": "내셔널지오그래픽 아테네 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%82%B4%EC%85%94%EB%84%90%EC%A7%80%EC%98%A4%EA%B7%B8%EB%9E%98%ED%94%BD-%EC%95%84%ED%85%8C%EB%84%A4-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "델시-시큐리테크-듄-28인치",
+          "name": "델시 시큐리테크 듄 28인치",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8D%B8%EC%8B%9C-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%85%8C%ED%81%AC-%EB%93%84-28%EC%9D%B8%EC%B9%98"
+        },
+        {
+          "slug": "레고트-legodt",
+          "name": "레고트 (Legodt)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EA%B3%A0%ED%8A%B8-legodt"
+        },
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "하드 타입은 외부 충격에 강한 편이라 파손이 걱정되면 하드 케이스가 낫고, 소프트 타입은 가볍고 저렴한 경우가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "28인치는 수하물로 부칠 때 거칠게 다뤄지므로 휘어지더라도 충격을 흡수하고 복원되는 100% 폴리카보네이트(PC) 소재나 튼튼한 PP(폴리프로필렌) 소재를 고르는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "요약: 가성비와 실용성은 EVOA Z, 가벼움과 충격 복원력은 PROXIS, 프레임과 고급 사양은 RIMOWA Hybrid.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "10만 원대 중후반 가격대로, 마감과 내구성이 튼튼하기로 유명합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "기내용이 175만 원이며 평생 보증이 있지만, 외부 충격이나 항공사 취급 중 파손은 보증 대상이 아닐 수 있어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만 원 초반대에 100% 폴리카보네이트(PC) 소재와 깔끔한 디자인을 찾는 분",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 표면 마감은 {사양}입니다."
+    },
+    {
+      "id": "service",
+      "name": "A/S·보증",
+      "summary": "수리, 부품 교체, 보증 기간을 언급한 경우입니다.",
+      "answers": 28,
+      "share": 0.583,
+      "previous_answers": 23,
+      "tied_share": 0.821,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 0,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 6,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "리모와",
+          "name": "리모와",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80"
+        },
+        {
+          "slug": "코르딕스",
+          "name": "코르딕스",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EB%A5%B4%EB%94%95%EC%8A%A4"
+        },
+        {
+          "slug": "리모와-하이브리드",
+          "name": "리모와 하이브리드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C"
+        },
+        {
+          "slug": "리에베-20인치-스탠다드",
+          "name": "리에베 20인치 스탠다드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EC%97%90%EB%B2%A0-20%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "해외 프리미엄 제품은 가격이 높지만 보증 조건도 함께 비교해 보세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "쌤소나이트의 기술력과 AS 인프라를 공유하면서도 가격은 10~20만 원대로 훨씬 저렴합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "한 줄로 고르면: 할인 가격까지 따져 가성비를 원하면 PARA-LITE, 보증기간과 확장성을 더 중시하면 피칼리를 추천해요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "text": "가격대: 30만 원 ~ 70만 원대 (할인 적용 시 20만 원대 구매 가능)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "공식몰 기준 현재 69,800원이고, 브랜드가 A/S를 강점으로 내세워서 가격과 사후관리의 균형이 괜찮아 보여요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산이면 24인치(화물용) 캐리어 시장에서 내구성, 확장 기능, TSA 락, 그리고 A/S까지 만족스럽게 챙긴 준프리미엄급 가성비 모델을 구매하기에 가장 좋은 가격대입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 A/S와 보증 조건은 {사양}입니다."
+    },
+    {
+      "id": "airline",
+      "name": "기내 반입·수하물 규정",
+      "summary": "항공사 기내 반입 치수, 위탁 수하물 무게 규정을 언급한 경우입니다.",
+      "answers": 27,
+      "share": 0.563,
+      "previous_answers": 33,
+      "tied_share": 0.481,
+      "gap": true,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 4,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "레븐-24인치-캐리어",
+          "name": "레븐 24인치 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EB%B8%90-24%EC%9D%B8%EC%B9%98-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "루니토",
+          "name": "루니토",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EB%8B%88%ED%86%A0"
+        },
+        {
+          "slug": "리드볼트-쿼디",
+          "name": "리드볼트 쿼디",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%93%9C%EB%B3%BC%ED%8A%B8-%EC%BF%BC%EB%94%94"
+        },
+        {
+          "slug": "리모와-에센셜-캐빈-essential-cabin",
+          "name": "리모와 에센셜 캐빈 (Essential Cabin)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80-%EC%97%90%EC%84%BC%EC%85%9C-%EC%BA%90%EB%B9%88-essential-cabin"
+        },
+        {
+          "slug": "리모와-하이브리드",
+          "name": "리모와 하이브리드",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "항공사 위탁 수하물 중량 제한(보통 23kg 내외)을 먼저 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "공항에서 수하물로 부칠 때 막 던져져도 마음이 아프지 않고, 가끔 여행 가는 분들에게 최적화된 제품들입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "위탁수하물로 자주 부친다면 소재뿐 아니라 바퀴·손잡이 수리와 국내 A/S가 가능한지도 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "리틀앤트 다기능 하드케이스: 최저가 26,900원이고, 최저가 23,800원인 실속형 모델도 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "초가성비 라인 (5만 원 ~ 10만 원 이하)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "기내용이 175만 원이며 평생 보증이 있지만, 외부 충격이나 항공사 취급 중 파손은 보증 대상이 아닐 수 있어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        }
+      ],
+      "draft_sentence": "{상품명}의 바퀴·손잡이를 포함한 외부 치수는 {사양}입니다. 기내 반입 기준은 항공사마다 다르니 탑승 전에 확인해 주세요."
+    },
+    {
+      "id": "design",
+      "name": "디자인·분위기",
+      "summary": "색상, 생김새, 인테리어와 어울리는지를 언급한 경우입니다.",
+      "answers": 26,
+      "share": 0.542,
+      "previous_answers": 22,
+      "tied_share": 0.962,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 8,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 5,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 6,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "리모와",
+          "name": "리모와",
+          "answers": 5,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%AA%A8%EC%99%80"
+        },
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 4,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        },
+        {
+          "slug": "샘소나이트",
+          "name": "샘소나이트",
+          "answers": 3,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%83%98%EC%86%8C%EB%82%98%EC%9D%B4%ED%8A%B8"
+        },
+        {
+          "slug": "로우로우",
+          "name": "로우로우",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0"
+        },
+        {
+          "slug": "델시-시큐리테크-듄-28인치",
+          "name": "델시 시큐리테크 듄 28인치",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8D%B8%EC%8B%9C-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%85%8C%ED%81%AC-%EB%93%84-28%EC%9D%B8%EC%B9%98"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "여행용 캐리어 브랜드는 가격대, 내구성, 디자인, 그리고 소비자의 선호도(가성비 vs 하이엔드)에 따라 순위와 평판이 다르게 형성됩니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "로우로우 FRAME — 디자인과 사용 편의성 중시",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "question_text": "10만원대 24인치 캐리어 추천해 줘",
+          "sentence": "중요하게 보는 요소 (유명 브랜드 A/S vs 디자인·가성비)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "text": "가격대: 100만 원 ~ 300만 원 이상 (매우 고가)",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만 원 초반대에 100% 폴리카보네이트(PC) 소재와 깔끔한 디자인을 찾는 분",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "타임리스 퓨어릭 24인치 · 디자인 및 PC 소재 선호 · 168,000원 · PC 소재를 사용하여 충격 흡수 특성 보유",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        }
+      ],
+      "draft_sentence": "{상품명}의 색상과 마감은 {사양}입니다."
+    },
+    {
+      "id": "noise",
+      "name": "바퀴 소음",
+      "summary": "끌 때 나는 소리, 저소음 바퀴를 언급한 경우입니다.",
+      "answers": 22,
+      "share": 0.458,
+      "previous_answers": 19,
+      "tied_share": 0.682,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 3,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "리에베-20인치-스탠다드",
+          "name": "리에베 20인치 스탠다드",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EC%97%90%EB%B2%A0-20%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C"
+        },
+        {
+          "slug": "프레지던트-워크트립",
+          "name": "프레지던트 워크트립",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A0%88%EC%A7%80%EB%8D%98%ED%8A%B8-%EC%9B%8C%ED%81%AC%ED%8A%B8%EB%A6%BD"
+        },
+        {
+          "slug": "프리퀀터-frequenter-리에베",
+          "name": "프리퀀터 (Frequenter) - 리에베",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A6%AC%ED%80%80%ED%84%B0-frequenter-%EB%A6%AC%EC%97%90%EB%B2%A0"
+        },
+        {
+          "slug": "레고트-legodt",
+          "name": "레고트 (Legodt)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EA%B3%A0%ED%8A%B8-legodt"
+        },
+        {
+          "slug": "로우로우",
+          "name": "로우로우",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성 기준으로 보면 100% 폴리카보네이트(PC) 소재, 알루미늄 프레임, 저소음 더블 휠, TSA 잠금장치를 갖춘 제품이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+          "sentence": "캐리어를 고를 때 '바퀴의 소음'과 '부드러운 주행감'은 여행의 질을 좌우하는 가장 중요한 요소입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "컬러 선택지가 다양하고, 공식 제품 페이지 기준 히노모토 저소음 휠·TSA 잠금장치·숨은 포켓이 특징이에요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "text": "가성비 좋은 캐리어를 고를 때는 1) 10만 원 이하의 부담 없는 가격대(막 쓰기 좋은 제품)와 2) 15~20만 원대이면서 고급 부품(PC 소재, 저소음 바퀴 등)을 써서 오래 쓰는 제품 두 가지 방향으로 나눌…",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko"
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "공식몰에서 69cm는 조회 당시 할인 가격이 약 48만 원대였어요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "text": "추천 포인트: 10만 원대 합리적인 가격에 진동 흡수력이 뛰어난 정품 히노모토 저소음 더블휠을 탑재해 가성비가 훌륭합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise"
+        }
+      ],
+      "draft_sentence": "{상품명}의 바퀴 종류는 {사양}입니다. 끌 때 나는 소리는 바닥 재질에 따라 다를 수 있습니다."
+    },
+    {
+      "id": "handle",
+      "name": "손잡이·핸들",
+      "summary": "트롤리 핸들과 손잡이의 단수, 흔들림을 언급한 경우입니다.",
+      "answers": 16,
+      "share": 0.333,
+      "previous_answers": 16,
+      "tied_share": 0.688,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 6,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 3,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 1,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 4,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "레고트-legodt",
+          "name": "레고트 (Legodt)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%EA%B3%A0%ED%8A%B8-legodt"
+        },
+        {
+          "slug": "로우로우-r-트렁크",
+          "name": "로우로우 R 트렁크",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0-r-%ED%8A%B8%EB%A0%81%ED%81%AC"
+        },
+        {
+          "slug": "루디크-루브르-미니-캐리어",
+          "name": "루디크 루브르 미니 캐리어",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A3%A8%EB%94%94%ED%81%AC-%EB%A3%A8%EB%B8%8C%EB%A5%B4-%EB%AF%B8%EB%8B%88-%EC%BA%90%EB%A6%AC%EC%96%B4"
+        },
+        {
+          "slug": "보튼-cl15-28인치",
+          "name": "보튼 - CL15 (28인치)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B3%B4%ED%8A%BC-cl15-28%EC%9D%B8%EC%B9%98"
+        },
+        {
+          "slug": "브라이튼",
+          "name": "브라이튼",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%BC"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "…무거워지기 때문에, ① 튼튼한 내구성(소재), ② 부드러운 핸들링과 더블 휠, ③ 확장 기능 및 수납력, ④ 가벼운 자체 무게를 꼼꼼히 따져봐야 합니다.…",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "question_slug": "carry-suitcases-frequent-flyers-ko",
+          "question_text": "출장이 잦은 사람에게 좋은 기내용 캐리어는?",
+          "sentence": "A/S 접근성: 출장 중 바퀴·핸들 파손이 생기면 수리망이 갖춰진 브랜드가 부담이 적습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/carry-suitcases-frequent-flyers-ko",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "10만원대 예산으로 할인쿠폰이나 오픈마켓 행사를 잘 활용하면 쌤소나이트 계열의 24인치 정품을 안전하게 구매할 수 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "검색된 판매가 기준으로 솔리오는 17만 9천 원, 타임리스는 13만 5천 원, 시그너스 포르테는 23만 4천 원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        }
+      ],
+      "draft_sentence": "{상품명}의 손잡이 구성은 {사양}입니다."
+    },
+    {
+      "id": "reviews",
+      "name": "후기·평점",
+      "summary": "구매 후기, 평점, 재구매를 판단 근거로 언급한 경우입니다.",
+      "answers": 16,
+      "share": 0.333,
+      "previous_answers": 15,
+      "tied_share": 0.813,
+      "gap": false,
+      "by_model": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "answers": 7,
+          "of": 8
+        },
+        {
+          "model_id": "openai/gpt-6-luna",
+          "answers": 0,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "answers": 0,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "answers": 2,
+          "of": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "answers": 0,
+          "of": 8
+        }
+      ],
+      "brands": [
+        {
+          "slug": "아이프라브",
+          "name": "아이프라브",
+          "answers": 2,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%ED%94%84%EB%9D%BC%EB%B8%8C"
+        },
+        {
+          "slug": "레투-retoo",
+          "name": "레투 (Retoo)",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A0%88%ED%88%AC-retoo"
+        },
+        {
+          "slug": "로우로우-r-트렁크",
+          "name": "로우로우 R 트렁크",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A1%9C%EC%9A%B0%EB%A1%9C%EC%9A%B0-r-%ED%8A%B8%EB%A0%81%ED%81%AC"
+        },
+        {
+          "slug": "리드볼트-쿼디",
+          "name": "리드볼트 쿼디",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%93%9C%EB%B3%BC%ED%8A%B8-%EC%BF%BC%EB%94%94"
+        },
+        {
+          "slug": "리틀앤트-다기능-하드케이스",
+          "name": "리틀앤트 다기능 하드케이스",
+          "answers": 1,
+          "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%ED%8B%80%EC%95%A4%ED%8A%B8-%EB%8B%A4%EA%B8%B0%EB%8A%A5-%ED%95%98%EB%93%9C%EC%BC%80%EC%9D%B4%EC%8A%A4"
+        }
+      ],
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "question_text": "프레임형 캐리어 잘 만드는 브랜드 추천해 줘",
+          "sentence": "위 자료는 블로그와 쇼핑 리뷰 기반이라, 최종 결정 전에 실사용 후기와 현재 가격을 한 번 더 확인하는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-general",
+          "question_text": "캐리어 브랜드 순위 알려줘",
+          "sentence": "일본의 가성비 및 기능성 캐리어 브랜드로, 확장 기능이나 스토퍼(바퀴 고정 장치) 등 디테일한 기능이 뛰어나 합리적인 소비를 지향하는 여행객들 사이에서 평이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-general",
+          "source_url": null
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-wheel-noise",
+          "question_text": "바퀴 조용하고 잘 굴러가는 캐리어 추천해 줘",
+          "sentence": "해외 리뷰 위주이고 한국 정식 판매 여부와 가격은 따로 확인이 필요합니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-wheel-noise",
+          "source_url": null
+        }
+      ],
+      "price_examples": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-transactional-size-capacity",
+          "text": "다나와 기획전 기준 39,900원으로 가장 저렴한 축에 듭니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-transactional-size-capacity"
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-zipper-frame",
+          "text": "10만 원대 중후반의 가격대에 100% 폴리카보네이트(PC) 바디 + 알루미늄 프레임 + TSA 락 + 더블휠 구성을 알차게 갖추고 있습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-zipper-frame"
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "text": "검색된 판매가 기준으로 솔리오는 17만 9천 원, 타임리스는 13만 5천 원, 시그너스 포르테는 23만 4천 원입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability"
+        }
+      ],
+      "draft_sentence": "{상품명}의 구매 후기와 평점은 {사양}입니다."
+    }
+  ],
+  "findings": [
+    {
+      "title": "‘기내 반입·수하물 규정’ — 답변 56%에 나오지만 특정 브랜드·제품과 함께 나온 답변은 48%",
+      "body": "이번 측정 주 48개 답변 가운데 27개가 이 기준을 말했습니다. 그중 13개만 같은 항목에서 브랜드나 제품을 함께 들었고, 나머지는 일반적인 고르는 법으로만 말했습니다.",
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "fashion-luggage-best-size-capacity",
+          "question_text": "장기 여행용 28인치 캐리어 추천해 줘",
+          "sentence": "항공사 위탁 수하물 중량 제한(보통 23kg 내외)을 먼저 확인하세요.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-size-capacity",
+          "source_url": null
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "공항에서 수하물로 부칠 때 막 던져져도 마음이 아프지 않고, 가끔 여행 가는 분들에게 최적화된 제품들입니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "title": "‘A/S·보증’ 언급은 AI마다 크게 다르다 — Gemini 3.5 Flash-Lite 8/8, Naver AI Tab 0/8",
+      "body": "같은 질문 8개에 대한 답변을 비교했습니다. 어떤 AI에서 상품이 추천되는지에 따라 상세페이지에서 먼저 보여 줄 기준이 달라질 수 있습니다.",
+      "evidence": [
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "question_slug": "fashion-luggage-best-material-durability",
+          "question_text": "내구성 좋고 튼튼한 하드 캐리어 추천해 줘",
+          "sentence": "내구성이 좋고 튼튼한 하드 캐리어를 고를 때는 소재(100% 폴리카보네이트 여부), 프레임 타입(지퍼형 vs 프레임/잠금쇠형), 그리고 바퀴와 AS의 안정성을 따져보는 것이 좋습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/fashion-luggage-best-material-durability",
+          "source_url": null
+        }
+      ]
+    },
+    {
+      "title": "‘충격·스크래치’ 언급 답변이 지난주 22개에서 이번 주 28개로 늘었다",
+      "body": "같은 질문 8개를 2026-12-13 주와 2026-12-20 주에 비교한 값입니다(지난주 답변 47개, 이번 주 48개). 한 주 차이라 일시적인 변화일 수 있습니다.",
+      "evidence": [
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "question_slug": "budget-friendly-suitcases-ko",
+          "question_text": "가성비 좋은 캐리어는?",
+          "sentence": "하드 타입은 외부 충격에 강한 편이라 파손이 걱정되면 하드 케이스가 낫고, 소프트 타입은 가볍고 저렴한 경우가 많습니다.",
+          "genrank_url": "https://www.genrank.com/ko-kr/q/budget-friendly-suitcases-ko",
+          "source_url": null
+        }
+      ]
+    }
+  ]
+}

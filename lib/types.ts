@@ -35,6 +35,8 @@ export type CategoryData = {
   week_start: string | null;
   previous_week: string | null;
   methodology_version: string | null;
+  /** 데이터 쪽이 추가한 값. 없으면 undefined */
+  previous_methodology_version?: string | null;
   answers_total: number;
   models: { model_id: string; name: string; answers: number }[];
   thresholds: { min_share: number; max_tied_share: number; note: string } | null;

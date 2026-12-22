@@ -10,7 +10,9 @@ type Props = { params: Promise<{ key: string; criterion: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return criterionParams();
+  const params = criterionParams();
+  // 데이터가 없을 때도 빌드가 되도록 자리 하나를 만든다. 이 자리는 "찾는 페이지가 없습니다"를 보여 준다.
+  return params.length > 0 ? params : [{ key: 'no-data', criterion: 'no-data' }];
 }
 
 function find(key: string, id: string) {

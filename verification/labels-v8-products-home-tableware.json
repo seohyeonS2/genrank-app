@@ -1,0 +1,135 @@
+{
+ "key": "products-home-tableware",
+ "dictionary_version": "v8",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "set_config",
+    "hygiene"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'내구성' 안의 '구성'(식기 사전엔 v2 수정이 빠져 있었음), '식기세척기' 안의 '세척'",
+   "auto_n": 10
+  },
+  {
+   "idx": 1,
+   "fp": [
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'실속 구성'은 용량 설명",
+   "auto_n": 8
+  },
+  {
+   "idx": 2,
+   "fp": [
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'내구성'",
+   "auto_n": 10
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "hygiene"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'식기세척기'",
+   "auto_n": 9
+  },
+  {
+   "idx": 4,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 8
+  },
+  {
+   "idx": 5,
+   "fp": [
+    "hygiene"
+   ],
+   "fn": [
+    "chip"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'깨졌을 때 낱개 추가 구매' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 6,
+   "fp": [],
+   "fn": [
+    "chip"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'깨졌을 때 같은 라인을 낱개로' 놓침",
+   "auto_n": 9
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [
+    "chip"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'깨질 걱정 없이', '파손에 강하며' 놓침",
+   "auto_n": 9
+  },
+  {
+   "idx": 8,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 4
+  },
+  {
+   "idx": 9,
+   "fp": [
+    "hygiene"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'식기세척기'",
+   "auto_n": 5
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "material"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'윤도자기'는 상호",
+   "auto_n": 7
+  },
+  {
+   "idx": 11,
+   "fp": [
+    "set_config"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'내구성'",
+   "auto_n": 7
+  }
+ ]
+}

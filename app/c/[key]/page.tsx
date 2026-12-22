@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { categoryKeys, loadCategory, loadIndex, pct } from '@/lib/data';
 import { FixtureBanner, MissingData, WeekNotice, Disclaimer } from '@/components/Notices';
 import { EvidenceList } from '@/components/Evidence';
-import { ByModelTable, CriterionFacts } from '@/components/CriterionFacts';
+import { ByModelTable, CriterionFacts, MethodNote } from '@/components/CriterionFacts';
 import { DraftBuilder } from '@/components/DraftBuilder';
 
 type Props = { params: Promise<{ key: string }> };
@@ -10,7 +10,9 @@ type Props = { params: Promise<{ key: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return categoryKeys().map((key) => ({ key }));
+  const keys = categoryKeys();
+  // 데이터 파일이 하나도 없어도 정적 내보내기가 되도록 자리 하나를 만든다("데이터 파일 없음" 화면).
+  return keys.length > 0 ? keys.map((key) => ({ key })) : [{ key: 'no-data' }];
 }
 
 function nameFor(key: string): string {
@@ -72,15 +74,17 @@ export default async function CategoryPage({ params }: Props) {
       <h1>{cat.name}: AI가 추천할 때 대는 구매 기준</h1>
       <p className="meta">
         측정 주 {cat.week_start ?? '알 수 없음'}
-        {cat.previous_week ? ` (지난주 ${cat.previous_week}와 비교)` : ''} · AI {cat.models.length}곳 답변 {cat.answers_total}개 · 출처:{' '}
+        {cat.previous_week ? ` (지난주 ${cat.previous_week}와 비교)` : ''}
+        <MethodNote cat={cat} /> · AI {cat.models.length}곳 답변 {cat.answers_total}개 · 출처:{' '}
         <a href={cat.genrank_url} target="_blank" rel="noopener">
           GenRank.com {cat.name} 카테고리
         </a>
       </p>
       <WeekNotice week={cat.week_start} />
       <Disclaimer gap />
-      <a className="jump" href="#draft">
-        바로 첫 문단 초안 만들기 ↓
+      <a className="jump-box" href="#draft">
+        초안 만들기로 가기 ↓
+        <small>기준 {cat.criteria.length}개 가운데 우리 상품이 충족하는 것만 체크하면 상세페이지 첫 문단이 나옵니다. 체크 목록에도 기준 설명이 함께 있습니다.</small>
       </a>
 
       <h2>이번 주 발견</h2>
@@ -105,6 +109,11 @@ export default async function CategoryPage({ params }: Props) {
           판정 기준: {cat.thresholds.note} (언급 {pct(cat.thresholds.min_share)} 이상, 브랜드와 묶인 답변 {pct(cat.thresholds.max_tied_share)}{' '}
           이하) 빈 기준이 잘 팔린다는 뜻은 아닙니다.
         </p>
+      ) : null}
+      {cat.criteria.length > 0 ? (
+        <a className="jump" href="#draft">
+          목록은 건너뛰고 초안 만들기로 가기 ↓
+        </a>
       ) : null}
       {cat.criteria.length === 0 ? (
         <p className="muted">이번 주 답변에서 찾은 구매 기준이 없습니다.</p>
@@ -146,6 +155,7 @@ export default async function CategoryPage({ params }: Props) {
         items={cat.criteria.map((c) => ({
           id: c.id,
           name: c.name,
+          summary: c.summary,
           draft_sentence: c.draft_sentence,
           gap: c.gap,
           shareText: pct(c.share),

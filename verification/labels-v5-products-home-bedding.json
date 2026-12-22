@@ -1,0 +1,132 @@
+{
+ "key": "products-home-bedding",
+ "dictionary_version": "v5",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "design",
+    "hotel"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'고급스럽고 비싼', '호텔 납품 이력'은 출처 설명",
+   "auto_n": 7
+  },
+  {
+   "idx": 1,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 9
+  },
+  {
+   "idx": 2,
+   "fp": [],
+   "fn": [
+    "care"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'관리가 다소 까다로울' 놓침",
+   "auto_n": 10
+  },
+  {
+   "idx": 3,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 8
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "design"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'호텔식 분위기'는 호텔 기준",
+   "auto_n": 8
+  },
+  {
+   "idx": 5,
+   "fp": [
+    "allergy"
+   ],
+   "fn": [
+    "cooling"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'고밀도 면'은 촉감용. '더위를 많이 타는' 놓침",
+   "auto_n": 6
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "allergy"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'고밀도 순면'",
+   "auto_n": 7
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "allergy",
+    "hotel"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'먼지없는', '호텔 수건'은 상품명",
+   "auto_n": 5
+  },
+  {
+   "idx": 9,
+   "fp": [
+    "filling"
+   ],
+   "fn": [
+    "touch"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'바스락' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 10,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  },
+  {
+   "idx": 11,
+   "fp": [
+    "allergy"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'고밀도 메모리폼'",
+   "auto_n": 4
+  }
+ ]
+}

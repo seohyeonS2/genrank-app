@@ -1,0 +1,131 @@
+{
+ "key": "products-pets-grooming",
+ "dictionary_version": "v7",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "airflow"
+   ],
+   "fn": [
+    "care",
+    "ease"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "흡입 '바람'. '물로 세척할 수', '무선 이발기가 편합니다' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 1,
+   "fp": [
+    "coat",
+    "airflow"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'부드러운 모질'은 결과, '건조'는 피부 상태",
+   "auto_n": 5
+  },
+  {
+   "idx": 2,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "skin"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'소리에 예민'",
+   "auto_n": 10
+  },
+  {
+   "idx": 4,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 5
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 3
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "ingredients"
+   ],
+   "fn": [
+    "cutting"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'천연 유분'. '깔끔하게 절삭' 놓침",
+   "auto_n": 7
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 8
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "ease"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'원터치 브러쉬'는 상품명",
+   "auto_n": 5
+  },
+  {
+   "idx": 9,
+   "fp": [
+    "durability"
+   ],
+   "fn": [
+    "care"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "충전 '오래 쓰고'. '세척 가능한 제품' 놓침",
+   "auto_n": 5
+  },
+  {
+   "idx": 10,
+   "fp": [],
+   "fn": [
+    "stress"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'적응할 수 있도록' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 11,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 3
+  }
+ ]
+}

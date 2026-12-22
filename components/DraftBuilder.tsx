@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { buildDraft, placeholders } from '@/lib/draft';
 
-type Item = { id: string; name: string; draft_sentence: string; gap: boolean; shareText: string };
+type Item = { id: string; name: string; summary: string; draft_sentence: string; gap: boolean; shareText: string };
 
 const storageKey = (key: string) => `genrank-criteria:draft:v1:${key}`;
 
@@ -130,6 +130,7 @@ export function DraftBuilder({ categoryKey, categoryName, items }: { categoryKey
                 · 답변 {it.shareText}
                 {it.gap ? ' · 빈 기준 후보' : ''}
               </span>
+              {it.summary ? <span className="check-summary">{it.summary}</span> : null}
             </span>
           </label>
         ))}

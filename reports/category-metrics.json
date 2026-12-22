@@ -1,0 +1,4575 @@
+{
+  "thresholds": {
+    "GAP_MIN_SHARE": 0.2,
+    "GAP_MAX_TIED": 0.5,
+    "GAP_MAX_TIED_STRICT": 0.3333333333333333
+  },
+  "metrics": [
+    {
+      "key": "products-home-cookware",
+      "name": "조리도구 및 베이킹용품",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 16,
+      "distinct_criteria_10pct": 15,
+      "gap_criteria": [
+        "care",
+        "grip",
+        "one_piece"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 6.44,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.479,
+      "safety_term_share": 0.042,
+      "brand_name_match_rate": 0.88,
+      "criteria": [
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 36,
+          "share": 0.75,
+          "tied_answers": 26,
+          "tied_share": 0.722,
+          "brands": 79,
+          "top_brands": [
+            "도루코:2",
+            "인블룸-7종-스탠드-세트:2",
+            "쉐프윈:2",
+            "한일스텐레스:2",
+            "all-clad-stainless-12-nonstick-fry-pan-2:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 8,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 6,
+            "GPT-6 Luna": 5,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 36,
+          "share": 0.75,
+          "tied_answers": 23,
+          "tied_share": 0.639,
+          "brands": 61,
+          "top_brands": [
+            "테팔-인덕션-티타늄-엑셀런스:2",
+            "도루코-퓨어-라이트-애쉬블루-ih:2",
+            "pn풍년-마레-카놀리-ih:2",
+            "즈윌링:2",
+            "쉐프윈:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 7
+          },
+          "examples": []
+        },
+        {
+          "id": "coating",
+          "name": "코팅·눌어붙음 방지",
+          "answers": 31,
+          "share": 0.646,
+          "tied_answers": 20,
+          "tied_share": 0.645,
+          "brands": 68,
+          "top_brands": [
+            "usa-팬:3",
+            "테팔-인덕션-티타늄-엑셀런스:2",
+            "테팔:2",
+            "빅토리아-victoria:2",
+            "차세르:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "heat_source",
+          "name": "열원 호환(인덕션 등)",
+          "answers": 25,
+          "share": 0.521,
+          "tied_answers": 19,
+          "tied_share": 0.76,
+          "brands": 60,
+          "top_brands": [
+            "테팔-인덕션-티타늄-엑셀런스:2",
+            "도루코-퓨어-라이트-애쉬블루-ih:2",
+            "pn풍년-마레-카놀리-ih:2",
+            "테팔-디네토-냄비-2종-세트-편수16-양수20:2",
+            "테팔:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "care",
+          "name": "세척·관리 편의",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 10,
+          "tied_share": 0.455,
+          "brands": 14,
+          "top_brands": [
+            "샤이프나이프:1",
+            "즈윌링:1",
+            "파쿠젠-304-스텐-냄비-세트:1",
+            "핀일로-통5중-304-클린스텐-인덕션-냄비-2종-세트-편수16-양수20:1",
+            "더하리-국산-플래티넘-실리콘-조리도구-세트:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 4,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 2,
+            "Claude Haiku 5.5": 3
+          },
+          "examples": [
+            {
+              "slug": "home-cookware-best-frying-pan-2",
+              "model": "Naver AI Tab",
+              "week": "2026-12-20",
+              "sentence": "식기세척기 사용이 가능하다고 안내돼 있어요.",
+              "brandless": true
+            },
+            {
+              "slug": "home-cookware-best-frying-pan-2",
+              "model": "Naver AI Briefing",
+              "week": "2026-12-20",
+              "sentence": "*   프라이팬 재질에 따라 사용법이 다르므로, 코팅팬은 편하지만 소모품의 성격이 있고, 스테인리스나 무쇠는 오래가지만 관리가 필요합니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "heat",
+          "name": "열전도·보온",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 16,
+          "tied_share": 0.727,
+          "brands": 39,
+          "top_brands": [
+            "쉐프윈:4",
+            "한일스텐레스:3",
+            "쿡에버-cook304-프리미엄-인덕션-통5중-스텐-냄비-4종-세트:2",
+            "알텐바흐:2",
+            "퀸센스:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 3,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "set_config",
+          "name": "세트 구성",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 14,
+          "tied_share": 0.636,
+          "brands": 37,
+          "top_brands": [
+            "르메이드-베이직-7종-홀더-세트:3",
+            "테팔-디네토-냄비-2종-세트-편수16-양수20:2",
+            "쿡에버-cook304-프리미엄-인덕션-통5중-스텐-냄비-4종-세트:2",
+            "트루쿡-실리콘-조리도구-세트-월넛-3종-국자-뒤집개-주걱:2",
+            "인블룸-7종-스탠드-세트:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 3,
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "weight",
+          "name": "무게·가벼움",
+          "answers": 21,
+          "share": 0.438,
+          "tied_answers": 16,
+          "tied_share": 0.762,
+          "brands": 20,
+          "top_brands": [
+            "즈윌링:3",
+            "pn풍년-마레-카놀리-ih:2",
+            "도루코-퓨어-라이트-애쉬블루-ih:1",
+            "셰프라인-cp-다이아몬드후라이팬-22cm:1",
+            "락앤락-인덕션-겸용-후라이팬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 2,
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 21,
+          "share": 0.438,
+          "tied_answers": 16,
+          "tied_share": 0.762,
+          "brands": 29,
+          "top_brands": [
+            "샤이프나이프:2",
+            "르메이드-베이직-7종-홀더-세트:2",
+            "실리팟-프리미엄-모던-키친툴-세트:2",
+            "노르딕웨어:2",
+            "키위-주방칼-브랜드:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 4,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 14,
+          "tied_share": 0.778,
+          "brands": 35,
+          "top_brands": [
+            "도루코-퓨어-라이트-ih:1",
+            "도루코-마이셰프-인덕션-팬:1",
+            "테팔-퓨전코어-엑설런스-퓨전-x9-팬:1",
+            "테팔-티타늄-1x-델피니:1",
+            "테팔-티타늄-2x-코팅-후라이팬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "grip",
+          "name": "손잡이·그립",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 9,
+          "tied_share": 0.5,
+          "brands": 17,
+          "top_brands": [
+            "global-kitchen-knife-brand:1",
+            "테팔:1",
+            "테팔-매직핸즈:1",
+            "쿠진아트:1",
+            "리빙스타:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 3,
+            "Claude Haiku 5.5": 2
+          },
+          "examples": [
+            {
+              "slug": "home-cookware-best-kitchen-knife",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "미끄럼 방지 손잡이와 다용도 날이 특징이에요.",
+              "brandless": true
+            },
+            {
+              "slug": "home-cookware-best-kitchen-knife",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- : 올스텐 일체형 구조와 가벼운 핸들링으로 요리 유튜버·셰프 추천 목록에 자주 오릅니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "one_piece",
+          "name": "일체형(틈새 없음)",
+          "answers": 10,
+          "share": 0.208,
+          "tied_answers": 4,
+          "tied_share": 0.4,
+          "brands": 5,
+          "top_brands": [
+            "global-kitchen-knife-brand:1",
+            "샤이프나이프:1",
+            "즈윌링:1",
+            "실리만-하모니-4종-세트:1",
+            "실리팟-프리미엄-모던-키친툴-세트:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 2
+          },
+          "examples": [
+            {
+              "slug": "home-cookware-best-kitchen-knife",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "손잡이까지 스테인리스인 일체형 디자인이에요.",
+              "brandless": true
+            },
+            {
+              "slug": "home-cookware-best-kitchen-knife",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- : 올스텐 일체형 구조와 가벼운 핸들링으로 요리 유튜버·셰프 추천 목록에 자주 오릅니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "heat_resist",
+          "name": "내열 온도",
+          "answers": 9,
+          "share": 0.188,
+          "tied_answers": 5,
+          "tied_share": 0.556,
+          "brands": 5,
+          "top_brands": [
+            "다이소:1",
+            "더하리-국산-플래티넘-실리콘-조리도구-세트:1",
+            "실리만-하모니-4종-세트:1",
+            "히어블-실리콘-조리도구-12종-세트:1",
+            "실리코마트:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 4,
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "safe_material",
+          "name": "안전한 소재(유해물질)",
+          "answers": 8,
+          "share": 0.167,
+          "tied_answers": 5,
+          "tied_share": 0.625,
+          "brands": 6,
+          "top_brands": [
+            "pn풍년-퓨어가르텐:1",
+            "인콕-국산-실리콘-조리도구-세트:1",
+            "더하리-국산-플래티넘-실리콘-조리도구-세트:1",
+            "쿠쿠-킨델:1",
+            "usa-팬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "Claude Haiku 5.5": 2,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "sharpness",
+          "name": "절삭력·날 유지",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 5,
+          "tied_share": 0.714,
+          "brands": 11,
+          "top_brands": [
+            "즈윌링:3",
+            "샤이프나이프:2",
+            "miyabi-kitchen-knife-brand:1",
+            "mac-kitchen-knife-brand:1",
+            "도루코-마이셰프:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 2,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 3,
+          "share": 0.063,
+          "tied_answers": 3,
+          "tied_share": 1,
+          "brands": 8,
+          "top_brands": [
+            "퀸센스:2",
+            "테팔-티타늄-1x-델피니:1",
+            "테팔-티타늄-2x-코팅-후라이팬:1",
+            "셰프라인-cp-다이아몬드후라이팬-22cm:1",
+            "키친아트-후라이팬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 1,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-fashion-luggage",
+      "name": "캐리어 및 여행가방",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 47,
+      "with_criteria_share": 0.979,
+      "distinct_criteria": 16,
+      "distinct_criteria_10pct": 16,
+      "gap_criteria": [
+        "organize",
+        "airline",
+        "noise",
+        "handle"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 10.02,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.646,
+      "safety_term_share": 0.021,
+      "brand_name_match_rate": 0.836,
+      "criteria": [
+        {
+          "id": "material",
+          "name": "쉘 소재(PC·알루미늄 등)",
+          "answers": 42,
+          "share": 0.875,
+          "tied_answers": 34,
+          "tied_share": 0.81,
+          "brands": 77,
+          "top_brands": [
+            "리모와:5",
+            "아이프라브:4",
+            "진스백:3",
+            "스위스밀리터리:3",
+            "투미:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 8,
+            "Naver AI Briefing": 8,
+            "Claude Haiku 5.5": 7,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "wheels",
+          "name": "바퀴·주행감",
+          "answers": 39,
+          "share": 0.813,
+          "tied_answers": 26,
+          "tied_share": 0.667,
+          "brands": 64,
+          "top_brands": [
+            "브라이튼:2",
+            "로우로우-r-트렁크:2",
+            "samsonite-omni-pc-series:2",
+            "아이프라브:2",
+            "프리퀀터-frequenter-리에베:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 8,
+            "GPT-6 Luna": 7,
+            "Naver AI Briefing": 7,
+            "Claude Haiku 5.5": 4,
+            "Naver AI Tab": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 36,
+          "share": 0.75,
+          "tied_answers": 26,
+          "tied_share": 0.722,
+          "brands": 62,
+          "top_brands": [
+            "리모와:4",
+            "스위스밀리터리:4",
+            "브라이튼:3",
+            "아이프라브:3",
+            "로우로우-r-트렁크:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 6,
+            "Naver AI Briefing": 7,
+            "Claude Haiku 5.5": 7,
+            "Naver AI Tab": 5,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 27,
+          "tied_share": 0.771,
+          "brands": 49,
+          "top_brands": [
+            "브라이튼:6",
+            "진스백:2",
+            "스위스밀리터리:2",
+            "보튼-cl15:2",
+            "쌤소나이트-evoa-z-pc:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 8,
+            "Gemini 3.5 Flash-Lite": 7,
+            "Google AI Overviews": 8,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 4,
+            "Naver AI Tab": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "weight",
+          "name": "무게·가벼움",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 18,
+          "tied_share": 0.514,
+          "brands": 30,
+          "top_brands": [
+            "스위스밀리터리:2",
+            "로우로우-r-트렁크:2",
+            "셀본:1",
+            "코레란:1",
+            "루니토:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 7,
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 4,
+            "GPT-6 Luna": 6
+          },
+          "examples": []
+        },
+        {
+          "id": "lock",
+          "name": "잠금장치·보안",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 18,
+          "tied_share": 0.563,
+          "brands": 33,
+          "top_brands": [
+            "리드볼트-몬딱:2",
+            "아이프라브:2",
+            "프레이나:2",
+            "비토:1",
+            "트레빌-m35-모닝톤:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 8,
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 3,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "expand",
+          "name": "확장 기능",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 17,
+          "tied_share": 0.531,
+          "brands": 36,
+          "top_brands": [
+            "로우로우:1",
+            "셀본:1",
+            "만다리나덕:1",
+            "리틀앤트-다기능-하드케이스:1",
+            "브라이튼-브이-확장형-캐리어:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 6,
+            "Claude Haiku 5.5": 5,
+            "GPT-6 Luna": 4,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "frame",
+          "name": "프레임·지퍼 방식",
+          "answers": 31,
+          "share": 0.646,
+          "tied_answers": 22,
+          "tied_share": 0.71,
+          "brands": 48,
+          "top_brands": [
+            "아이프라브:3",
+            "로우로우:2",
+            "리드볼트:2",
+            "리모와:2",
+            "프레이나:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 6,
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "organize",
+          "name": "내부 수납·오픈 방식",
+          "answers": 31,
+          "share": 0.646,
+          "tied_answers": 14,
+          "tied_share": 0.452,
+          "brands": 25,
+          "top_brands": [
+            "브라이튼:3",
+            "투미:2",
+            "만다리나덕:1",
+            "로우로우:1",
+            "셀본:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 8,
+            "Naver AI Briefing": 8,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 4
+          },
+          "examples": [
+            {
+              "slug": "budget-friendly-suitcases-ko",
+              "model": "Naver AI Tab",
+              "week": "2026-12-20",
+              "sentence": "TSA 잠금장치와 확장형 지퍼, 보조 포켓, 가방걸이가 있습니다.",
+              "brandless": true
+            },
+            {
+              "slug": "fashion-luggage-best-size-capacity",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "- 360도 듀얼 휠, TSA 인증 잠금장치도 갖췄습니다(80L의 넉넉한 수납, 4.4kg의 초경량 바디, 360° 듀얼 롤러 휠과 인체공학 손잡이, 그리고 TSA 인증 잠금장치).",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "airline",
+          "name": "기내 반입·수하물 규정",
+          "answers": 30,
+          "share": 0.625,
+          "tied_answers": 15,
+          "tied_share": 0.5,
+          "brands": 26,
+          "top_brands": [
+            "셀본:1",
+            "리틀앤트-다기능-하드케이스:1",
+            "스위스밀리터리:1",
+            "루니토:1",
+            "피믹-여행용-캐리어:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7,
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 4,
+            "Naver AI Briefing": 3
+          },
+          "examples": [
+            {
+              "slug": "fashion-luggage-best-general",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- 여행 기간 및 사이즈 (기내용 20인치, 수하물용 24~28인치)",
+              "brandless": true
+            },
+            {
+              "slug": "budget-friendly-suitcases-ko",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 28,
+          "share": 0.583,
+          "tied_answers": 15,
+          "tied_share": 0.536,
+          "brands": 24,
+          "top_brands": [
+            "코르딕스:3",
+            "리모와:3",
+            "아이프라브-초경량-벨루스:1",
+            "아메리칸-투어리스터-프론텍:1",
+            "아메리칸-투어리스터-제미나프로:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 7,
+            "Claude Haiku 5.5": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "impact",
+          "name": "충격·스크래치",
+          "answers": 28,
+          "share": 0.583,
+          "tied_answers": 15,
+          "tied_share": 0.536,
+          "brands": 29,
+          "top_brands": [
+            "스위스밀리터리:2",
+            "루니토:1",
+            "브라이튼-로든:1",
+            "브라이튼-본드-캐리어:1",
+            "델시-시큐리테크-듄-28인치:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Briefing": 6,
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 7,
+            "GPT-6 Luna": 2,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 26,
+          "share": 0.542,
+          "tied_answers": 20,
+          "tied_share": 0.769,
+          "brands": 35,
+          "top_brands": [
+            "리모와:5",
+            "브라이튼:4",
+            "로우로우:2",
+            "national-geographic-luggage-brand:1",
+            "만다리나덕:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 6,
+            "Naver AI Tab": 3,
+            "GPT-6 Luna": 2,
+            "Claude Haiku 5.5": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "noise",
+          "name": "바퀴 소음",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 11,
+          "tied_share": 0.5,
+          "brands": 24,
+          "top_brands": [
+            "프리퀀터-frequenter-리에베:2",
+            "리에베-20인치-스탠다드:2",
+            "프레지던트-워크트립:2",
+            "브라이튼:1",
+            "쌤소나이트-evoa-z-pc:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 6,
+            "Claude Haiku 5.5": 2,
+            "GPT-6 Luna": 3,
+            "Naver AI Briefing": 3,
+            "Naver AI Tab": 2
+          },
+          "examples": [
+            {
+              "slug": "fashion-luggage-best-general",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "최근에는 100% 폴리카보네이트(PC) 소재와 저소음 바퀴, 전면 오픈 기능 등을 갖춘 , , 등도 좋은 평가를 받고 있습니다.",
+              "brandless": true
+            },
+            {
+              "slug": "budget-friendly-suitcases-ko",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "가성비 좋은 캐리어를 고를 때는 1) 10만 원 이하의 부담 없는 가격대(막 쓰기 좋은 제품)와 2) 15~20만 원대이면서 고급 부품(PC 소재, 저소음 바퀴 등)을 써서 오래 쓰는 제품 두 가지 방향으로 나눌 수",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "handle",
+          "name": "손잡이·핸들",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 9,
+          "tied_share": 0.5,
+          "brands": 13,
+          "top_brands": [
+            "브라이튼:1",
+            "콜딘-64cm-여행용캐리어:1",
+            "루디크-루브르-미니-캐리어:1",
+            "브라이튼-로든:1",
+            "브라이튼-본드-캐리어:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 1,
+            "Google AI Overviews": 1
+          },
+          "examples": [
+            {
+              "slug": "budget-friendly-suitcases-ko",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "항공사 기내 반입은 ‘20인치’ 표기만 보지 말고 바퀴·손잡이를 포함한 외부 치수를 확인하세요.",
+              "brandless": true
+            },
+            {
+              "slug": "fashion-luggage-best-size-capacity",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "- 360도 듀얼 휠, TSA 인증 잠금장치도 갖췄습니다(80L의 넉넉한 수납, 4.4kg의 초경량 바디, 360° 듀얼 롤러 휠과 인체공학 손잡이, 그리고 TSA 인증 잠금장치).",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 10,
+          "tied_share": 0.625,
+          "brands": 28,
+          "top_brands": [
+            "아이프라브:2",
+            "브라이튼:1",
+            "리틀앤트-다기능-하드케이스:1",
+            "브라이튼-브이-확장형-캐리어:1",
+            "샤오미-캐리어-4세대-28인치:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 7,
+            "Claude Haiku 5.5": 7,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-pets-beds",
+      "name": "반려동물 하우스, 이동장 및 배변용품",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 17,
+      "distinct_criteria_10pct": 17,
+      "gap_criteria": [
+        "care"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 5.88,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.271,
+      "safety_term_share": 0.021,
+      "brand_name_match_rate": 0.982,
+      "criteria": [
+        {
+          "id": "size",
+          "name": "크기·체급 맞춤",
+          "answers": 29,
+          "share": 0.604,
+          "tied_answers": 16,
+          "tied_share": 0.552,
+          "brands": 45,
+          "top_brands": [
+            "eheyciga-메모리폼-함유-정형외과-l자-테두리-방석:2",
+            "보솜-대형-애견패드-160매:1",
+            "노마진-반려견-배변패드:1",
+            "요요쉬-브랜드:1",
+            "미스터추추-절약형-15g-400매:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 4,
+            "Gemini 3.5 Flash-Lite": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "ingredients",
+          "name": "무향·성분",
+          "answers": 28,
+          "share": 0.583,
+          "tied_answers": 20,
+          "tied_share": 0.714,
+          "brands": 42,
+          "top_brands": [
+            "무무-두부모래:2",
+            "무무-배변패드-베이직:1",
+            "정직한패드-이코노믹:1",
+            "탐사-실속형-대형:1",
+            "쉬바-sheba:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "stability",
+          "name": "미끄럼·흔들림 방지",
+          "answers": 26,
+          "share": 0.542,
+          "tied_answers": 15,
+          "tied_share": 0.577,
+          "brands": 41,
+          "top_brands": [
+            "요요쉬-반려견-배변패드:1",
+            "몽제-에어네트-펫-베드:1",
+            "펫앤마마-폼-방석:1",
+            "에어쉴-펫-배드:1",
+            "스윗픽-에그폼-쿠션-방석:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 4,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 4,
+            "Claude Haiku 5.5": 4,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 25,
+          "share": 0.521,
+          "tied_answers": 22,
+          "tied_share": 0.88,
+          "brands": 46,
+          "top_brands": [
+            "페츠모아-냄새잡는-요술배변패드-울트라-스탠다드:1",
+            "페츠모아-냄새잡는-요술배변패드-엣지-3초흡수:1",
+            "무무-배변패드-베이직:1",
+            "정직한패드-이코노믹:1",
+            "요요쉬-반려견-배변패드:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 8,
+            "Gemini 3.5 Flash-Lite": 7,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "GPT-6 Luna": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "odor",
+          "name": "냄새 잡기·탈취",
+          "answers": 21,
+          "share": 0.438,
+          "tied_answers": 14,
+          "tied_share": 0.667,
+          "brands": 31,
+          "top_brands": [
+            "페츠모아-냄새잡는-요술배변패드-울트라-스탠다드:1",
+            "페츠모아-냄새잡는-요술배변패드-엣지-3초흡수:1",
+            "포우리-퀵드라이-고흡수-패드:1",
+            "fresh-step-odor-shield:1",
+            "fresh-step-advanced-ever-fresh:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 19,
+          "share": 0.396,
+          "tied_answers": 16,
+          "tied_share": 0.842,
+          "brands": 36,
+          "top_brands": [
+            "딩동펫-제로-배변패드:2",
+            "노마진-반려견-배변패드:1",
+            "요요쉬-브랜드:1",
+            "뽀시래기-든든한-배변패드:1",
+            "쿠팡-탐사-실속형-배변패드:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "absorb",
+          "name": "흡수력",
+          "answers": 19,
+          "share": 0.396,
+          "tied_answers": 12,
+          "tied_share": 0.632,
+          "brands": 40,
+          "top_brands": [
+            "포포몽-발도장-제로-패드:2",
+            "페츠모아-냄새잡는-요술배변패드-울트라-스탠다드:1",
+            "페츠모아-냄새잡는-요술배변패드-엣지-3초흡수:1",
+            "무무-배변패드-베이직:1",
+            "정직한패드-이코노믹:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "dust",
+          "name": "먼지 날림",
+          "answers": 17,
+          "share": 0.354,
+          "tied_answers": 13,
+          "tied_share": 0.765,
+          "brands": 50,
+          "top_brands": [
+            "가또블랑코-먼지-없는-모래:2",
+            "냥쌤-일상모래-벤토나이트:2",
+            "페스룸-더스트프리-벤토나이트-모래-오리지널:2",
+            "무무-두부모래:2",
+            "두부혁명-먼지없는-고양이-두부모래-슬림입자-2-5kg-x-5개입:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "clumping",
+          "name": "응고력",
+          "answers": 17,
+          "share": 0.354,
+          "tied_answers": 12,
+          "tied_share": 0.706,
+          "brands": 27,
+          "top_brands": [
+            "에버크린-un:2",
+            "냥쌤-일상모래-벤토나이트:2",
+            "쉬바-sheba:1",
+            "아이고양-iggo:1",
+            "펫펠리아-두부-카사바:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "tracking",
+          "name": "사막화(모래 튐)",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 14,
+          "tied_share": 0.875,
+          "brands": 36,
+          "top_brands": [
+            "두부혁명-먼지없는-고양이-두부모래-슬림입자-2-5kg-x-5개입:2",
+            "두부혁명-참숯:1",
+            "세이오앙-벤토나이트:1",
+            "캐내디안-샌드:1",
+            "에버크린-un:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 2,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "joint",
+          "name": "관절·쿠션 지지",
+          "answers": 14,
+          "share": 0.292,
+          "tied_answers": 10,
+          "tied_share": 0.714,
+          "brands": 34,
+          "top_brands": [
+            "eheyciga-메모리폼-함유-정형외과-l자-테두리-방석:2",
+            "페츠모아-냄새잡는-요술배변패드-울트라-스탠다드:1",
+            "페츠모아-냄새잡는-요술배변패드-엣지-3초흡수:1",
+            "몽제-에어네트-펫-베드:1",
+            "옥희독희-꿀몬스-방석:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "Google AI Overviews": 4,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 2,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 11,
+          "share": 0.229,
+          "tied_answers": 9,
+          "tied_share": 0.818,
+          "brands": 27,
+          "top_brands": [
+            "무무-두부모래:1",
+            "아이캔더:1",
+            "어반포레스트:1",
+            "밀리옹:1",
+            "키루에-대형-캣타워-삼끈-직조:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 2,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Naver AI Briefing": 2,
+            "Google AI Overviews": 2,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "care",
+          "name": "세척·관리 편의",
+          "answers": 11,
+          "share": 0.229,
+          "tied_answers": 4,
+          "tied_share": 0.364,
+          "brands": 5,
+          "top_brands": [
+            "푸르미배변패드:1",
+            "아메리칸-솔루션-엣지-스카이블루-등:1",
+            "무무-두부모래:1",
+            "펫앤마마-폼-방석:1",
+            "에어쉴-펫-배드:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Briefing": 3,
+            "Google AI Overviews": 2,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": [
+            {
+              "slug": "cat-litters-odor-control-ko",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "두부모래(참숯·카본 배합) | 중상 | 가볍고 먼지가 거의 없으며, 소량씩 변기에 버릴 수 있어 처리가 편함 | 습기에 약해 장마철에 냄새가 올라오거나 떡짐 현상이 생길 수 있음 | 환기가 잘 되고 매일 자주 치워줄",
+              "brandless": true
+            },
+            {
+              "slug": "pets-beds-best-cat-litter-2",
+              "model": "Naver AI Briefing",
+              "week": "2026-12-20",
+              "sentence": "먼지가 적고 응고가 잘 되는 벤토나이트 모래를 찾으신다면, 다양한 제품들의 특징을 비교하여 고양이의 기호성과 집사의 관리 편의성에 맞는 제품을 선택하시는 것이 좋습니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "name": "발도장·샘 방지",
+          "answers": 9,
+          "share": 0.188,
+          "tied_answers": 8,
+          "tied_share": 0.889,
+          "brands": 16,
+          "top_brands": [
+            "딩동펫-제로-배변패드:2",
+            "포포몽-발도장-제로-패드:2",
+            "무무-배변패드-베이직:1",
+            "정직한패드-이코노믹:1",
+            "포우리-퀵드라이-고흡수-패드:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "ventilation",
+          "name": "통풍",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 2,
+          "tied_share": 0.286,
+          "brands": 3,
+          "top_brands": [
+            "밀리옹:1",
+            "딩동펫:1",
+            "스페이스캣:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 2,
+            "Google AI Overviews": 2,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "carry",
+          "name": "이동 편의(멜빵·착용)",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 5,
+          "tied_share": 0.714,
+          "brands": 17,
+          "top_brands": [
+            "밀리옹:2",
+            "아이캔더:1",
+            "로실리:1",
+            "핏펫:1",
+            "어반포레스트:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 2,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "flush",
+          "name": "변기 배출",
+          "answers": 6,
+          "share": 0.125,
+          "tied_answers": 1,
+          "tied_share": 0.167,
+          "brands": 1,
+          "top_brands": [
+            "블루펫-두부모래-가는입자-18kg:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 1,
+            "Google AI Overviews": 2,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-home-storage",
+      "name": "수납 및 정리용품",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 14,
+      "distinct_criteria_10pct": 14,
+      "gap_criteria": [
+        "load",
+        "moisture",
+        "mobility",
+        "access"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 6.83,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.458,
+      "safety_term_share": 0,
+      "brand_name_match_rate": 0.98,
+      "criteria": [
+        {
+          "id": "size_fit",
+          "name": "치수 맞춤",
+          "answers": 41,
+          "share": 0.854,
+          "tied_answers": 26,
+          "tied_share": 0.634,
+          "brands": 73,
+          "top_brands": [
+            "이케아:4",
+            "다이소:3",
+            "스피드랙:2",
+            "잉글랜더-아이엠-250-냉장고-옆-틈새-다용도-수납장:1",
+            "에어라벨-초슬림-높이조절-슈즈렉:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 8,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 6
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 33,
+          "share": 0.688,
+          "tied_answers": 26,
+          "tied_share": 0.788,
+          "brands": 63,
+          "top_brands": [
+            "다이소:9",
+            "이케아:5",
+            "코멧:2",
+            "아이리스:2",
+            "일상포인트-틈새-신발장-정리대:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 3,
+            "GPT-6 Luna": 4,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "space",
+          "name": "공간 활용",
+          "answers": 30,
+          "share": 0.625,
+          "tied_answers": 22,
+          "tied_share": 0.733,
+          "brands": 47,
+          "top_brands": [
+            "이케아:4",
+            "다이소:3",
+            "잉글랜더-아이엠-250-냉장고-옆-틈새-다용도-수납장:1",
+            "에어라벨-초슬림-높이조절-슈즈렉:1",
+            "일상포인트-틈새-신발장-정리대:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 6
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 26,
+          "share": 0.542,
+          "tied_answers": 21,
+          "tied_share": 0.808,
+          "brands": 42,
+          "top_brands": [
+            "아이리스:4",
+            "코멕스:4",
+            "다이소:3",
+            "창신리빙:3",
+            "올지-무타공-sus304-스테인리스-욕실선반:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 6,
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "visible",
+          "name": "투명·내용물 확인",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 16,
+          "tied_share": 0.667,
+          "brands": 27,
+          "top_brands": [
+            "무인양품:4",
+            "다이소:3",
+            "이케아:2",
+            "아이리스:2",
+            "코멕스:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "stack",
+          "name": "쌓기·모듈 조합",
+          "answers": 23,
+          "share": 0.479,
+          "tied_answers": 14,
+          "tied_share": 0.609,
+          "brands": 32,
+          "top_brands": [
+            "무인양품:3",
+            "창신리빙:2",
+            "코멕스:2",
+            "ikea-sopprot-서랍형-수납함:1",
+            "아이리스-코리아-2단-수납장:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 3,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 15,
+          "tied_share": 0.682,
+          "brands": 30,
+          "top_brands": [
+            "아이리스:2",
+            "이케아:2",
+            "무인양품:2",
+            "에어라벨-초슬림-높이조절-슈즈렉:1",
+            "아이리스-코리아-2단-수납장:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 1,
+            "Gemini 3.5 Flash-Lite": 7,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "install",
+          "name": "설치·조립 방식",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 18,
+          "tied_share": 0.818,
+          "brands": 59,
+          "top_brands": [
+            "올지-무타공-sus304-스테인리스-욕실선반:2",
+            "스피드랙:2",
+            "코멧-무볼트-철재-선반:2",
+            "울트라랙:2",
+            "코멧:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Claude Haiku 5.5": 4,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "adjust",
+          "name": "높이·칸 조절",
+          "answers": 22,
+          "share": 0.458,
+          "tied_answers": 15,
+          "tied_share": 0.682,
+          "brands": 32,
+          "top_brands": [
+            "이케아:3",
+            "다이소:3",
+            "에어라벨-초슬림-높이조절-슈즈렉:1",
+            "구공가게-철제-5단-수납장:1",
+            "위시썬-아크릴-투명-서랍-정리함:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Naver AI Tab": 5,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Google AI Overviews": 4,
+            "Naver AI Briefing": 2,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "load",
+          "name": "하중·처짐",
+          "answers": 19,
+          "share": 0.396,
+          "tied_answers": 9,
+          "tied_share": 0.474,
+          "brands": 26,
+          "top_brands": [
+            "창신리빙:2",
+            "이지온-ef-시리즈:1",
+            "zuge:1",
+            "fodoss-접이식-행거:1",
+            "리빙스타-기본형-행거:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 5,
+            "Claude Haiku 5.5": 3,
+            "Naver AI Briefing": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 3,
+            "Naver AI Tab": 2
+          },
+          "examples": [
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- 특징: 플라스틱보다 하중을 잘 버티는 철제 프레임으로 제작되어 튼튼합니다.",
+              "brandless": true
+            },
+            {
+              "slug": "home-storage-best-bathroom-storage",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "다만 무거운 물건을 올리면 떨어질 수 있으니 가벼운 샴푸·비누 정도에 적합합니다(일반적인 주의사항이며, 제품별 하중은 상세페이지에서 확인하세요).",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "moisture",
+          "name": "습기·녹 방지",
+          "answers": 17,
+          "share": 0.354,
+          "tied_answers": 7,
+          "tied_share": 0.412,
+          "brands": 10,
+          "top_brands": [
+            "올지-무타공-sus304-스테인리스-욕실선반:2",
+            "보노하우스:1",
+            "로렌드-초강력-흡착식-무타공-욕실선반:1",
+            "ikea-스쿠브-skubb-수납함-6종:1",
+            "ikea-kuggis-쿠기스-수납함-뚜껑:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 1
+          },
+          "examples": [
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "주방·욕실처럼 습한 곳",
+              "brandless": true
+            },
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "바퀴가 달려 있어 청소하거나 물건을 꺼낼 때 쉽게 당겨 쓸 수 있으며, 플라스틱 소재는 물기에 강해 습한 공간에 적합합니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "mobility",
+          "name": "바퀴·이동",
+          "answers": 17,
+          "share": 0.354,
+          "tied_answers": 8,
+          "tied_share": 0.471,
+          "brands": 29,
+          "top_brands": [
+            "fodoss-접이식-행거:2",
+            "퍼니브라운:1",
+            "잔비오:1",
+            "코멧:1",
+            "뷰리어스:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 2
+          },
+          "examples": [
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "이사가 잦거나 설치가 부담될 때 (이동식·폴딩형)",
+              "brandless": true
+            },
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "바퀴가 달려 있어 청소하거나 물건을 꺼낼 때 쉽게 당겨 쓸 수 있으며, 플라스틱 소재는 물기에 강해 습한 공간에 적합합니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 9,
+          "tied_share": 0.563,
+          "brands": 20,
+          "top_brands": [
+            "청년리빙-슬림-틈새-선반-이동식-트롤리-4단:1",
+            "로렌드-초강력-흡착식-무타공-욕실선반:1",
+            "올지-무타공-sus304-스테인리스-욕실선반:1",
+            "스파이더락-강력-접착-코너-선반:1",
+            "스파이더락-알루미늄-코너-선반-2개입:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 2,
+            "Claude Haiku 5.5": 6,
+            "Google AI Overviews": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "access",
+          "name": "꺼내기 편함",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 6,
+          "tied_share": 0.375,
+          "brands": 11,
+          "top_brands": [
+            "퍼니브라운:1",
+            "잔비오:1",
+            "청년리빙-슬림-틈새-선반-이동식-트롤리-4단:1",
+            "ikea-sopprot-서랍형-수납함:1",
+            "조이-슬라이딩-틈새수납장-냉장고-틈새장-인출식-수납장-160x615x624-200x715x624-820-2-화이트:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 4
+          },
+          "examples": [
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "냉장고 옆·가구 사이 틈새 (키 큰 슬라이딩형)",
+              "brandless": true
+            },
+            {
+              "slug": "home-storage-best-gap-storage",
+              "model": "Naver AI Briefing",
+              "week": "2026-12-20",
+              "sentence": "| 10 \\~ 15cm | 자투리 공간 회수, 보조 수납 | 자주 꺼내는 소형 물건 중심, 팬트리 대체 불가 |",
+              "brandless": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "products-home-lighting",
+      "name": "조명",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 47,
+      "with_criteria_share": 0.979,
+      "distinct_criteria": 13,
+      "distinct_criteria_10pct": 12,
+      "gap_criteria": [
+        "light_spread"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 6.38,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.667,
+      "safety_term_share": 0.063,
+      "brand_name_match_rate": 0.932,
+      "criteria": [
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 39,
+          "share": 0.813,
+          "tied_answers": 31,
+          "tied_share": 0.795,
+          "brands": 71,
+          "top_brands": [
+            "마켓비:4",
+            "스피아노:3",
+            "루이스폴센:3",
+            "파도:2",
+            "이케아:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "brightness",
+          "name": "밝기·평수",
+          "answers": 37,
+          "share": 0.771,
+          "tied_answers": 24,
+          "tied_share": 0.649,
+          "brands": 57,
+          "top_brands": [
+            "키스미스-듀얼-led-와이드:2",
+            "필립스-다윈:2",
+            "인비오-light-duo:2",
+            "멜리빙-라이트-심플-조명-60w:1",
+            "멜리빙-에어-거실4등:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 8,
+            "Naver AI Briefing": 7
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 36,
+          "share": 0.75,
+          "tied_answers": 34,
+          "tied_share": 0.944,
+          "brands": 80,
+          "top_brands": [
+            "마켓비:3",
+            "솜솜스퀘어-3색-led-원형-스탠드:2",
+            "이케아:2",
+            "홈플래닛-led-안티-블루라이트-스탠드:2",
+            "장수램프-led-t5-간접조명:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Briefing": 5,
+            "Naver AI Tab": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "color_temp",
+          "name": "색온도",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 23,
+          "tied_share": 0.657,
+          "brands": 48,
+          "top_brands": [
+            "원하-led-슬림-시스템-방등:1",
+            "케이시조명-60w-직사각-천장등:1",
+            "멜리빙-라이트-심플-조명-60w:1",
+            "멜리빙-에어-거실4등:1",
+            "오스람-led-거실등-180w:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 7
+          },
+          "examples": []
+        },
+        {
+          "id": "dimming",
+          "name": "밝기·색 조절",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 22,
+          "tied_share": 0.688,
+          "brands": 43,
+          "top_brands": [
+            "yopence-물결-무선-무드등:2",
+            "키스미스-듀얼-led-와이드:2",
+            "필립스-다윈:2",
+            "인비오-light-duo:2",
+            "멜리빙-라이트-심플-조명-60w:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 8,
+            "Naver AI Briefing": 6
+          },
+          "examples": []
+        },
+        {
+          "id": "eye",
+          "name": "눈 보호(깜빡임·눈부심)",
+          "answers": 28,
+          "share": 0.583,
+          "tied_answers": 21,
+          "tied_share": 0.75,
+          "brands": 58,
+          "top_brands": [
+            "홈플래닛-led-안티-블루라이트-스탠드:2",
+            "필립스-다윈:2",
+            "인비오-light-duo:2",
+            "케이시조명-60w-직사각-천장등:1",
+            "오스람-led-거실등-180w:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 6,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "install",
+          "name": "설치·전원 방식",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 15,
+          "tied_share": 0.625,
+          "brands": 19,
+          "top_brands": [
+            "lutron-caséta-2:2",
+            "umimile-무선-충전식-수유등:1",
+            "홈플래닛-충전식-리모컨-세트:1",
+            "렉슨-미나-lexon-mina-m-l:1",
+            "무선-온둘라-led-단스탠드-무드등:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 4,
+            "Naver AI Briefing": 3,
+            "Google AI Overviews": 6,
+            "Claude Haiku 5.5": 3,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "smart",
+          "name": "스마트·리모컨 제어",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 19,
+          "tied_share": 0.792,
+          "brands": 46,
+          "top_brands": [
+            "필립스-휴:5",
+            "anystar-실리콘-오리-무드등:2",
+            "lutron-caséta-2:2",
+            "공간조명:1",
+            "비츠조명:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "light_spread",
+          "name": "빛 퍼짐·그림자",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 12,
+          "tied_share": 0.5,
+          "brands": 19,
+          "top_brands": [
+            "필립스-쉬폰-펜던트-조명:1",
+            "필립스-피아노-펜던트-조명:1",
+            "허먼밀러-herman-miller-버블-램프-saucer-bubble-pendant:1",
+            "플랫포인트-카토-펜던트:1",
+            "paperstar-펜던트등:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 2,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 3
+          },
+          "examples": [
+            {
+              "slug": "home-lighting-best-ceiling-light",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "* 특징: 벽 스위치뿐만 아니라 리모컨으로 밝기 조절(디밍)과 빛 색상(주광색 하얀빛 ↔ 주백색/전구색 은은한 노란빛)을 바꿀 수 있는 제품입니다.",
+              "brandless": true
+            },
+            {
+              "slug": "home-lighting-best-ceiling-light",
+              "model": "Naver AI Briefing",
+              "week": "2026-12-20",
+              "sentence": "| 스탠딩 조명 | 간접 조명으로 눈부심이 덜하며, 저녁 휴식용으로 따뜻한 전구색이 적합함 | 천장 조명 외에 공간에 포근한 분위기를 더하고 싶은 분 |",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 12,
+          "share": 0.25,
+          "tied_answers": 7,
+          "tied_share": 0.583,
+          "brands": 13,
+          "top_brands": [
+            "파파-코르셋-2등-팬던트조명:1",
+            "런던라이팅-오스람칩-led-뫼비우스-600-인테리어-펜던트-조명:1",
+            "홈플래닛-led-안티-블루라이트-스탠드:1",
+            "장수램프-t5-1200mm-전구색:1",
+            "장수램프-900mm-15w-전구색:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 2,
+            "Claude Haiku 5.5": 4,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 3,
+          "tied_share": 0.429,
+          "brands": 5,
+          "top_brands": [
+            "플랫포인트-카토-펜던트:1",
+            "장수램프-led-t5-간접조명:1",
+            "휴빛조명-오스람-led-t5:1",
+            "에스엠디텍-t5-스위치-세트:1",
+            "에코프리-led-t5-간접조명:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2,
+            "Naver AI Briefing": 2,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "efficiency",
+          "name": "전력·효율",
+          "answers": 5,
+          "share": 0.104,
+          "tied_answers": 2,
+          "tied_share": 0.4,
+          "brands": 4,
+          "top_brands": [
+            "필립스-led-거실등-55w:1",
+            "루온라이팅-50w:1",
+            "다빈치스타일-간편-led전등교체-18w:1",
+            "데이온-t5-조명:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 1,
+            "Gemini 3.5 Flash-Lite": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 3,
+          "share": 0.063,
+          "tied_answers": 2,
+          "tied_share": 0.667,
+          "brands": 4,
+          "top_brands": [
+            "프로라이팅-led-루카스-거실등:1",
+            "휴빛조명-오스람-led-t5:1",
+            "에스엠디텍-t5-스위치-세트:1",
+            "에코프리-led-t5-간접조명:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 2
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-home-bedding",
+      "name": "침구 및 타월",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 14,
+      "distinct_criteria_10pct": 13,
+      "gap_criteria": [],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 6.15,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.458,
+      "safety_term_share": 0.146,
+      "brand_name_match_rate": 0.989,
+      "criteria": [
+        {
+          "id": "fabric",
+          "name": "원단·소재",
+          "answers": 44,
+          "share": 0.917,
+          "tied_answers": 40,
+          "tied_share": 0.909,
+          "brands": 110,
+          "top_brands": [
+            "알레르망:10",
+            "세사리빙:6",
+            "이브자리:4",
+            "코튼렛:4",
+            "파르페-알레르망-침구-브랜드:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 8,
+            "Naver AI Tab": 8,
+            "Naver AI Briefing": 8,
+            "GPT-6 Luna": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "filling",
+          "name": "충전재·중량",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 28,
+          "tied_share": 0.8,
+          "brands": 58,
+          "top_brands": [
+            "크라운구스:11",
+            "헬렌스타인:5",
+            "소프라움:5",
+            "클라르하임:3",
+            "알레르망:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 6,
+            "Naver AI Tab": 8,
+            "Claude Haiku 5.5": 5,
+            "Naver AI Briefing": 6,
+            "Google AI Overviews": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "touch",
+          "name": "촉감",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 24,
+          "tied_share": 0.75,
+          "brands": 41,
+          "top_brands": [
+            "알레르망:4",
+            "이브자리:3",
+            "엘레나하임:2",
+            "크라운구스:2",
+            "더-조선호텔-침구-브랜드:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Google AI Overviews": 7,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 5,
+            "Naver AI Briefing": 4,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "hotel",
+          "name": "호텔 느낌",
+          "answers": 31,
+          "share": 0.646,
+          "tied_answers": 25,
+          "tied_share": 0.806,
+          "brands": 51,
+          "top_brands": [
+            "크라운구스:7",
+            "더-조선호텔-침구-브랜드:4",
+            "바운티풀:3",
+            "해온:3",
+            "디오프:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 7,
+            "Naver AI Tab": 6,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "allergy",
+          "name": "알러지·진드기 차단",
+          "answers": 27,
+          "share": 0.563,
+          "tied_answers": 24,
+          "tied_share": 0.889,
+          "brands": 46,
+          "top_brands": [
+            "알레르망:12",
+            "세사리빙:4",
+            "파르페-알레르망-침구-브랜드:4",
+            "이브자리:3",
+            "호무로:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 26,
+          "share": 0.542,
+          "tied_answers": 21,
+          "tied_share": 0.808,
+          "brands": 39,
+          "top_brands": [
+            "크라운구스:5",
+            "세사리빙:2",
+            "마틸라:2",
+            "누비지오:2",
+            "더-조선호텔-침구-브랜드:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 5,
+            "GPT-6 Luna": 4,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 5,
+            "Claude Haiku 5.5": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 22,
+          "tied_share": 0.917,
+          "brands": 46,
+          "top_brands": [
+            "바운티풀:4",
+            "헬렌스타인:3",
+            "코멧-홈:2",
+            "알레르망:2",
+            "누비지오:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "care",
+          "name": "세척·관리 편의",
+          "answers": 20,
+          "share": 0.417,
+          "tied_answers": 11,
+          "tied_share": 0.55,
+          "brands": 19,
+          "top_brands": [
+            "알레르망:3",
+            "템퍼:1",
+            "클라르하임:1",
+            "집앤콕:1",
+            "슬리필로우:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 5,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 3,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "cooling",
+          "name": "통기성·냉감",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 11,
+          "tied_share": 0.611,
+          "brands": 36,
+          "top_brands": [
+            "템퍼:2",
+            "호무로:2",
+            "알레르망:2",
+            "cozy-earth-2:1",
+            "바숨:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 3,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 4,
+            "GPT-6 Luna": 3,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 13,
+          "share": 0.271,
+          "tied_answers": 9,
+          "tied_share": 0.692,
+          "brands": 24,
+          "top_brands": [
+            "삼분의일:1",
+            "호무로:1",
+            "르울:1",
+            "알레르망:1",
+            "슬라운드:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Naver AI Tab": 1,
+            "Google AI Overviews": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "cert",
+          "name": "인증·시험성적",
+          "answers": 11,
+          "share": 0.229,
+          "tied_answers": 7,
+          "tied_share": 0.636,
+          "brands": 11,
+          "top_brands": [
+            "세사리빙:2",
+            "템퍼:1",
+            "알레르망:1",
+            "아늑앳홈:1",
+            "coyuchi-2:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "Claude Haiku 5.5": 3,
+            "GPT-6 Luna": 1,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 6,
+          "share": 0.125,
+          "tied_answers": 4,
+          "tied_share": 0.667,
+          "brands": 8,
+          "top_brands": [
+            "quince-2:1",
+            "brooklinen-2:1",
+            "coyuchi-2:1",
+            "avocado:1",
+            "쁘리엘르-prielle:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 1,
+            "Google AI Overviews": 2,
+            "Naver AI Briefing": 1,
+            "Gemini 3.5 Flash-Lite": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "support",
+          "name": "높이·목 지지(베개)",
+          "answers": 6,
+          "share": 0.125,
+          "tied_answers": 3,
+          "tied_share": 0.5,
+          "brands": 11,
+          "top_brands": [
+            "가누다:2",
+            "슬립앤슬립:1",
+            "리브맘:1",
+            "코멧-홈:1",
+            "넥닥터:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 2,
+          "share": 0.042,
+          "tied_answers": 2,
+          "tied_share": 1,
+          "brands": 4,
+          "top_brands": [
+            "이브자리:1",
+            "알레르망:1",
+            "레노마-홈:1",
+            "박홍근홈패션:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-pets-toys",
+      "name": "반려동물 장난감",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 13,
+      "distinct_criteria_10pct": 12,
+      "gap_criteria": [
+        "swallow",
+        "sound"
+      ],
+      "gap_criteria_strict": [
+        "swallow"
+      ],
+      "mean_criteria_per_answer": 6.15,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.188,
+      "safety_term_share": 0.083,
+      "brand_name_match_rate": 0.952,
+      "criteria": [
+        {
+          "id": "swallow",
+          "name": "삼킴·파손 안전",
+          "answers": 36,
+          "share": 0.75,
+          "tied_answers": 12,
+          "tied_share": 0.333,
+          "brands": 30,
+          "top_brands": [
+            "kong:2",
+            "블랙-콩:1",
+            "멍심사냥-몬드리안-튼튼한-공:1",
+            "장난감-동산-스틱:1",
+            "바잇미-이지바이트그립:1"
+          ],
+          "gap": true,
+          "gap_strict": true,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 7,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 5
+          },
+          "examples": [
+            {
+              "slug": "durable-toys-dogs-chew-lot-ko",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "너무 작으면 삼킬 위험이 있고, 입에 맞지 않으면 금방 망가집니다.",
+              "brandless": true
+            },
+            {
+              "slug": "durable-toys-dogs-chew-lot-ko",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "갈라지거나 조각이 떨어지면 바로 치우고, 아무리 튼튼한 장난감도 완전히 파괴되지 않는다고 보장할 수는 없습니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "alone",
+          "name": "혼자 놀기·분리불안",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 20,
+          "tied_share": 0.625,
+          "brands": 36,
+          "top_brands": [
+            "버디부-버디볼-프로:3",
+            "kong:1",
+            "블랙-콩:1",
+            "장난감-동산-스틱:1",
+            "강형욱x퍼피즈-애착-로프-터그:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 5,
+            "GPT-6 Luna": 5,
+            "Claude Haiku 5.5": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "engagement",
+          "name": "흥미·사냥 본능",
+          "answers": 30,
+          "share": 0.625,
+          "tied_answers": 21,
+          "tied_share": 0.7,
+          "brands": 44,
+          "top_brands": [
+            "kong:2",
+            "outward-hound:2",
+            "블랙-콩:1",
+            "펫츠루트-카샤카샤-붕붕-새-벌-물고기-등:1",
+            "카샤카샤-롱롱-와이어-낚싯대:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 7,
+            "Naver AI Briefing": 6,
+            "Claude Haiku 5.5": 5,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 5,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 29,
+          "share": 0.604,
+          "tied_answers": 19,
+          "tied_share": 0.655,
+          "brands": 44,
+          "top_brands": [
+            "kong:5",
+            "kong-extreme:3",
+            "west-paw-2:2",
+            "west-paw-hurley:1",
+            "블랙-콩:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 6
+          },
+          "examples": []
+        },
+        {
+          "id": "sound",
+          "name": "소리(삑삑이·소음)",
+          "answers": 28,
+          "share": 0.583,
+          "tied_answers": 14,
+          "tied_share": 0.5,
+          "brands": 45,
+          "top_brands": [
+            "리스펫-멀티-꼬리잡기:2",
+            "장난감-동산-스틱:1",
+            "펫츠루트-카샤카샤-붕붕-새-벌-물고기-등:1",
+            "카샤카샤-롱롱-와이어-낚싯대:1",
+            "펫츠루트-카샤카샤-붕붕-와이어-낚시대:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 5,
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 5,
+            "GPT-6 Luna": 2
+          },
+          "examples": [
+            {
+              "slug": "durable-toys-dogs-chew-lot-ko",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "내부에 속을 채우거나 삑삑이가 들어 있지 않은 고무 제품이 훨씬 오래 갑니다.",
+              "brandless": true
+            },
+            {
+              "slug": "durable-toys-dogs-chew-lot-ko",
+              "model": "Naver AI Briefing",
+              "week": "2026-12-20",
+              "sentence": "장난감이 찢어져 속 솜이나 삑삑이가 드러나거나, 로프의 실이 심하게 풀리거나, 고무 장난감이 갈라지는 등의 상태가 보이면 즉시 교체해야 합니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "name": "크기·견종 맞춤",
+          "answers": 27,
+          "share": 0.563,
+          "tied_answers": 16,
+          "tied_share": 0.593,
+          "brands": 37,
+          "top_brands": [
+            "kong-extreme:2",
+            "kong:2",
+            "chuckit:2",
+            "goughnuts-maxx:1",
+            "nylabone-power-chew:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "treat",
+          "name": "간식 급여·노즈워크",
+          "answers": 27,
+          "share": 0.563,
+          "tied_answers": 19,
+          "tied_share": 0.704,
+          "brands": 40,
+          "top_brands": [
+            "kong:4",
+            "버디부-버디볼-프로:4",
+            "kong-extreme:3",
+            "펫모닝-우주선-노즈워크-푸드토이:2",
+            "포우퀘스트-아보카도-흘림방지-노즈워크:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 5,
+            "Naver AI Tab": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 10,
+          "tied_share": 0.556,
+          "brands": 18,
+          "top_brands": [
+            "리스펫-멀티-꼬리잡기:2",
+            "nylabone-power-chew:1",
+            "nylabone-durachew:1",
+            "cat-dancer-charmer:1",
+            "딩동펫:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Naver AI Briefing": 3,
+            "Gemini 3.5 Flash-Lite": 4,
+            "Google AI Overviews": 3,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "dental",
+          "name": "치아·이갈이",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 13,
+          "tied_share": 0.722,
+          "brands": 25,
+          "top_brands": [
+            "kong:2",
+            "멜슨-커피나무-100-커피츄:2",
+            "리스펫-파스텔러버-로프-6종-세트:2",
+            "블랙-콩:1",
+            "장난감-동산-스틱:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 3,
+            "Claude Haiku 5.5": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "auto",
+          "name": "자동 기능·충전",
+          "answers": 17,
+          "share": 0.354,
+          "tied_answers": 13,
+          "tied_share": 0.765,
+          "brands": 34,
+          "top_brands": [
+            "버디부-버디볼-프로:3",
+            "리스펫-멀티-꼬리잡기:2",
+            "펫스테이지-스터핑프리-악어:1",
+            "펫스테이지-iv-스네이크:1",
+            "앱코-오엘라-스마트-롤링볼-비마이펫-라이프-2:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 4,
+            "Claude Haiku 5.5": 3,
+            "Naver AI Briefing": 3,
+            "Naver AI Tab": 3,
+            "Gemini 3.5 Flash-Lite": 2,
+            "GPT-6 Luna": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 13,
+          "tied_share": 0.813,
+          "brands": 27,
+          "top_brands": [
+            "kong:1",
+            "ruff-dawg:1",
+            "딩동펫-고양이-컬러풀-낚싯대-8종-세트:1",
+            "딩동펫-고양이-낚시대-우드-야옹이-깃털-깃털-와이어-세트:1",
+            "펫모닝-도그토이-미니로프:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 5,
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 2,
+            "Naver AI Tab": 2,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "safe_material",
+          "name": "무독성 소재·인증",
+          "answers": 13,
+          "share": 0.271,
+          "tied_answers": 10,
+          "tied_share": 0.769,
+          "brands": 17,
+          "top_brands": [
+            "kong:3",
+            "블랙-콩:1",
+            "닥터설-플레이-열매놀이세트:1",
+            "장난감-동산-스틱:1",
+            "기그위-무독성-장난감:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "care",
+          "name": "세척·관리 편의",
+          "answers": 4,
+          "share": 0.083,
+          "tied_answers": 2,
+          "tied_share": 0.5,
+          "brands": 2,
+          "top_brands": [
+            "데이지-러버-로프-토이:1",
+            "west-paw-2:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "Claude Haiku 5.5": 1
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-pets-grooming",
+      "name": "반려동물 미용용품",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 47,
+      "with_criteria_share": 0.979,
+      "distinct_criteria": 17,
+      "distinct_criteria_10pct": 17,
+      "gap_criteria": [
+        "stress",
+        "cutting",
+        "weight"
+      ],
+      "gap_criteria_strict": [
+        "weight"
+      ],
+      "mean_criteria_per_answer": 5.75,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.396,
+      "safety_term_share": 0.042,
+      "brand_name_match_rate": 0.945,
+      "criteria": [
+        {
+          "id": "skin",
+          "name": "피부 자극",
+          "answers": 30,
+          "share": 0.625,
+          "tied_answers": 19,
+          "tied_share": 0.633,
+          "brands": 41,
+          "top_brands": [
+            "하이포닉-저자극-샴푸-모든-강아지용:2",
+            "펫말리-m10:2",
+            "퍼미네이터-언더코트-디쉐딩툴:1",
+            "페스룸-힐링-브러쉬:1",
+            "닥터블랭크-에어-소프트-강아지-슬리커-브러쉬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "coat",
+          "name": "털 길이·모질 맞춤",
+          "answers": 29,
+          "share": 0.604,
+          "tied_answers": 17,
+          "tied_share": 0.586,
+          "brands": 27,
+          "top_brands": [
+            "크리스-크리스텐슨-chris-christensen:3",
+            "바비온:2",
+            "바비온-엔트리레벨-알루미늄-듀얼콤-브러시:1",
+            "퍼미네이터-언더코트-디쉐딩툴:1",
+            "랩릿-디디-브러쉬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "tangle",
+          "name": "엉킴·죽은 털 제거",
+          "answers": 24,
+          "share": 0.5,
+          "tied_answers": 17,
+          "tied_share": 0.708,
+          "brands": 37,
+          "top_brands": [
+            "펫비타-스마트브러쉬:3",
+            "크리스-크리스텐슨-chris-christensen:3",
+            "옥희독희-뽀송-브러쉬:2",
+            "페스룸-힐링-브러쉬:2",
+            "furminator:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 23,
+          "share": 0.479,
+          "tied_answers": 22,
+          "tied_share": 0.957,
+          "brands": 43,
+          "top_brands": [
+            "바비온-네오리튬-반려동물-이발기:3",
+            "바비온:3",
+            "페스룸-힐링-브러쉬:2",
+            "딩동펫:2",
+            "바론-이지풋프로:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "stress",
+          "name": "반려동물 스트레스·거부감",
+          "answers": 23,
+          "share": 0.479,
+          "tied_answers": 9,
+          "tied_share": 0.391,
+          "brands": 14,
+          "top_brands": [
+            "네코이찌-고양이-발톱깎이:2",
+            "펫비타-스마트브러쉬:1",
+            "페스룸-스마트-네일-클리퍼:1",
+            "울지마마이펫-안아파-발톱깎이:1",
+            "캐티맨-허니스마일-고양이-발톱깎이-s:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 3,
+            "GPT-6 Luna": 2,
+            "Naver AI Briefing": 4
+          },
+          "examples": [
+            {
+              "slug": "pets-grooming-best-brush",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "- 빗질 자체를 싫어하는 아이는 털 특성을 무시하고 세게 빗기면 거부감이 생길 수 있으니 주의하세요.",
+              "brandless": true
+            },
+            {
+              "slug": "pets-grooming-best-brush",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "털 날림을 어느 정도 잡아주면서 아이가 스트레스를 받지 않는다는 장점이 있습니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "ease",
+          "name": "쓰기 편함·그립",
+          "answers": 20,
+          "share": 0.417,
+          "tied_answers": 16,
+          "tied_share": 0.8,
+          "brands": 32,
+          "top_brands": [
+            "네코이찌-고양이-발톱깎이:4",
+            "행복한댕냥이-원터치-브러쉬:3",
+            "디오벨르-원터치-빗:2",
+            "도기맨-허니스마일-발톱-가위:2",
+            "담은생활-원터치케어-브러쉬:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 3,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 18,
+          "share": 0.375,
+          "tied_answers": 10,
+          "tied_share": 0.556,
+          "brands": 22,
+          "top_brands": [
+            "랩릿-디디-브러쉬:1",
+            "독스랩-랩릿-딥케어브러쉬:1",
+            "펫비타-스마트브러쉬:1",
+            "행복한댕냥이-원터치-브러쉬:1",
+            "디오벨르-원터치-빗:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 2,
+            "Naver AI Briefing": 2,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "cutting",
+          "name": "절삭력·날",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 8,
+          "tied_share": 0.5,
+          "brands": 12,
+          "top_brands": [
+            "네코이찌-고양이-발톱깎이:2",
+            "바비온:2",
+            "네코이찌:1",
+            "닉센-가위형-네일-발톱깎이-nx001:1",
+            "바비온-bg-11:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Google AI Overviews": 5,
+            "Claude Haiku 5.5": 2,
+            "GPT-6 Luna": 1,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 1
+          },
+          "examples": [
+            {
+              "slug": "pets-grooming-best-brush",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "* 주의할 점: 날이 밀접하고 정교하므로 너무 자주 쓰거나 강하게 힘을 주어 빗으면 피부에 자극이 될 수 있습니다.",
+              "brandless": true
+            },
+            {
+              "slug": "pets-grooming-transactional-brush",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "(단, 핀 끝이 날카로울 수 있으니 너무 세게 빗지 않도록 힘 조절이 필요합니다.)",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "safety",
+          "name": "안전(혈관·과열·인증)",
+          "answers": 15,
+          "share": 0.313,
+          "tied_answers": 9,
+          "tied_share": 0.6,
+          "brands": 17,
+          "top_brands": [
+            "울지마마이펫-안아파-발톱깎이:2",
+            "페스룸-스마트-네일-클리퍼:2",
+            "피버-led-발톱깎이:1",
+            "딩동펫-led-발톱깎이:1",
+            "네코이찌-고양이-발톱깎이:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "weight",
+          "name": "무게·가벼움",
+          "answers": 12,
+          "share": 0.25,
+          "tied_answers": 4,
+          "tied_share": 0.333,
+          "brands": 10,
+          "top_brands": [
+            "딩동펫:2",
+            "페스룸-스마트-네일-클리퍼:1",
+            "네코이찌-고양이-발톱깎이:1",
+            "바비온-bg-11:1",
+            "바비온-강아지-고양이-3in1-선인장-led-안전-발톱-깎이-005a:1"
+          ],
+          "gap": true,
+          "gap_strict": true,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "Naver AI Tab": 2,
+            "Google AI Overviews": 3,
+            "GPT-6 Luna": 2
+          },
+          "examples": [
+            {
+              "slug": "pets-grooming-best-brush",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "* 평소 엉킴 방지와 가벼운 죽은 털 정리를 겸용하고 싶다면 위생적이고 털 제거가 편한 '원터치 슬리커 브러쉬'가 무난합니다.",
+              "brandless": true
+            },
+            {
+              "slug": "pets-grooming-transactional-brush",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "털 날림을 어느 정도 잡아주면서 가볍게 죽은 털을 정돈하기 좋습니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "noise",
+          "name": "소음·진동",
+          "answers": 12,
+          "share": 0.25,
+          "tied_answers": 11,
+          "tied_share": 0.917,
+          "brands": 17,
+          "top_brands": [
+            "바론-이지풋프로:2",
+            "펫말리-m10:2",
+            "오엘라-반려동물-발톱-그라인더:1",
+            "앱코-오엘라-pc01:1",
+            "딩동펫:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 3,
+            "Claude Haiku 5.5": 2,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 1,
+            "Naver AI Briefing": 2,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "power",
+          "name": "무선·배터리",
+          "answers": 12,
+          "share": 0.25,
+          "tied_answers": 8,
+          "tied_share": 0.667,
+          "brands": 21,
+          "top_brands": [
+            "바비온-애견-발바닥-클리퍼-풋마스터-bcg-13:2",
+            "페스룸-스마트-네일-클리퍼:1",
+            "네코이찌-고양이-발톱깎이:1",
+            "바비온-bg-11:1",
+            "바비온-강아지-고양이-3in1-선인장-led-안전-발톱-깎이-005a:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 2,
+            "Gemini 3.5 Flash-Lite": 2,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "care",
+          "name": "세척·관리 편의",
+          "answers": 11,
+          "share": 0.229,
+          "tied_answers": 6,
+          "tied_share": 0.545,
+          "brands": 6,
+          "top_brands": [
+            "담은생활-원터치케어-브러쉬:1",
+            "도기맨-허니스마일-발톱-가위:1",
+            "베라스-방수-반려동물-이발기:1",
+            "넬로-펫-에어샤워앤드라이룸:1",
+            "쿠쿠-넬로-드라이룸:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Naver AI Briefing": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 2,
+            "Gemini 3.5 Flash-Lite": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "ingredients",
+          "name": "성분·보습",
+          "answers": 11,
+          "share": 0.229,
+          "tied_answers": 7,
+          "tied_share": 0.636,
+          "brands": 21,
+          "top_brands": [
+            "하이포닉-저자극-샴푸-모든-강아지용:2",
+            "보호리-뭉개-브러쉬:1",
+            "개냥아치-저자극-원터치-빗:1",
+            "오든히-7세대-원터치-브러쉬:1",
+            "엘누아-원터치-털제거-슬리커-빗:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 3,
+            "Claude Haiku 5.5": 3,
+            "Google AI Overviews": 2,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 8,
+          "share": 0.167,
+          "tied_answers": 6,
+          "tied_share": 0.75,
+          "brands": 9,
+          "top_brands": [
+            "페스룸-스마트-네일-클리퍼:1",
+            "네코이찌-고양이-발톱깎이:1",
+            "바비온-네오리튬-반려동물-이발기:1",
+            "yento:1",
+            "wahl:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "Naver AI Briefing": 1,
+            "Naver AI Tab": 1,
+            "Google AI Overviews": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "airflow",
+          "name": "온도·바람(드라이)",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 6,
+          "tied_share": 0.857,
+          "brands": 16,
+          "top_brands": [
+            "펫말리-m10:2",
+            "쿠쿠-넬로-드라이룸:2",
+            "페페-펫드라이룸-dr-300pro:2",
+            "넬로-쿠쿠전자:1",
+            "디클펫-러브에어-펫드라이룸:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2,
+            "Claude Haiku 5.5": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 5,
+          "share": 0.104,
+          "tied_answers": 5,
+          "tied_share": 1,
+          "brands": 7,
+          "top_brands": [
+            "joewell-dogwell:1",
+            "바비온:1",
+            "크리스-크리스텐슨-chris-christensen:1",
+            "리케이:1",
+            "넬로-쿠쿠전자:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 2,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-home-tableware",
+      "name": "식기 및 드링크웨어",
+      "week": "2026-12-20",
+      "questions": 8,
+      "answers": 48,
+      "with_criteria": 48,
+      "with_criteria_share": 1,
+      "distinct_criteria": 14,
+      "distinct_criteria_10pct": 14,
+      "gap_criteria": [
+        "hygiene"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 7.69,
+      "model_answers": {
+        "Claude Haiku 5.5": 8,
+        "Gemini 3.5 Flash-Lite": 8,
+        "GPT-6 Luna": 8,
+        "Google AI Overviews": 8,
+        "Naver AI Tab": 8,
+        "Naver AI Briefing": 8
+      },
+      "price_share": 0.458,
+      "safety_term_share": 0,
+      "brand_name_match_rate": 0.915,
+      "criteria": [
+        {
+          "id": "material",
+          "name": "소재",
+          "answers": 43,
+          "share": 0.896,
+          "tied_answers": 36,
+          "tied_share": 0.837,
+          "brands": 99,
+          "top_brands": [
+            "코렐-corelle:5",
+            "광주요:5",
+            "오덴세:4",
+            "시라쿠스:3",
+            "에라토-크림모노-모노-4인-홈세트:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Naver AI Briefing": 8,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 39,
+          "share": 0.813,
+          "tied_answers": 33,
+          "tied_share": 0.846,
+          "brands": 80,
+          "top_brands": [
+            "오덴세:7",
+            "광주요:6",
+            "시라쿠스:5",
+            "코렐-corelle:3",
+            "놋담:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 8,
+            "Naver AI Briefing": 8,
+            "Naver AI Tab": 4,
+            "GPT-6 Luna": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "set_config",
+          "name": "구성·인원",
+          "answers": 37,
+          "share": 0.771,
+          "tied_answers": 31,
+          "tied_share": 0.838,
+          "brands": 111,
+          "top_brands": [
+            "시라쿠스:7",
+            "코렐-corelle:6",
+            "끌리메-식기:3",
+            "에라토-크림모노-모노-4인-홈세트:3",
+            "광주요:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 30,
+          "tied_share": 0.857,
+          "brands": 51,
+          "top_brands": [
+            "시라쿠스:6",
+            "코렐-corelle:5",
+            "슈피겔라우:4",
+            "에라토-크림모노-모노-4인-홈세트:3",
+            "리델:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 8,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Naver AI Briefing": 5,
+            "GPT-6 Luna": 6,
+            "Google AI Overviews": 5,
+            "Naver AI Tab": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "appliance",
+          "name": "식기세척기·전자레인지 사용",
+          "answers": 35,
+          "share": 0.729,
+          "tied_answers": 23,
+          "tied_share": 0.657,
+          "brands": 51,
+          "top_brands": [
+            "코렐-corelle:5",
+            "denby:3",
+            "ikea-365-식기-18종-화이트:2",
+            "wmf:2",
+            "광주요:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 6,
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 7,
+            "Google AI Overviews": 6,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 17,
+          "tied_share": 0.531,
+          "brands": 25,
+          "top_brands": [
+            "시라쿠스:4",
+            "코렐-corelle:4",
+            "광주요:2",
+            "오덴세:2",
+            "denby:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 8,
+            "Naver AI Briefing": 6,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "weight",
+          "name": "무게·가벼움",
+          "answers": 32,
+          "share": 0.667,
+          "tied_answers": 26,
+          "tied_share": 0.813,
+          "brands": 40,
+          "top_brands": [
+            "코렐-corelle:6",
+            "잘토:5",
+            "시라쿠스:2",
+            "리델:2",
+            "슈피겔라우:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 8,
+            "Google AI Overviews": 6,
+            "Claude Haiku 5.5": 4,
+            "GPT-6 Luna": 6,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 5
+          },
+          "examples": []
+        },
+        {
+          "id": "hygiene",
+          "name": "세척·위생",
+          "answers": 30,
+          "share": 0.625,
+          "tied_answers": 15,
+          "tied_share": 0.5,
+          "brands": 23,
+          "top_brands": [
+            "코렐-corelle:3",
+            "오덴세:2",
+            "locknlock:1",
+            "포그누:1",
+            "끌리메-2인-한식기-세트:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 5,
+            "GPT-6 Luna": 3
+          },
+          "examples": [
+            {
+              "slug": "home-tableware-best-tumbler",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "- 입구가 넓으면 세척은 편하지만 보온력이 떨어질 수 있고, 입구가 좁으면 세척이 조금 번거롭습니다.",
+              "brandless": true
+            },
+            {
+              "slug": "home-tableware-best-tumbler",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- 세척 편의성 (입구 넓이, 패킹 분리 구조)",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "korean_food",
+          "name": "한식 상차림 적합",
+          "answers": 27,
+          "share": 0.563,
+          "tied_answers": 24,
+          "tied_share": 0.889,
+          "brands": 53,
+          "top_brands": [
+            "시라쿠스:6",
+            "광주요:5",
+            "코렐-corelle:3",
+            "오덴세:3",
+            "끌리메-식기:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 6,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "gift",
+          "name": "선물·포장",
+          "answers": 21,
+          "share": 0.438,
+          "tied_answers": 18,
+          "tied_share": 0.857,
+          "brands": 40,
+          "top_brands": [
+            "광주요:3",
+            "에라토-크림모노-모노-4인-홈세트:2",
+            "잘토:2",
+            "리델:2",
+            "놋담:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 3,
+            "Naver AI Tab": 6,
+            "Google AI Overviews": 4,
+            "Naver AI Briefing": 3,
+            "Claude Haiku 5.5": 2,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "chip",
+          "name": "깨짐·이 빠짐",
+          "answers": 16,
+          "share": 0.333,
+          "tied_answers": 9,
+          "tied_share": 0.563,
+          "brands": 11,
+          "top_brands": [
+            "코렐-corelle:5",
+            "오덴세:2",
+            "코렐-저스트화이트-한국형-6인-22p:1",
+            "시라쿠스:1",
+            "시라쿠스-뉴욕-2인-8p-한식-그릇-세트:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 5,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 5,
+            "Claude Haiku 5.5": 2,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 10,
+          "share": 0.208,
+          "tied_answers": 6,
+          "tied_share": 0.6,
+          "brands": 10,
+          "top_brands": [
+            "써모스:1",
+            "키친코-데이지-2인-홈세트:1",
+            "erato-크림모노-4인-그릇-홈세트-24p:1",
+            "joyjolt-2:1",
+            "윌리브:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 6,
+            "Gemini 3.5 Flash-Lite": 1,
+            "Google AI Overviews": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "insulation",
+          "name": "보온·보냉",
+          "answers": 7,
+          "share": 0.146,
+          "tied_answers": 7,
+          "tied_share": 1,
+          "brands": 10,
+          "top_brands": [
+            "써모스:6",
+            "stanley-drinkware-brand:1",
+            "미르-product:1",
+            "블루보틀:1",
+            "스타벅스:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "sealing",
+          "name": "밀폐·새지 않음",
+          "answers": 5,
+          "share": 0.104,
+          "tied_answers": 3,
+          "tied_share": 0.6,
+          "brands": 3,
+          "top_brands": [
+            "써모스:2",
+            "locknlock:1",
+            "포그누:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        }
+      ]
+    },
+    {
+      "key": "products-sports-camping",
+      "name": "캠핑 및 등산 장비",
+      "week": "2026-12-20",
+      "questions": 7,
+      "answers": 42,
+      "with_criteria": 42,
+      "with_criteria_share": 1,
+      "distinct_criteria": 15,
+      "distinct_criteria_10pct": 15,
+      "gap_criteria": [
+        "safety",
+        "setup"
+      ],
+      "gap_criteria_strict": [],
+      "mean_criteria_per_answer": 6.62,
+      "model_answers": {
+        "Claude Haiku 5.5": 7,
+        "Gemini 3.5 Flash-Lite": 7,
+        "GPT-6 Luna": 7,
+        "Google AI Overviews": 7,
+        "Naver AI Tab": 7,
+        "Naver AI Briefing": 7
+      },
+      "price_share": 0.381,
+      "safety_term_share": 0,
+      "brand_name_match_rate": 0.867,
+      "criteria": [
+        {
+          "id": "weight",
+          "name": "무게·부피",
+          "answers": 37,
+          "share": 0.881,
+          "tied_answers": 32,
+          "tied_share": 0.865,
+          "brands": 90,
+          "top_brands": [
+            "네이처하이크:5",
+            "헬리녹스:4",
+            "스노우피크:4",
+            "msr-2:3",
+            "코베아:3"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 7,
+            "GPT-6 Luna": 5,
+            "Google AI Overviews": 7,
+            "Naver AI Tab": 7,
+            "Naver AI Briefing": 7
+          },
+          "examples": []
+        },
+        {
+          "id": "value",
+          "name": "가성비·가격 부담",
+          "answers": 26,
+          "share": 0.619,
+          "tied_answers": 20,
+          "tied_share": 0.769,
+          "brands": 55,
+          "top_brands": [
+            "코베아:7",
+            "네이처하이크:7",
+            "알리익스프레스:3",
+            "스노우라인:2",
+            "rei-2:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 7,
+            "Naver AI Tab": 3,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Google AI Overviews": 5,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "capacity",
+          "name": "인원·공간",
+          "answers": 25,
+          "share": 0.595,
+          "tied_answers": 16,
+          "tied_share": 0.64,
+          "brands": 26,
+          "top_brands": [
+            "코베아:3",
+            "카즈미:3",
+            "노스피크:2",
+            "스노우피크:2",
+            "신일-팬히터-sfh-1200:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Google AI Overviews": 5,
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 3,
+            "Naver AI Tab": 6,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "durability",
+          "name": "내구성·튼튼함",
+          "answers": 24,
+          "share": 0.571,
+          "tied_answers": 14,
+          "tied_share": 0.583,
+          "brands": 29,
+          "top_brands": [
+            "스노우피크:3",
+            "노스피크:2",
+            "헬리녹스:2",
+            "헬리녹스-체어제로:2",
+            "헬리녹스-체어원:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 7,
+            "Google AI Overviews": 4,
+            "Claude Haiku 5.5": 5,
+            "Naver AI Briefing": 4,
+            "GPT-6 Luna": 2,
+            "Naver AI Tab": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "weather",
+          "name": "방수·내후",
+          "answers": 21,
+          "share": 0.5,
+          "tied_answers": 15,
+          "tied_share": 0.714,
+          "brands": 26,
+          "top_brands": [
+            "arc-teryx-2:2",
+            "몽벨:2",
+            "hoka-2:1",
+            "살로몬-x-ultra-5-wide-gtx:1",
+            "네파-칸네토-트랙션-gtx:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 5,
+            "Naver AI Briefing": 2,
+            "Gemini 3.5 Flash-Lite": 4
+          },
+          "examples": []
+        },
+        {
+          "id": "safety",
+          "name": "안전(일산화탄소·과열)",
+          "answers": 20,
+          "share": 0.476,
+          "tied_answers": 9,
+          "tied_share": 0.45,
+          "brands": 19,
+          "top_brands": [
+            "파세코-camp-25s:3",
+            "파세코-camp-27:2",
+            "hoka-2:1",
+            "월드컵-어센드:1",
+            "오투라이프:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 6,
+            "Naver AI Tab": 4,
+            "Google AI Overviews": 2,
+            "GPT-6 Luna": 2,
+            "Naver AI Briefing": 3
+          },
+          "examples": [
+            {
+              "slug": "sports-camping-best-general-4",
+              "model": "Gemini 3.5 Flash-Lite",
+              "week": "2026-12-20",
+              "sentence": "* 이런 분께 추천: 무게감은 조금 있더라도 발목을 안전하게 보호하고 오래 신을 수 있는 튼튼한 4계절용 등산화를 원하시는 분.",
+              "brandless": true
+            },
+            {
+              "slug": "sports-camping-best-general",
+              "model": "Google AI Overviews",
+              "week": "2026-12-20",
+              "sentence": "- 정품·AS: 고가 모델일수록 병행·해외직구보다 국내 AS 조건을 같이 확인하는 편이 안전합니다.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "season",
+          "name": "계절·보온",
+          "answers": 20,
+          "share": 0.476,
+          "tied_answers": 12,
+          "tied_share": 0.6,
+          "brands": 30,
+          "top_brands": [
+            "파세코-camp-25s:2",
+            "신일-팬히터-900-시리즈:2",
+            "신일-팬히터-sfh-1200:2",
+            "네이처하이크:1",
+            "코베아:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 3,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 4,
+            "Naver AI Briefing": 4,
+            "Claude Haiku 5.5": 2
+          },
+          "examples": []
+        },
+        {
+          "id": "setup",
+          "name": "설치 편의",
+          "answers": 19,
+          "share": 0.452,
+          "tied_answers": 8,
+          "tied_share": 0.421,
+          "brands": 20,
+          "top_brands": [
+            "패스트캠프:3",
+            "로티캠프:2",
+            "카즈미:2",
+            "코멧:1",
+            "캠핑힐스:1"
+          ],
+          "gap": true,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 5,
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 3,
+            "Naver AI Briefing": 2
+          },
+          "examples": [
+            {
+              "slug": "sports-camping-best-general-4",
+              "model": "Claude Haiku 5.5",
+              "week": "2026-12-20",
+              "sentence": "인터넷 쇼핑 기준 가성비 추천 목록에는 천연 소가죽 제품이나 다이얼(원터치) 방식 제품이 많이 올라와 있습니다.",
+              "brandless": true
+            },
+            {
+              "slug": "sports-camping-best-general",
+              "model": "GPT-6 Luna",
+              "week": "2026-12-20",
+              "sentence": "텐트는 브랜드보다 캠핑 인원·차량 유무·계절·설치 난이도가 더 중요해요.",
+              "brandless": true
+            }
+          ]
+        },
+        {
+          "id": "fit",
+          "name": "착용감·발 편함",
+          "answers": 18,
+          "share": 0.429,
+          "tied_answers": 14,
+          "tied_share": 0.778,
+          "brands": 38,
+          "top_brands": [
+            "헬리녹스-체어원:2",
+            "hoka-2:1",
+            "campline:1",
+            "k2-플라이하이크-시리즈:1",
+            "블랙야크-엑섬-gtx:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "GPT-6 Luna": 4,
+            "Google AI Overviews": 4,
+            "Naver AI Tab": 1,
+            "Naver AI Briefing": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "design",
+          "name": "디자인·분위기",
+          "answers": 16,
+          "share": 0.381,
+          "tied_answers": 13,
+          "tied_share": 0.813,
+          "brands": 19,
+          "top_brands": [
+            "스노우피크:5",
+            "노르디스크:3",
+            "카즈미:3",
+            "네이처하이크:3",
+            "미니멀웍스:2"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Briefing": 5,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 6,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "service",
+          "name": "A/S·보증",
+          "answers": 15,
+          "share": 0.357,
+          "tied_answers": 11,
+          "tied_share": 0.733,
+          "brands": 11,
+          "top_brands": [
+            "코베아:7",
+            "캠프라인-산티아고로우-2026:1",
+            "rei-2:1",
+            "네이처하이크:1",
+            "캠프타운:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 3,
+            "Gemini 3.5 Flash-Lite": 3,
+            "Google AI Overviews": 4,
+            "GPT-6 Luna": 3
+          },
+          "examples": []
+        },
+        {
+          "id": "stability",
+          "name": "안정성·하중",
+          "answers": 14,
+          "share": 0.333,
+          "tied_answers": 11,
+          "tied_share": 0.786,
+          "brands": 23,
+          "top_brands": [
+            "헬리녹스-체어원:2",
+            "코오롱스포츠:1",
+            "잠발란:1",
+            "살로몬-x-ultra-5-wide-gtx:1",
+            "k2-플라이하이크-스카이:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 4,
+            "GPT-6 Luna": 2,
+            "Google AI Overviews": 3,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 2,
+            "Claude Haiku 5.5": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "reviews",
+          "name": "후기·평점",
+          "answers": 9,
+          "share": 0.214,
+          "tied_answers": 5,
+          "tied_share": 0.556,
+          "brands": 16,
+          "top_brands": [
+            "kelty-2:1",
+            "corani:1",
+            "tenplay-air:1",
+            "dxz:1",
+            "아이순스:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Claude Haiku 5.5": 4,
+            "Gemini 3.5 Flash-Lite": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "grip",
+          "name": "접지력",
+          "answers": 7,
+          "share": 0.167,
+          "tied_answers": 4,
+          "tied_share": 0.571,
+          "brands": 6,
+          "top_brands": [
+            "campline:1",
+            "네파-칸네토-트랙션-gtx:1",
+            "네파-클라씨:1",
+            "블랙야크-타이탄d:1",
+            "캠프라인-산티아고:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Gemini 3.5 Flash-Lite": 2,
+            "Google AI Overviews": 2,
+            "Naver AI Tab": 2,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        },
+        {
+          "id": "heat",
+          "name": "난방 성능",
+          "answers": 7,
+          "share": 0.167,
+          "tied_answers": 6,
+          "tied_share": 0.857,
+          "brands": 19,
+          "top_brands": [
+            "파세코-camp-25s:3",
+            "파세코-camp-27:2",
+            "파세코-camp-29:2",
+            "네이처하이크-몽가-텐트:1",
+            "파세코-pkh-6400:1"
+          ],
+          "gap": false,
+          "gap_strict": false,
+          "by_model": {
+            "Naver AI Tab": 2,
+            "Claude Haiku 5.5": 1,
+            "Gemini 3.5 Flash-Lite": 1,
+            "GPT-6 Luna": 1,
+            "Google AI Overviews": 1,
+            "Naver AI Briefing": 1
+          },
+          "examples": []
+        }
+      ]
+    }
+  ]
+}

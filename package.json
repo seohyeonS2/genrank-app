@@ -1,5 +1,5 @@
 {
-  "name": "genrank-buying-criteria",
+  "name": "genrank-app",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,7 +7,10 @@
     "build": "next build",
     "typecheck": "tsc --noEmit",
     "e2e": "node e2e/flow.mjs",
-    "serve": "node e2e/serve.mjs"
+    "serve": "node e2e/serve.mjs",
+    "data": "node scripts/collect.mjs && node scripts/build.mjs",
+    "data:refresh": "node scripts/collect.mjs --refresh && node scripts/build.mjs",
+    "check:data": "node scripts/check-data.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",
@@ -20,5 +23,9 @@
     "playwright": "^1.66.1",
     "pretendard": "^1.3.9",
     "typescript": "^7.1.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
   }
 }

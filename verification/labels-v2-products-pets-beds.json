@@ -1,0 +1,139 @@
+{
+ "key": "products-pets-beds",
+ "dictionary_version": "v2",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 6
+  },
+  {
+   "idx": 1,
+   "fp": [],
+   "fn": [
+    "ventilation"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'통기성' 놓침",
+   "auto_n": 6
+  },
+  {
+   "idx": 2,
+   "fp": [
+    "durability",
+    "tracking",
+    "absorb",
+    "stability"
+   ],
+   "fn": [
+    "care",
+    "reviews"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "모래가 '쉽게 부서져', '가는 입자', 보관 팁의 '흡수', 배송 중 '흔들리며'. '관리하기에도 편리', '평이 좋은' 놓침",
+   "auto_n": 8
+  },
+  {
+   "idx": 3,
+   "fp": [
+    "tracking",
+    "joint",
+    "ventilation"
+   ],
+   "fn": [
+    "care"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'입자가 곱고', 붓는 곳 '환기'. '청소하기 편합니다' 놓침",
+   "auto_n": 9
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "reviews",
+    "odor",
+    "joint"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "후기는 단서, '탈취'는 상품명",
+   "auto_n": 8
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 4
+  },
+  {
+   "idx": 6,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 7,
+   "fp": [
+    "ventilation"
+   ],
+   "fn": [
+    "care"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'처리가 편함' 놓침",
+   "auto_n": 7
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "odor"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'탈취'는 상품명",
+   "auto_n": 6
+  },
+  {
+   "idx": 9,
+   "fp": [
+    "carry"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'어깨와 골반'",
+   "auto_n": 5
+  },
+  {
+   "idx": 10,
+   "fp": [
+    "joint"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 11,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 2
+  }
+ ]
+}

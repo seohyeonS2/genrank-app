@@ -1,0 +1,129 @@
+{
+ "key": "products-home-lighting",
+ "dictionary_version": "v4",
+ "items": [
+  {
+   "idx": 0,
+   "fp": [
+    "service",
+    "install"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'SASAKO' 안의 AS, 리모컨의 '무선'",
+   "auto_n": 9
+  },
+  {
+   "idx": 1,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 8
+  },
+  {
+   "idx": 2,
+   "fp": [
+    "color_temp",
+    "smart"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'(BLÅSVERK)'의 K), '스마트'는 상품명",
+   "auto_n": 8
+  },
+  {
+   "idx": 3,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 11
+  },
+  {
+   "idx": 4,
+   "fp": [
+    "dimming"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "갓 '각도 조절'",
+   "auto_n": 4
+  },
+  {
+   "idx": 5,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 7
+  },
+  {
+   "idx": 6,
+   "fp": [
+    "dimming"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'각도 조절'",
+   "auto_n": 5
+  },
+  {
+   "idx": 7,
+   "fp": [],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "auto_n": 6
+  },
+  {
+   "idx": 8,
+   "fp": [
+    "light_spread",
+    "install"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'간접조명'은 제품 유형, 설치 공간 길이는 치수",
+   "auto_n": 8
+  },
+  {
+   "idx": 9,
+   "fp": [],
+   "fn": [
+    "value"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'합리적인 브랜드' 놓침",
+   "auto_n": 4
+  },
+  {
+   "idx": 10,
+   "fp": [],
+   "fn": [
+    "efficiency"
+   ],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'광효율' 놓침",
+   "auto_n": 10
+  },
+  {
+   "idx": 11,
+   "fp": [
+    "install"
+   ],
+   "fn": [],
+   "reason": true,
+   "price_ok": true,
+   "memo": "'무선 미니 무드등'",
+   "auto_n": 7
+  }
+ ]
+}

@@ -9,6 +9,18 @@ export function weekChange(c: Criterion, cat: CategoryData): string {
   return `지난주 ${c.previous_answers}개 → 이번 주 ${c.answers}개로 ${dir}`;
 }
 
+/** 두 주의 GenRank 방법론 버전이 다르면 작게 적는다 */
+export function MethodNote({ cat }: { cat: CategoryData }) {
+  const prev = cat.previous_methodology_version;
+  if (!cat.previous_week || !prev || prev === cat.methodology_version) return null;
+  return (
+    <span className="method-note">
+      {' '}
+      (지난주 방법론 {prev}, 이번 주 {cat.methodology_version})
+    </span>
+  );
+}
+
 export function CriterionFacts({ c, cat }: { c: Criterion; cat: CategoryData }) {
   return (
     <ul className="facts">
@@ -17,6 +29,7 @@ export function CriterionFacts({ c, cat }: { c: Criterion; cat: CategoryData }) 
       </li>
       <li>
         <b>지난주 대비</b> {weekChange(c, cat)}
+        <MethodNote cat={cat} />
       </li>
       <li>
         <b>브랜드와 묶인 답변</b>{' '}
