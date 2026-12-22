@@ -1,103 +1,77 @@
 # AI가 말하는 구매 기준
 
-내일 상품을 올릴 1인 온라인 셀러가 오늘 밤 상세페이지 첫 문단을 쓸 때, AI 6곳이 그 업종 상품을 추천하며 대는 이유(구매 기준)를 보고, 우리 상품이 실제로 충족하는 기준만 체크해 첫 문단 초안을 받아 가는 서비스입니다.
+1인 온라인 셀러가 상세페이지 첫 문단을 쓰기 전에, AI 6곳이 그 업종 상품을 추천할 때 대는 이유(구매 기준)와 그중 아직 맡은 브랜드가 적은 "빈 기준"을 보고, 우리 상품이 실제로 충족하는 기준만 골라 첫 문단 초안을 받아 가는 웹입니다.
 
-데이터 출처: [GenRank.com](https://www.genrank.com/ko-kr). 숫자는 AI 답변에 자주 나온 정도이며 품질이나 판매 순위가 아닙니다. 빈 기준이 잘 팔린다는 뜻은 아닙니다.
+여는 순간은 "내일 상품을 올릴 셀러가 오늘 밤 첫 문단을 쓸 때"입니다. 출처: [GenRank.com](https://www.genrank.com/ko-kr). 숫자는 AI 답변에 자주 나온 정도이며 품질이나 판매 순위가 아닙니다. 빈 기준이 잘 팔린다는 뜻은 아닙니다.
 
-업종(2026-12-22 확정): 반려동물 장난감 `products-pets-toys`, 수납·정리 `products-home-storage`, 캐리어 `products-fashion-luggage`. 업종마다 전국 질문 8개 × AI 6곳 = 답변 48개.
+## 화면 흐름
 
-## 화면
+1. **홈 `/`**: 무엇을 하는 서비스인지 한 줄, 업종 3개 고르기, 이번 주 가장 눈에 띄는 발견 하나.
+2. **업종 `/c/{업종}/`**: 구매 기준 목록(언급 비율, AI별 차이, 지난주 대비와 두 주의 방법론 버전, 빈 기준 후보 표시와 판정 기준 문장), 발견, 기준마다 AI가 실제로 쓴 근거 문장과 GenRank 원문 링크.
+3. **기준 `/c/{업종}/{기준}/`**: 기준 하나의 근거 문장, AI별 차이, 그 기준과 함께 이름이 나온 브랜드(GenRank 브랜드 페이지 링크), AI 답변 속 가격 예시.
+4. **초안 만들기(업종 페이지 아래)**: 상품명을 넣고 "우리 상품이 실제로 충족함"을 체크한 기준만으로 첫 문단을 만듭니다. `{사양}` 자리는 셀러가 채우고, 복사 버튼으로 가져갑니다. 상품명과 체크는 그 기기의 브라우저(localStorage)에만 저장합니다.
 
-| 주소 | 내용 |
-|---|---|
-| `/` | 무엇을 하는 서비스인지, 업종 3개 고르기, 이번 주 눈에 띄는 발견 |
-| `/c/{업종}/` | 구매 기준 목록(언급 비율, AI별 차이, 지난주 대비와 두 주의 방법론 버전, 빈 기준 후보와 판정 기준), 발견, 근거 문장과 GenRank 링크, 첫 문단 초안 만들기 |
-| `/c/{업종}/{기준}/` | 기준 하나의 근거 문장, AI별 차이, 함께 나온 브랜드, 가격 예시 |
-| `/og/*.png`, `/sitemap.xml`, `/robots.txt` | 빌드할 때 만드는 공유 이미지와 검색용 파일 |
+빈 결과, 데이터 파일 없음, 오래된 측정 주(14일 초과)는 화면에서 알립니다. 페이지마다 제목, 설명, og:image가 있고 `sitemap.xml`, `robots.txt`를 함께 만듭니다.
 
-초안 만들기는 셀러가 체크한 기준의 `draft_sentence`만 이어 붙이고 `{상품명}`을 채웁니다(은/는 같은 조사도 맞춤). `{사양}` 자리는 셀러가 실제 사양으로 채웁니다. 상품명과 체크는 브라우저 localStorage에만 저장합니다.
+## 업종과 측정 주
 
-## 실행
+| 업종 | GenRank 카테고리 | 질문 | 답변(주) |
+|---|---|---|---|
+| 반려동물 장난감 | [`products-pets-toys`](https://www.genrank.com/ko-kr/c/products-pets-toys) | 8 | 48 |
+| 수납·정리 | [`products-home-storage`](https://www.genrank.com/ko-kr/c/products-home-storage) | 8 | 48 |
+| 캐리어 | [`products-fashion-luggage`](https://www.genrank.com/ko-kr/c/products-fashion-luggage) | 8 | 48 |
 
-Node 20 이상.
+- 업종마다 전국 질문 8개 × AI 6곳(Claude Haiku 5.5, Gemini 3.5 Flash-Lite, GPT-6 Luna, Google AI Overviews, Naver AI Tab, Naver AI Briefing).
+- 지금 데이터: 측정 주 **2026-12-20**(GenRank 방법론 **7.2**), 비교한 지난주 **2026-12-13**(방법론 **7.1**). 두 버전이 다르면 화면의 "지난주 대비" 옆에 작게 적습니다.
+- 건강·화장품·식품처럼 광고 표현 규제가 있는 업종은 처음부터 뺐습니다. 10개 후보를 비교한 과정은 `reports/category-comparison.md`에 있습니다.
 
-```sh
-npm install
-npm run dev                                # 개발 서버 http://localhost:3000
-SITE_URL=https://배포주소 npm run build     # 정적 사이트를 out/ 에 만든다
-npm run serve                              # out/ 을 http://localhost:4173 에서 본다
-npm run e2e                                # 설치된 Chrome으로 홈 → 업종 3개 → 기준 → 체크 → 복사, 숫자 대조, screenshots/ 저장
-
-npm run data          # 필요한 원자료가 없을 때만 API를 부르고, public/data/*.json을 만든다
-npm run check:data    # 만든 JSON이 계약을 지키는지 검사한다
-npm run data:refresh  # 새 측정 주가 나왔는지 /runs로 확인하고, 있으면 받아서 다시 만든다
-```
-
-- `SITE_URL`은 sitemap, robots, og:image의 절대 주소에 쓰입니다. 정하지 않으면 `http://localhost:3000`입니다.
-- `out/`은 어떤 정적 호스팅에도 그대로 올릴 수 있습니다(Next.js `output: 'export'`). 페이지 사이 이동은 일반 링크라 서버 설정이 필요 없습니다.
-- API 키는 저장소 밖 `.env.local`의 `GENRANK_API_KEY`에서 읽습니다(위치는 `GENRANK_ENV_FILE`로 바꿈). 키는 출력하지 않고, 화면 코드와 `out/`에는 들어가지 않습니다. 방문자 브라우저는 GenRank API를 부르지 않습니다.
-- 원자료(`data/raw/`)는 커밋하지 않습니다. 원자료가 다 있으면 `npm run data`는 API를 부르지 않고 키도 읽지 않습니다.
-- 일요일(KST, GenRank 주간 측정일)에는 API를 부르지 않습니다. 요청 간격은 2.6초이고, 호출은 `data/raw/calls.json`에 남습니다. 작업 라벨(`GENRANK_TASK`)별 예산은 120회(`GENRANK_BUDGET`)입니다.
-
-## 데이터 흐름
+## 데이터 만드는 법
 
 ```
-GenRank API ──(scripts/collect.mjs, 필요할 때만)──> data/raw/            (원본, 커밋 안 함)
-data/raw/  ──(scripts/build.mjs)──────────────────> public/data/*.json  (화면용, 커밋함)
-public/data/ ──(scripts/check-data.mjs)───────────> 계약 검사
+GenRank API v2 ──(scripts/collect.mjs, 원자료가 없을 때만)──> data/raw/            원본, 커밋하지 않음
+data/raw/      ──(scripts/build.mjs)────────────────────────> public/data/*.json  화면용, 커밋함
+public/data/   ──(scripts/check-data.mjs)───────────────────> 계약 검사
+public/data/   ──(next build, 정적 생성)─────────────────────> out/                배포용 정적 파일
 ```
 
-1. 수집 `scripts/collect.mjs`
-   - 업종별 질문 목록: `data/raw/questions-{key}.json`
-   - 최근 측정 주 결과: `data/raw/results/{slug}.json`(업종 비교 때 받은 2026-12-20 주. 다시 받지 않았다), 이후 주는 `data/raw/weeks/{week}/{slug}.json`
-   - 지난 측정 주 결과: `data/raw/weeks/{week}/{slug}.json`, 받았는지는 같은 폴더 `_status.json`
-2. 추출 `scripts/analyze.mjs` + 사전 `scripts/criteria.mjs`
-   - 답변을 문장으로 나누고 업종별 기준 사전(정규식)과 맞춘다. 단위는 답변이다(한 답변에 여러 번 나와도 1).
-   - 문장마다 "브랜드·제품과 묶였는지"를 판정한다(아래 "묶임 판정").
-3. 생성 `scripts/build.mjs`
-   - `index.json`, `{key}.json`. 기준은 언급 비율 내림차순.
-   - 근거 문장(기준마다 최대 3개, 120자 이하): 브랜드 없이 말한 문장을 먼저, AI가 겹치지 않게 고른다. 정보 출처나 "구매 전 확인하세요" 같은 문장은 뺀다.
-   - 가격 예시(최대 3개): 기준 문장에 가격이 있거나, 같은 항목(제목)에 있는 가격 문장.
-   - `findings`(1~3개): 빈 기준 후보, AI별 차이가 가장 큰 기준, 지난주 대비 변화가 가장 큰 기준(6개 이상 차이, '후기·평점' 제외)을 데이터에서 계산해 만든다. 근거 문장을 함께 싣는다.
-   - `draft_sentence`: 셀러가 그 기준을 실제로 충족한다고 체크했을 때 쓸 문장. `{상품명}`과 `{사양}` 자리만 있고, 효능·안전·인증을 단정하지 않는다. 사양은 셀러가 채운다.
-   - 내용이 그대로면 파일을 다시 쓰지 않는다(`generated_at`도 유지).
-4. 검사 `scripts/check-data.mjs`
-   - 계약 필드가 모두 있는지(모르는 값 null, 없는 목록 []), 개수 제한(브랜드 5, 근거 3, 가격 3, findings 1~3)
-   - 인용 120자 이하, GenRank 링크 형식(`/ko-kr/c/{key}`, `/ko-kr/e/{slug 인코딩}`, `/ko-kr/q/{slug}`), source_url 형식
-   - share = answers / answers_total, gap이 문턱값과 맞는지, 정렬, AI별 합계, index와 업종 파일이 맞는지
-   - 초안 문장에 허용 외 자리표시나 "무독성·예방·보장" 같은 단정 표현이 없는지
+- 기준은 업종별 사전(`scripts/criteria.mjs`, 기준 이름과 표현 정규식)으로 찾습니다. 같은 입력이면 같은 결과가 나오고, 근거 문장을 그대로 보여 줄 수 있습니다. 단위는 답변이며 한 답변에 여러 번 나와도 1로 셉니다.
+- "브랜드와 묶임"은 같은 문장이나 같은 추천 항목에서 그 기준과 함께 브랜드·제품이 나온 경우입니다(`scripts/analyze.mjs`).
+- 화면용 JSON을 만드는 동안 생성형 AI를 부르지 않습니다. 화면은 JSON 숫자를 새로 계산하지 않고 그대로 보여 줍니다.
 
-화면 쪽:
-
-- 화면은 빌드할 때 `public/data/index.json`과 `public/data/{업종}.json`만 읽습니다(계약: 데이터 계약 v1). 화면은 숫자를 새로 계산하지 않습니다.
-- 계약에 더해 `previous_methodology_version`(지난 측정 주의 GenRank 방법론 버전, 모르면 null)을 업종 파일에 싣습니다. 이번 주와 다르면 "지난주 대비" 옆에 작게 적습니다.
-- `public/data/`가 없으면 `fixtures/`의 가짜 데이터를 쓰고 모든 화면 위에 "가짜 데이터로 보는 화면입니다"를 띄웁니다(`node fixtures/make-fixtures.mjs`로 다시 만듦). 둘 다 없어도 빌드는 되고 "데이터 파일이 없습니다"를 보여 줍니다.
-- 실제 `index.json`은 있는데 업종 파일이 없으면 가짜로 채우지 않고 "데이터 파일이 없습니다"를 보여 줍니다.
-- 측정 주가 14일 넘게 지나면 브라우저에서 "측정 주가 오래됐습니다"를 띄웁니다. 기준·근거·브랜드·발견이 비었을 때도 빈 상태 문구가 나옵니다.
-- 화면에 다는 GenRank 링크: 카테고리 `https://www.genrank.com/ko-kr/c/{key}`, 질문 `/ko-kr/q/{slug}`, 브랜드 `/ko-kr/e/{slug}` (값은 데이터 파일의 `genrank_url`).
-
-## 쓴 API 경로
+### 쓰는 GenRank API v2 경로
 
 Base `https://www.genrank.com/api/v2`, 모두 GET, `Authorization: Bearer <키>`, `language=ko`.
 
-| 경로 | 용도 | 이번 작업 호출 |
+| 경로 | 용도 | 호출 수 |
 |---|---|---|
-| `/categories/{key}/questions?limit=200` | 업종별 질문 목록 | 0 (업종 비교 때 받은 것 사용) |
-| `/questions/results?slugs=...` | 최근 측정 주 답변 원문·엔티티·인용 | 0 (업종 비교 때 받은 2026-12-20 주 사용) |
-| `/questions/{slug}/results?week=YYYY-MM-DD` | 지난 측정 주 답변 | 24 (질문 24개 × 2026-12-13) |
-| `/methodology` | 두 주의 방법론 버전 차이 확인 | 1 |
-| `/runs?weeks=2` | `data:refresh`에서 새 측정 주 확인 | 0 |
+| `/categories/{key}/questions?limit=200` | 업종별 질문 목록 | 10 (업종 후보 10개 비교 때. 세 업종은 그 결과를 다시 씀) |
+| `/questions/results?slugs=...` | 최근 측정 주(2026-12-20) 답변 원문·엔티티·인용 | 4 요청, 79 단위 (질문 79개를 25개씩 묶음. 질문 수만큼 한도 차감) |
+| `/questions/{slug}/results?week=YYYY-MM-DD` | 지난 측정 주(2026-12-13) 답변 | 24 (세 업종 질문 24개 × 1주) |
+| `/methodology` | 두 주의 방법론 버전과 변경 내용 확인 | 1 |
+| `/runs?weeks=2` | `npm run data:refresh`에서 새 측정 주가 나왔는지 확인 | 0 (아직 안 씀, 실행할 때 1) |
 
-이번 작업 호출: 25회(예산 120회), 모두 200. 업종 비교 작업의 호출(14회 요청, 89단위)은 따로다.
+지금까지 합계: 요청 39회. 모든 응답은 200이었고 429는 없었습니다.
 
-## 지난주 값(previous_week)
+### 한도 고려
+
+- 참가자 한도(분당 30, 하루 1,000, 일요일은 분당 10·하루 100)를 넘지 않도록 요청 간격을 2.6초로 두고, 429면 `Retry-After`를 따릅니다.
+- 받은 응답은 `data/raw/`에 저장해 다시 씁니다. 원자료가 다 있으면 `npm run data`는 API를 부르지 않고 키도 읽지 않습니다.
+- 일요일(KST, GenRank 주간 측정일)에는 부르지 않습니다. 주 1회, 월요일에 새 측정 주를 받는 것을 기준으로 합니다.
+- 모든 호출은 `data/raw/calls.json`에 남고, 작업 라벨(`GENRANK_TASK`)별 예산(`GENRANK_BUDGET`, 기본 120회)을 넘으면 멈춥니다.
+
+### API 키
+
+- 키는 `scripts/collect.mjs`가 데이터를 만들 때만 씁니다. 환경 변수 `GENRANK_API_KEY` 또는 저장소 루트의 `.env.local`(커밋 안 됨, 위치는 `GENRANK_ENV_FILE`로 바꿈)에서 읽고 출력하지 않습니다.
+- 화면은 빌드할 때 `public/data/`의 JSON만 읽습니다. 키는 화면 코드, `out/`, 방문자 브라우저 어디에도 가지 않고, 방문자 브라우저는 GenRank API를 부르지 않습니다.
+
+### 지난주 값과 방법론 버전
 
 - `/questions/{slug}/results`의 `week` 파라미터로 지난 측정 주(2026-12-13) 결과를 받을 수 있어 `previous_week`와 `previous_answers`를 채웠다. 같은 사전, 같은 묶임 판정으로 셌다.
 - 지난 주 답변은 48·48·47개다(캐리어의 한 답변이 status ok가 아니었다). 이번 주는 모두 48개다.
 - 방법론 버전은 지난주 7.1, 이번 주 7.2다. 7.2의 변경은 질문 제안을 받는 방식에 관한 것이라(`/methodology` changelog) 같은 질문의 답변을 비교하는 데는 영향이 없다고 보았다. 7.3(2026-12-27부터)은 업종당 집계 질문 수를 바꾸므로 다음 주에 다시 확인해야 한다.
 - 지난주를 받지 못하는 경우(404 등) `collect.mjs`는 그 이유를 `_status.json`에 남기고, `build.mjs`는 `previous_week`와 `previous_answers`를 null로 둔다.
 
-## 묶임 판정과 빈 기준 후보
+### 묶임 판정과 빈 기준 후보
 
 "빈 기준 후보"는 답변의 20% 이상에서 나오고, 그 기준을 말한 답변 가운데 특정 브랜드·제품 설명과 함께 나온 답변이 절반 이하인 기준이다. 잘 팔린다는 뜻은 아니다.
 
@@ -131,28 +105,42 @@ Base `https://www.genrank.com/api/v2`, 모두 GET, `Authorization: Bearer <키>`
 
 지난주(2026-12-13)에도 같은 세 기준이 빈 기준 후보였다(캐리어는 '충격·스크래치'도 함께). 캐리어와 수납의 후보는 문턱(50%)에 가까워 한두 답변으로 바뀔 수 있다.
 
-## 한계
+## 로컬 실행
 
-- 기준은 손으로 만든 사전으로 찾는다. 사전에 없는 기준은 세지 않는다. 사전 정밀도·재현율은 업종 비교 보고서(`reports/category-comparison.md` 3절) 수치이고, 이번 판정 변경 뒤 다시 재지 않았다.
-- 업종마다 한 주 48답변이라 1답변이 약 2%p다. AI별 수치는 8답변 기준이다.
-- '후기·평점'은 답변이 정보 출처를 밝히는 문장("리뷰 기사에서…")에도 걸린다.
-- 업종 비교 보고서의 재현 명령(`scripts/extract.mjs`)은 이번에 정리되어 없어졌다. 그 수치는 커밋 `bdca3cf`에서 재현된다.
+Node 20 이상.
 
-## 코드 구조
-
-```
-app/                  페이지(정적 생성), og 이미지 라우트, sitemap, robots
-components/           근거 인용, 안내 문구, 기준 사실, 초안 만들기(클라이언트)
-lib/data.ts           데이터 읽기(public/data → fixtures → 없음)
-lib/draft.ts          초안 문장 합치기와 조사 맞춤
-fixtures/             계약과 같은 모양의 가짜 데이터
-e2e/                  정적 서버와 브라우저 흐름 점검
-scripts/              수집·추출·생성·검사 (아래 표)
-public/data/          화면용 JSON (커밋함)
-reports/, verification/  업종 비교 보고서와 사람이 읽고 판정한 표본
+```sh
+npm install
+cp .env.example .env.local      # GENRANK_API_KEY= 에 키를 넣는다 (원자료를 새로 받을 때만 필요)
+npm run data                    # 필요한 원자료만 받고 public/data/*.json을 만든다
+npm run check:data              # JSON이 데이터 계약을 지키는지 검사한다 (오류 0이어야 함)
+SITE_URL=https://배포주소 npm run build   # 정적 사이트를 out/ 에 만든다
+npm run serve                   # out/ 을 http://localhost:4173 에서 본다
 ```
 
-### 스크립트
+- `public/data/`가 이미 커밋되어 있으므로 키 없이 `npm install && npm run build`만으로도 화면을 만들 수 있습니다.
+- `npm run dev`: 개발 서버(http://localhost:3000).
+- `npm run data:refresh`: 새 측정 주가 나왔는지 `/runs`로 확인하고, 있으면 받아서 다시 만듭니다.
+- `npm run e2e`: 설치된 Chrome으로 홈 → 업종 3개 → 기준 → 체크 → 복사를 360px·1280px에서 눌러 보고, 화면 숫자를 JSON과 대조하고, `screenshots/`에 저장합니다.
+- `SITE_URL`은 sitemap, robots, og:image의 절대 주소에 쓰입니다. 정하지 않으면 `http://localhost:3000`입니다.
+- `public/data/`가 없으면 `fixtures/`의 가짜 데이터를 쓰고 모든 화면 위에 "가짜 데이터로 보는 화면입니다"를 띄웁니다. 둘 다 없어도 빌드는 되고 "데이터 파일이 없습니다"를 보여 줍니다.
+
+## 폴더 구조
+
+```
+app/            페이지(정적 생성), og 이미지 라우트(/og/*.png), sitemap, robots
+components/     근거 인용, 안내 문구, 기준 사실, 초안 만들기(클라이언트)
+lib/            데이터 읽기(public/data → fixtures → 없음), 초안 문장 합치기와 조사 맞춤
+scripts/        수집·추출·생성·검사 (아래 표)
+public/data/    화면용 JSON (커밋함)
+fixtures/       계약과 같은 모양의 가짜 데이터 (화면 개발용)
+e2e/            정적 서버와 브라우저 흐름 점검
+docs/           데이터 계약
+reports/        업종 후보 10개 비교 보고서와 수치
+verification/   사람이 읽듯 표시한 정답 라벨과 묶임 판정 표본
+screenshots/    데스크톱·휴대폰 화면
+data/raw/       API 원자료 (커밋하지 않음)
+```
 
 | 파일 | 내용 |
 |---|---|
@@ -165,10 +153,24 @@ reports/, verification/  업종 비교 보고서와 사람이 읽고 판정한 �
 | `scripts/check-data.mjs` | JSON 검사 |
 | `scripts/tie-audit.mjs`, `scripts/show-sample.mjs`, `scripts/sample.mjs` | 사람이 읽고 판정하기 위한 표본 도구 |
 
+데이터 계약(화면용 JSON 형식)은 [`docs/contract.md`](docs/contract.md)에 있습니다. 계약에 더해 업종 파일에 `previous_methodology_version`(지난 측정 주의 방법론 버전, 모르면 null)을 싣습니다.
+
+## 한계
+
+- **판정은 추정입니다.** 기준은 손으로 만든 사전으로 찾고, 사전에 없는 기준은 세지 않습니다.
+- 사전 정확도: 업종 후보 10개에서 답변 120개를 사람이 읽듯 표시한 정답과 비교해 **정밀도 0.88, 재현율 0.95**(자동 태그 847개, 오탐 102, 누락 39)였습니다. 재현율은 사전 대비 재현율이고, 각 업종은 사전을 고치기 전 버전으로 쟀습니다(`reports/category-comparison.md`). 세 업종만 보면 반려동물 장난감 0.92/0.94, 수납·정리 0.83/0.96, 캐리어 0.92/0.97입니다.
+- 묶임 판정 v2의 표본 오분류는 약 5%입니다(`verification/tie-audit-v2.json`). 표본 판정은 AI 코딩 도우미가 원문을 읽고 했으며 사람이 다시 확인하지는 않았습니다.
+- 업종마다 한 주 48답변이라 1답변이 약 2%p입니다. AI별 수치는 8답변 기준입니다. 빈 기준 후보 중 캐리어와 수납은 문턱(50%)에 가까워 한두 답변으로 바뀔 수 있습니다.
+- '후기·평점'은 답변이 정보 출처를 밝히는 문장("리뷰 기사에서…")에도 걸립니다.
+- 휴대폰에서 업종 페이지가 깁니다(기준 13~16개). 위쪽과 목록 앞에 "초안 만들기로 가기" 링크를 두었습니다.
+
+## 출처 표기와 이용약관
+
+- 화면마다 "출처: GenRank.com"을 적고, 데이터가 보이는 곳마다 원문 페이지를 링크합니다: 카테고리 `https://www.genrank.com/ko-kr/c/{key}`, 질문 `https://www.genrank.com/ko-kr/q/{slug}`, 브랜드 `https://www.genrank.com/ko-kr/e/{slug}`(URL 인코딩). 측정 주도 함께 적습니다.
+- AI 답변 원문 전체는 싣지 않고 기준마다 120자 이하 짧은 인용을 최대 3개만 싣습니다. GenRank 지수나 색인 전체를 다시 배포하지 않으며, 원자료(`data/raw/`)는 저장소에 올리지 않습니다.
+
+## AI 도구 사용
+
+작품을 만드는 데 쓴 AI 도구와 각자 한 일은 [`ai-log.md`](ai-log.md)에 적었습니다. 화면과 데이터 생성 과정에서는 생성형 AI를 부르지 않습니다.
+
 og 이미지 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)(SIL OFL)입니다.
-
-## AI 도구 사용 범위
-
-- 화면 코드, 가짜 데이터, 브라우저 점검 스크립트는 AI 코딩 도우미(Claude Code)로 작성했고, 사람이 범위와 문구를 정했습니다.
-- 데이터 쪽 스크립트, 기준 설명·초안 문장, 묶임 판정 규칙과 표본 판정도 Claude Code로 작성했습니다.
-- 화면용 JSON은 저장된 GenRank 답변에서 규칙으로 계산하며, 생성 과정과 화면 어디에서도 생성형 AI를 부르지 않습니다. 수치와 인용의 출처는 GenRank.com입니다.

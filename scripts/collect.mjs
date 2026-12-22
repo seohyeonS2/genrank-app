@@ -1,5 +1,5 @@
 // 수집: 필요한 원자료가 data/raw/에 없을 때만 GenRank API를 부른다.
-// - 키는 저장소 밖 .env.local(GENRANK_ENV_FILE)에서 읽고 출력하지 않는다.
+// - 키는 환경 변수 GENRANK_API_KEY, 없으면 .env.local(위치는 GENRANK_ENV_FILE)에서 읽고 출력하지 않는다.
 // - 요청 간격 2.6초, 429면 Retry-After를 따른다. 일요일(KST)에는 부르지 않는다.
 // - 호출은 data/raw/calls.json에 남긴다. 이번 작업(라벨 TASK) 예산은 BUDGET회다.
 //
@@ -14,7 +14,7 @@ import { CATEGORIES, RAW, weekBefore } from './config.mjs';
 import { readQuestions, resultFile, latestStoredWeek } from './load.mjs';
 
 const BASE = 'https://www.genrank.com/api/v2';
-const ENV_FILE = process.env.GENRANK_ENV_FILE || '.env.local';
+const ENV_FILE = process.env.GENRANK_ENV_FILE || path.resolve('.env.local');
 const LEDGER = path.join(RAW, 'calls.json');
 const TASK = process.env.GENRANK_TASK || 'data-v1';
 const BUDGET = Number(process.env.GENRANK_BUDGET || 120);
@@ -31,6 +31,8 @@ const taskCalls = () => ledger.log.filter((e) => e.task === TASK).length;
 let key = null;
 function readKey() {
   if (key) return key;
+  if (process.env.GENRANK_API_KEY) return (key = process.env.GENRANK_API_KEY.trim());
+  if (!fs.existsSync(ENV_FILE)) throw new Error('GENRANK_API_KEY is not set (copy .env.example to .env.local)');
   const text = fs.readFileSync(ENV_FILE, 'utf8');
   const m = text.match(/^\s*GENRANK_API_KEY\s*=\s*"?([^"\r\n]+)"?\s*$/m);
   if (!m) throw new Error('GENRANK_API_KEY not found in env file');
